@@ -1,6 +1,26 @@
 # Catalog balance and next production priorities
 
-## Current review: community game lounge, 2026-11-29 04:00 KST
+## Current review: family care room, 2026-11-30 04:00 KST
+
+Only this cycle; UTC file date 2026-11-29. Clean fetched base `84b71c7be8876f8fabf6e4d94b924add9f9537c6`, one worktree, remote main only, no open PRs. Reviewed all 302 prior records and original room plus 30 batch overviews. [Brief](family-brief-2026-11-29.md), [310-row inventory](catalog-inventory-2026-11-29.md), [audit](family-catalog-audit.json), [production](family-2026-11-29.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 291 | 112 | 53 | 126 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 310 | 114 | 56 | 140 |
+
+Eight original care-room configurations fill human family-care, transport and feeding-layout roles absent from adult bedroom/sanitary and recent recreation, salon, pet-care, kitchen and textile collections. New 0 S / 3 M / 5 L; seven operating depictions and one fixed crib, nineteen poses. Eleven reused instances from seven source IDs complete storage, hygiene, supports and two cutaway room faces. Internal bottles/mat/wheels are parts. No miniature adult furniture or small toys fill the two-source shortfall against ten. Small share 39.6% → 38.5%. Last ten actual repair–family batches: **85 sources (8 S / 23 M / 54 L)**. Thirty-one batches contribute 290 sources plus original lamp. Overlapping H/O/C candidate tags 258/131/291 do not count furnished rooms.
+
+**Next priorities:**
+
+1. Review shared dining-service and distribution roles against existing kitchen, café and retail assets; prioritize genuinely missing functions with reuse, not more generic tables or cabinets.
+2. Existing machine endpoints lack elapsed progress, pause/cancel and physics. Improve deliberately with version history before adding similar process machines. Family breadth now exists; child-product size/color variants are low priority.
+3. General attachment authoring and complete joined enclosures remain unfinished. Current reused wall panels form a cutaway, not a building system. Preserve scope; no unsolicited separate game prototype.
+
+
+## Historical review: community game lounge, 2026-11-29 04:00 KST
 
 Only this cycle, UTC file date 2026-11-28. Clean fetched base `7e57b4784388093b4d521f081a737b05d857a185`; one worktree, main only remotely, no open PRs. Reconciled all 296 prior source records and reviewed original room plus 29 batch overviews. [Brief](recreation-brief-2026-11-28.md), [302-row inventory](catalog-inventory-2026-11-28.md), [audit](recreation-catalog-audit.json), [production](recreation-2026-11-28.md).
 

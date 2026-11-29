@@ -1,0 +1,213 @@
+{
+  "cycle": "2026-11-30 04:00 KST",
+  "base": "84b71c7be8876f8fabf6e4d94b924add9f9537c6",
+  "accepted": 8,
+  "targetShortfall": 2,
+  "reason": "Eight distinct missing family-care roles; no small-object or miniature furniture filler.",
+  "independent": 291,
+  "registrations": 310,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 3,
+    "large": 5
+  },
+  "sceneInstances": 19,
+  "reusedSourceIds": 7,
+  "reusedInstances": 11,
+  "reachablePoses": 19,
+  "tests": {
+    "fullPassed": 238,
+    "fullFailed": 0,
+    "targetedPassed": 9,
+    "catalogRegistrations": 310,
+    "build": "passed",
+    "builtInputBytesMatch": 18
+  },
+  "browser": {
+    "checks": [
+      "5 lock refusal preserves scene",
+      "5 toggle refusal preserves scene",
+      "7 warm refusal preserves scene",
+      "7 toggle refusal preserves scene",
+      "3 toggle refusal preserves scene",
+      "object-1: all 1 reachable poses in four camera directions",
+      "object-2: all 2 reachable poses in four camera directions",
+      "object-3: all 2 reachable poses in four camera directions",
+      "object-4: all 4 reachable poses in four camera directions",
+      "object-5: all 3 reachable poses in four camera directions",
+      "object-6: all 2 reachable poses in four camera directions",
+      "object-7: all 3 reachable poses in four camera directions",
+      "object-8: all 2 reachable poses in four camera directions",
+      "38 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "rotated hosts, five supported props, locked/reclined stroller, gate and warmer restore; tray rejects until cup grounded; copied warmer changes independently; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 76,
+    "pixelChanges": [
+      {
+        "id": "family-changing-station",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          30928,
+          18819,
+          20083,
+          20022
+        ]
+      },
+      {
+        "id": "family-high-chair",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          20205,
+          4736,
+          1533,
+          5542
+        ]
+      },
+      {
+        "id": "family-stroller",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          156,
+          543,
+          1203,
+          41
+        ]
+      },
+      {
+        "id": "family-stroller",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          3818,
+          5627,
+          5625,
+          6178
+        ]
+      },
+      {
+        "id": "family-stroller",
+        "pose": 3,
+        "changedPixelsByCamera": [
+          3974,
+          6170,
+          6828,
+          6219
+        ]
+      },
+      {
+        "id": "family-play-enclosure",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          14488,
+          9944,
+          2313,
+          5253
+        ]
+      },
+      {
+        "id": "family-play-enclosure",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          181,
+          44,
+          0,
+          56
+        ]
+      },
+      {
+        "id": "family-nursing-glider",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          22467,
+          24010,
+          19200,
+          24869
+        ]
+      },
+      {
+        "id": "family-bottle-warmer",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          19718,
+          10131,
+          13291,
+          8179
+        ]
+      },
+      {
+        "id": "family-bottle-warmer",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          19936,
+          10270,
+          13291,
+          8184
+        ]
+      },
+      {
+        "id": "family-diaper-pail",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          13417,
+          6634,
+          5765,
+          3850
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 19,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; open front/right define cutaway, not complete building envelope."
+  },
+  "visualReview": [
+    "four pose contact sheets",
+    "four whole-room views",
+    "combined translated/rotated supports and simultaneous operations",
+    "mobile 390px"
+  ],
+  "limits": [
+    "estimated fictional dimensions, no certified real childcare suitability",
+    "SVG painter projection, not GLB",
+    "no physics, heat, feeding, occupants or swept collision",
+    "no low-end device performance measurement",
+    "two-face cutaway, not complete building system"
+  ],
+  "sha256": {
+    "assets/family-bottle-warmer/asset.json": "29b93e91dc6630aee5aaa68a55a4075190800a5990fa90801dfe5aa793245863",
+    "assets/family-bottle-warmer/thumbnail.svg": "bc0babb5831a38168de2065278f644d3ffecd68193ff317cd2d0441c2b405217",
+    "assets/family-changing-station/asset.json": "256d70e951db69f5f939639e21ac41954edf9d164e61a6f482365a45b6d08b4d",
+    "assets/family-changing-station/thumbnail.svg": "c40ff32337b01abb225c7a2483a9345f0a86e4fe38068087e967605363823ba8",
+    "assets/family-crib/asset.json": "61d8a3d4602658b3ce060f89740c96096f45189f54da1ace01f6a8271432f22d",
+    "assets/family-crib/thumbnail.svg": "cd11649e1b33ab34852a7685eb869214761f2d704fc60c91ab167694cac9a6e3",
+    "assets/family-diaper-pail/asset.json": "6716d5f9e9aa6d269c67bf74cca9c9a4761b469cd96b345839a248a5dcac58b9",
+    "assets/family-diaper-pail/thumbnail.svg": "cce2fd266b32bcc6becdfecafc5fadb60f6394b71115d20e7464cc99e9a0355b",
+    "assets/family-high-chair/asset.json": "a702ddce7387579c9317f45084e40abc5456e033f0f7b0673a883ae98c5ea2e5",
+    "assets/family-high-chair/thumbnail.svg": "ff222c617c9e3f36a4aa61bf97f4953b42c86e68c05dc947a9bb2ce29ed2cc59",
+    "assets/family-interior/assembly.json": "e9b5d17848d38934ea09ac0c5f2ae33d91d035230d27663dd89db78e3583762d",
+    "assets/family-nursing-glider/asset.json": "28dcf3ef5297a5e2043a5d0afaadc58d6476dbbfd035cd8382d9b0770dc9b319",
+    "assets/family-nursing-glider/thumbnail.svg": "3c016c6507aed2f1218877ce3f8d9ef508e69b34c85e84569a054c6d65aa9569",
+    "assets/family-play-enclosure/asset.json": "c5b46c0881b3519acc8b0f3d45dc58dd5bb0cc4ed02e667cd3f85eadaf982477",
+    "assets/family-play-enclosure/thumbnail.svg": "0670168a005fdb1d1bc146ac7843660f1a3911c2d997f1ae19f8f7478e013a8d",
+    "assets/family-stroller/asset.json": "468a09be4953dd79c7af4b634bc28ff68c2357318a983cefd49109e2ed899f13",
+    "assets/family-stroller/thumbnail.svg": "4bd0204a43500039f7a83d49cccace870273bc239b655f0e262f087268b4e4f3",
+    "preview/family.html": "cddca380d12ad148c4b538dd708a0a90f6b9c74b9917c3190ee461c720a062ef",
+    "scripts/batches/family-2026-11-29.mjs": "f22c7b4f8974d30f1c01782b235e8d0c2372becbb6fbacef9a37f95f1729bb4c",
+    "scripts/family-browser-check.py": "5a33bd7855479e532c575deb874985d304bbe2880e58cb8c29fc35e4fda804cb",
+    "scripts/family-check.mjs": "6abdc57a92282a040ae21867cf10a7a19f2a924aa8709fbb902f24f44c2f75ac",
+    "scripts/family-inventory.py": "c20dd44e45d6372284303ba41e15b55699cba5faed706f3c8c27f51499d6744c",
+    "scripts/family-room-check.py": "0a0feb8dc0cf652733a1d544f35185f9ab18846f376c03934fe84a14ed80612c",
+    "scripts/family-scene.mjs": "eb6116fca808c5714bd1c59ccc4edba9461acd5b95215a25ac96e71f193bb1d2",
+    "tests/family.test.js": "569e065e3f84e2ace32b103d6db3aea6e73c72a5b2be3200eeb9c32319a84375"
+  }
+}

@@ -302,6 +302,14 @@
     "recreation-table-tennis/asset.json",
     "recreation-arcade/asset.json",
     "recreation-pinball/asset.json",
-    "recreation-shuffleboard/asset.json"
+    "recreation-shuffleboard/asset.json",
+    "family-crib/asset.json",
+    "family-changing-station/asset.json",
+    "family-high-chair/asset.json",
+    "family-stroller/asset.json",
+    "family-play-enclosure/asset.json",
+    "family-nursing-glider/asset.json",
+    "family-bottle-warmer/asset.json",
+    "family-diaper-pail/asset.json"
   ]
 }

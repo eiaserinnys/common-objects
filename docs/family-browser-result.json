@@ -1,0 +1,135 @@
+{
+  "checks": [
+    "5 lock refusal preserves scene",
+    "5 toggle refusal preserves scene",
+    "7 warm refusal preserves scene",
+    "7 toggle refusal preserves scene",
+    "3 toggle refusal preserves scene",
+    "object-1: all 1 reachable poses in four camera directions",
+    "object-2: all 2 reachable poses in four camera directions",
+    "object-3: all 2 reachable poses in four camera directions",
+    "object-4: all 4 reachable poses in four camera directions",
+    "object-5: all 3 reachable poses in four camera directions",
+    "object-6: all 2 reachable poses in four camera directions",
+    "object-7: all 3 reachable poses in four camera directions",
+    "object-8: all 2 reachable poses in four camera directions",
+    "38 mixed instances: independent states and detached copies restore exactly",
+    "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+    "rotated hosts, five supported props, locked/reclined stroller, gate and warmer restore; tray rejects until cup grounded; copied warmer changes independently; second restore exact",
+    "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+  ],
+  "individualFourAngleCaptures": 76,
+  "pixelChanges": [
+    {
+      "id": "family-changing-station",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        30928,
+        18819,
+        20083,
+        20022
+      ]
+    },
+    {
+      "id": "family-high-chair",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        20205,
+        4736,
+        1533,
+        5542
+      ]
+    },
+    {
+      "id": "family-stroller",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        156,
+        543,
+        1203,
+        41
+      ]
+    },
+    {
+      "id": "family-stroller",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        3818,
+        5627,
+        5625,
+        6178
+      ]
+    },
+    {
+      "id": "family-stroller",
+      "pose": 3,
+      "changedPixelsByCamera": [
+        3974,
+        6170,
+        6828,
+        6219
+      ]
+    },
+    {
+      "id": "family-play-enclosure",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        14488,
+        9944,
+        2313,
+        5253
+      ]
+    },
+    {
+      "id": "family-play-enclosure",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        181,
+        44,
+        0,
+        56
+      ]
+    },
+    {
+      "id": "family-nursing-glider",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        22467,
+        24010,
+        19200,
+        24869
+      ]
+    },
+    {
+      "id": "family-bottle-warmer",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        19718,
+        10131,
+        13291,
+        8179
+      ]
+    },
+    {
+      "id": "family-bottle-warmer",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        19936,
+        10270,
+        13291,
+        8184
+      ]
+    },
+    {
+      "id": "family-diaper-pail",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        13417,
+        6634,
+        5765,
+        3850
+      ]
+    }
+  ],
+  "errors": []
+}

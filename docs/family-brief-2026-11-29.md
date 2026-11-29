@@ -1,0 +1,11 @@
+# Family care room — brief
+
+Cycle 2026-11-30 04:00 KST, UTC file date 2026-11-29; one cycle only. Fetched clean 84b71c7be8876f8fabf6e4d94b924add9f9537c6; one worktree, main only remotely, no open PRs. Reconciled every one of 302 source identities/dimensions/roles/states with inventory; reviewed original room plus 30 batch overviews. Baseline 283 independent (112 S/50 M/121 L), 18 compound groups, one room.
+
+Missing human family-care roles differ from recent games, salon, animal care, cooking and textile work. Propose eight original sources: fixed crib (~1.4×1.0×.75m), drawer changing station (~1.1×1×.7m), slide-tray high chair (~.6×1.0×.8m), braked/reclining stroller (~.65×1.1×1m), gated play enclosure (~1.4×.75×1.4m), sliding nursing glider (~.75×1.05×.85m), countertop bottle warmer (~.25×.4×.25m), pedal diaper pail (~.35×.75×.4m). Fictional estimated proportions, no measured/manufacturer/child-safety certification. Not instructions for actual childcare or construction. No people or medical/feeding simulation.
+
+Use existing wall panels to define a cutaway room corner; reuse wardrobe, café table, dispenser, tissue box and laundry basket. No miniature wardrobe/table, toys, bottle variants or extra generic seating to fill ten. Target eight accepted roles rather than redundant filler; two below aspirational ten if all pass. Internal bottle, mat, wheels and latch remain parts, not counts.
+
+Metres, Y-up, +Z front, contact-center roots, unit scale and camera framing. Motion: full drawer, retained tray, stroller backrest and brake, gate/latch order, glider carriage, warmer cover/control, pail pedal/lid linkage. Crib is fixed, with no drop-side depiction. Supports are layout hints, not human/child load certification. State and placement locks are UI depictions, not safety mechanisms.
+
+Through real preview controls verify every pose from four sides; compare scales, occlusion and actual support contacts in furnished room. Combined parent translation/yaw, tray slide, stroller brake, warming/gate states and independent duplicates must save/reload exactly. Try locking an open gate and warming with cover open; preserve scene atomically. Test invalid attached-placement restore and verify errors do not silently lose relations. Record limits and actual final counts.
