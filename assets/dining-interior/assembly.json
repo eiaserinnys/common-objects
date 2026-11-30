@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "instances": [
+    {
+      "id": "object-1",
+      "assetId": "dining-hot-well",
+      "assetVersion": 1,
+      "position": [
+        -1.35,
+        0,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "folded": false,
+        "heating": false
+      }
+    },
+    {
+      "id": "object-2",
+      "assetId": "dining-plate-elevator",
+      "assetVersion": 1,
+      "position": [
+        -2.65,
+        0,
+        -1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "raised": false,
+        "braked": false
+      }
+    },
+    {
+      "id": "object-3",
+      "assetId": "dining-beverage-urn",
+      "assetVersion": 1,
+      "position": [
+        0.55,
+        0.95,
+        -1.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": false,
+        "flowing": false
+      },
+      "attachment": {
+        "parentId": "object-6",
+        "surfaceId": "worktop",
+        "offset": [
+          -0.45,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-4",
+      "assetId": "dining-tray-return",
+      "assetVersion": 1,
+      "position": [
+        2.6,
+        0,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "pushed": false
+      }
+    },
+    {
+      "id": "object-5",
+      "assetId": "dining-soup-kettle",
+      "assetVersion": 1,
+      "position": [
+        1.4,
+        0.95,
+        -1.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "leftOpen": false,
+        "rightOpen": false,
+        "heating": false
+      },
+      "attachment": {
+        "parentId": "object-6",
+        "surfaceId": "worktop",
+        "offset": [
+          0.4,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-6",
+      "assetId": "cafe-service-counter",
+      "assetVersion": 1,
+      "position": [
+        1,
+        0,
+        -1.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-7",
+      "assetId": "kitchen-serving-tray",
+      "assetVersion": 1,
+      "position": [
+        -1.35,
+        0.905,
+        -0.955
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "lined": true
+      },
+      "attachment": {
+        "parentId": "object-1",
+        "surfaceId": "tray-shelf",
+        "offset": [
+          0,
+          0.545
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-8",
+      "assetId": "bathroom-cup",
+      "assetVersion": 1,
+      "position": [
+        -2.65,
+        0.7375,
+        -1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "covered": false
+      },
+      "attachment": {
+        "parentId": "object-2",
+        "surfaceId": "stack-top",
+        "offset": [
+          0,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-9",
+      "assetId": "kitchen-napkin-holder",
+      "assetVersion": 1,
+      "position": [
+        2.3,
+        1.28,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "loaded": true
+      },
+      "attachment": {
+        "parentId": "object-4",
+        "surfaceId": "sorting-top",
+        "offset": [
+          -0.3,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-10",
+      "assetId": "cafe-pedestal-table",
+      "assetVersion": 1,
+      "position": [
+        -1.5,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-11",
+      "assetId": "cafe-dining-chair",
+      "assetVersion": 1,
+      "position": [
+        -2.25,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        -1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-12",
+      "assetId": "cafe-dining-chair",
+      "assetVersion": 1,
+      "position": [
+        -0.75,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-13",
+      "assetId": "kitchen-serving-tray",
+      "assetVersion": 1,
+      "position": [
+        2.37,
+        0.7325,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "lined": true
+      },
+      "attachment": {
+        "parentId": "object-4",
+        "surfaceId": "tray-bay",
+        "offset": [
+          -0.23,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-14",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        -2.4,
+        0,
+        -2.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-15",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        -2.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-16",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        2.4,
+        0,
+        -2.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-17",
+      "assetId": "cafe-menu-board",
+      "assetVersion": 1,
+      "position": [
+        0.7,
+        0,
+        0.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    }
+  ]
+}

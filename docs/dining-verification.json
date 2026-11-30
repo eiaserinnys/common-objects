@@ -1,0 +1,250 @@
+{
+  "cycle": "2026-12-01 04:00 KST",
+  "base": "8f1926cc2ba5da6187a5ff289e90c9d90fa32ded",
+  "accepted": 5,
+  "targetShortfall": 5,
+  "reason": "Five distinct missing shared-dining distribution/return roles; existing furniture, props and generic storage reused rather than counted again.",
+  "independent": 296,
+  "registrations": 315,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 3,
+    "large": 2
+  },
+  "sceneInstances": 17,
+  "reusedSourceIds": 8,
+  "reusedInstances": 12,
+  "reachablePoses": 20,
+  "tests": {
+    "fullPassed": 247,
+    "fullFailed": 0,
+    "diningTestsIncluded": 9,
+    "catalogRegistrations": 315,
+    "build": "passed",
+    "builtInputBytesMatch": 12
+  },
+  "browser": {
+    "checks": [
+      "2 toggle refusal preserves scene",
+      "2 brake refusal preserves scene",
+      "3 tap refusal preserves scene",
+      "3 toggle refusal preserves scene",
+      "1 toggle refusal preserves scene",
+      "object-1: all 4 reachable poses in four camera directions",
+      "object-2: all 3 reachable poses in four camera directions",
+      "object-3: all 3 reachable poses in four camera directions",
+      "object-4: all 2 reachable poses in four camera directions",
+      "object-5: all 8 reachable poses in four camera directions",
+      "34 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "rotated hosts, six supported props, raised braked stack, tap and split lids restore; occupied shelf rejects; grounded tray stays; copied urn independent; lower/release/move preserves cup; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 80,
+    "pixelChanges": [
+      {
+        "id": "dining-hot-well",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          8629,
+          6411,
+          754,
+          5453
+        ]
+      },
+      {
+        "id": "dining-hot-well",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          66,
+          29,
+          0,
+          6
+        ]
+      },
+      {
+        "id": "dining-hot-well",
+        "pose": 3,
+        "changedPixelsByCamera": [
+          8695,
+          6440,
+          754,
+          5459
+        ]
+      },
+      {
+        "id": "dining-plate-elevator",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          1253,
+          648,
+          1550,
+          388
+        ]
+      },
+      {
+        "id": "dining-plate-elevator",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          19693,
+          15108,
+          2574,
+          14660
+        ]
+      },
+      {
+        "id": "dining-beverage-urn",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          16401,
+          7852,
+          6538,
+          3874
+        ]
+      },
+      {
+        "id": "dining-beverage-urn",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          721,
+          829,
+          2,
+          717
+        ]
+      },
+      {
+        "id": "dining-tray-return",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          6526,
+          1029,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "dining-soup-kettle",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          12695,
+          27485,
+          6802,
+          10615
+        ]
+      },
+      {
+        "id": "dining-soup-kettle",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          20033,
+          20389,
+          3967,
+          17740
+        ]
+      },
+      {
+        "id": "dining-soup-kettle",
+        "pose": 3,
+        "changedPixelsByCamera": [
+          229,
+          131,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "dining-soup-kettle",
+        "pose": 4,
+        "changedPixelsByCamera": [
+          30742,
+          28764,
+          10481,
+          18475
+        ]
+      },
+      {
+        "id": "dining-soup-kettle",
+        "pose": 5,
+        "changedPixelsByCamera": [
+          12924,
+          27616,
+          6802,
+          10615
+        ]
+      },
+      {
+        "id": "dining-soup-kettle",
+        "pose": 6,
+        "changedPixelsByCamera": [
+          20262,
+          20520,
+          3967,
+          17740
+        ]
+      },
+      {
+        "id": "dining-soup-kettle",
+        "pose": 7,
+        "changedPixelsByCamera": [
+          30971,
+          28895,
+          10481,
+          18475
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 17,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "visualReview": [
+    "rest and active four-direction contact sheets",
+    "all split-lid combinations",
+    "four room directions",
+    "combined translated/rotated hosts and six support relations",
+    "mobile 390px"
+  ],
+  "issuesCorrected": [
+    "counter upper support, pan flanges, plate contact feet and flap frame connections",
+    "warming indicator hidden under shelf moved onto upper deck; final tests/build/browser rerun"
+  ],
+  "limits": [
+    "fictional estimated dimensions; no food-safety or electrical certification",
+    "SVG projection, not GLB",
+    "no heat, fluid, spring force, quantities or elapsed progress",
+    "no swept collision or general collision prevention",
+    "no low-end device performance measurement",
+    "rear-wall cutaway, not complete building system"
+  ],
+  "sha256": {
+    "assets/dining-beverage-urn/asset.json": "d711e343eacc1b4e94a44e75213d0ca3e5d59f4a7dd924cf8c389ac02d1dd09f",
+    "assets/dining-beverage-urn/thumbnail.svg": "b7ee898bcdcd41ece6934ee8a7123421d46d904ecb90328031cf78f93b844e87",
+    "assets/dining-hot-well/asset.json": "5bfd2d103329bc8b7c89df16a3512550797222d7842a0c8d1f3fb61d58ec785c",
+    "assets/dining-hot-well/thumbnail.svg": "a16d5d813916ccb5d7a20c9414a6ef772a1d335cb1498508263a6ce97c0e0939",
+    "assets/dining-interior/assembly.json": "ff041a75651525f48470ccca20acfd2d5e0e3a389c1496051d674b05bea9e46f",
+    "assets/dining-plate-elevator/asset.json": "dea0a3bdb11922e4ea9dcb1b46b667ff93a6a9298e1dd210b461b23d7b52d96c",
+    "assets/dining-plate-elevator/thumbnail.svg": "037a9f7f9502a80723a4d83b696d4fb14158b8303fb209db8c3f349be35e11b1",
+    "assets/dining-soup-kettle/asset.json": "512cc63be8ff0630dec3d811a399491b862fdb4a0ddf55cb89837785fca27346",
+    "assets/dining-soup-kettle/thumbnail.svg": "c1cd4ab6f36bec0b57f0010cbb983b64cf5dd799a247426d55f718f20deedd96",
+    "assets/dining-tray-return/asset.json": "b04467f605dc458a1cd907d8e14733f09deec43b187b8ae97ffd67593eb2b79d",
+    "assets/dining-tray-return/thumbnail.svg": "79b3bdcd54eabe0d513e262ec9a81955d0dab01d5d6081a33d7090943d51add5",
+    "preview/dining.html": "36952f8475fc027908eb29f77bce7d5f8da2725b633c6097c3758dd1ea60e99b",
+    "scripts/batches/dining-2026-11-30.mjs": "3666f734096af29e29d2d692a25208f53d79a31e5cebe83f13f4ea6c836e1365",
+    "scripts/dining-browser-check.py": "edc22c383f70a9eac2eb318bc188168c10510619dc6256613d6a9e04918ecdfd",
+    "scripts/dining-check.mjs": "5bbb03e420ee3dce1b756b800fb9c0150bf5821ba972a0ff44b242561d6d2bbf",
+    "scripts/dining-inventory.py": "0c4ffcb7ad9ba1cb5dd5b99e0d1334d87af782b483148d5d039a66792c8d3053",
+    "scripts/dining-room-check.py": "8753c9446065792f24604bb15b5e6885ca5257a8c9e440c28f6460b2b0dbfc88",
+    "scripts/dining-scene.mjs": "9fd3967083ebc5be2f7ed21688a79e699ba3c491f8e465ed815650d1ea624282",
+    "tests/dining.test.js": "e3e89d560208b25debff617dce294d4bf47e59bec28dcbb86f3116e55c37a880"
+  }
+}

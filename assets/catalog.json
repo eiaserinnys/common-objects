@@ -310,6 +310,11 @@
     "family-play-enclosure/asset.json",
     "family-nursing-glider/asset.json",
     "family-bottle-warmer/asset.json",
-    "family-diaper-pail/asset.json"
+    "family-diaper-pail/asset.json",
+    "dining-hot-well/asset.json",
+    "dining-plate-elevator/asset.json",
+    "dining-beverage-urn/asset.json",
+    "dining-tray-return/asset.json",
+    "dining-soup-kettle/asset.json"
   ]
 }

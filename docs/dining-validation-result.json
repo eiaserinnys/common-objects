@@ -1,0 +1,947 @@
+{
+  "batch": "dining-2026-11-30",
+  "count": 5,
+  "poses": 20,
+  "objects": [
+    {
+      "id": "dining-hot-well",
+      "version": 1,
+      "dimensions": [
+        1.5,
+        0.946,
+        1.09
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "dining-hot-well",
+        "parts": 40,
+        "min": [
+          -0.75,
+          0,
+          -0.375
+        ],
+        "max": [
+          0.75,
+          0.946,
+          0.7150000000000001
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "folded": false,
+            "heating": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.375
+            ],
+            "max": [
+              0.75,
+              0.946,
+              0.7150000000000001
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "tray-shelf",
+              "vertices": [
+                [
+                  -0.7,
+                  0.905,
+                  0.405
+                ],
+                [
+                  0.7,
+                  0.905,
+                  0.405
+                ],
+                [
+                  0.7,
+                  0.905,
+                  0.685
+                ],
+                [
+                  -0.7,
+                  0.905,
+                  0.685
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "folded": true,
+            "heating": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.375
+            ],
+            "max": [
+              0.75,
+              0.946,
+              0.393
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "folded": false,
+            "heating": true
+          },
+          "steps": [
+            "heat"
+          ],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.375
+            ],
+            "max": [
+              0.75,
+              0.946,
+              0.7150000000000001
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "tray-shelf",
+              "vertices": [
+                [
+                  -0.7,
+                  0.905,
+                  0.405
+                ],
+                [
+                  0.7,
+                  0.905,
+                  0.405
+                ],
+                [
+                  0.7,
+                  0.905,
+                  0.685
+                ],
+                [
+                  -0.7,
+                  0.905,
+                  0.685
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "folded": true,
+            "heating": true
+          },
+          "steps": [
+            "toggle",
+            "heat"
+          ],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.375
+            ],
+            "max": [
+              0.75,
+              0.946,
+              0.393
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "folded",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            1.5707963267948966
+          ],
+          "units": "rad",
+          "parts": [
+            "level-shelf",
+            "folded-shelf"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Two hollow service pans; full guest tray shelf folds down 90 degrees. Occupied shelf prevents folding through attachment validation. Separate warming indicator, no food, water, temperature or cooking simulation.",
+      "thumbnail": "assets/dining-hot-well/thumbnail.svg"
+    },
+    {
+      "id": "dining-plate-elevator",
+      "version": 1,
+      "dimensions": [
+        0.55,
+        0.945,
+        0.585
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "dining-plate-elevator",
+        "parts": 45,
+        "min": [
+          -0.275,
+          0,
+          -0.275
+        ],
+        "max": [
+          0.275,
+          0.9450000000000001,
+          0.31
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "raised": false,
+            "braked": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.275,
+              0,
+              -0.275
+            ],
+            "max": [
+              0.275,
+              0.9450000000000001,
+              0.31
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "stack-top",
+              "vertices": [
+                [
+                  -0.12,
+                  0.7375,
+                  -0.12
+                ],
+                [
+                  0.12,
+                  0.7375,
+                  -0.12
+                ],
+                [
+                  0.12,
+                  0.7375,
+                  0.12
+                ],
+                [
+                  -0.12,
+                  0.7375,
+                  0.12
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "raised": false,
+            "braked": true
+          },
+          "steps": [
+            "brake"
+          ],
+          "bounds": {
+            "min": [
+              -0.275,
+              0,
+              -0.275
+            ],
+            "max": [
+              0.275,
+              0.9450000000000001,
+              0.31
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "stack-top",
+              "vertices": [
+                [
+                  -0.12,
+                  0.7375,
+                  -0.12
+                ],
+                [
+                  0.12,
+                  0.7375,
+                  -0.12
+                ],
+                [
+                  0.12,
+                  0.7375,
+                  0.12
+                ],
+                [
+                  -0.12,
+                  0.7375,
+                  0.12
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "raised": true,
+            "braked": true
+          },
+          "steps": [
+            "brake",
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.275,
+              0,
+              -0.275
+            ],
+            "max": [
+              0.275,
+              0.9450000000000001,
+              0.31
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "stack-top",
+              "vertices": [
+                [
+                  -0.12,
+                  0.9375,
+                  -0.12
+                ],
+                [
+                  0.12,
+                  0.9375,
+                  -0.12
+                ],
+                [
+                  0.12,
+                  0.9375,
+                  0.12
+                ],
+                [
+                  -0.12,
+                  0.9375,
+                  0.12
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "raised",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.6,
+            0.8
+          ],
+          "units": "m",
+          "parts": [
+            "low-platform",
+            "high-platform"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Platform, shaft and seven retained plates rise .20 m together. Brake before raising; lower before releasing brake. Attached prop follows active stack height. Illustrative assisted lift, not a measured spring, plate inventory or load model.",
+      "thumbnail": "assets/dining-plate-elevator/thumbnail.svg"
+    },
+    {
+      "id": "dining-beverage-urn",
+      "version": 1,
+      "dimensions": [
+        0.41,
+        0.804942175,
+        0.4725
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "dining-beverage-urn",
+        "parts": 14,
+        "min": [
+          -0.205,
+          0,
+          -0.18
+        ],
+        "max": [
+          0.205,
+          0.804942174870307,
+          0.29250000000000004
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "open": false,
+            "flowing": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.205,
+              0,
+              -0.18
+            ],
+            "max": [
+              0.205,
+              0.51,
+              0.29250000000000004
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": true,
+            "flowing": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.205,
+              0,
+              -0.18
+            ],
+            "max": [
+              0.205,
+              0.804942174870307,
+              0.29250000000000004
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": false,
+            "flowing": true
+          },
+          "steps": [
+            "tap"
+          ],
+          "bounds": {
+            "min": [
+              -0.205,
+              0,
+              -0.18
+            ],
+            "max": [
+              0.205,
+              0.51,
+              0.29250000000000004
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "flowing",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            -0.8
+          ],
+          "units": "rad",
+          "parts": [
+            "tap-closed",
+            "tap-open"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Retained lid hinges; tap lever rotates .8 rad. Close tap before opening vessel and close lid before tap service. No fluid, volume, filling, brewing, heater, electrical or food-safety model.",
+      "thumbnail": "assets/dining-beverage-urn/thumbnail.svg"
+    },
+    {
+      "id": "dining-tray-return",
+      "version": 1,
+      "dimensions": [
+        1.2,
+        1.28,
+        0.65
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "dining-tray-return",
+        "parts": 18,
+        "min": [
+          -0.6,
+          0,
+          -0.325
+        ],
+        "max": [
+          0.6,
+          1.28,
+          0.325
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "pushed": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.6,
+              1.28,
+              0.325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "sorting-top",
+              "vertices": [
+                [
+                  -0.55,
+                  1.28,
+                  -0.275
+                ],
+                [
+                  0.55,
+                  1.28,
+                  -0.275
+                ],
+                [
+                  0.55,
+                  1.28,
+                  0.275
+                ],
+                [
+                  -0.55,
+                  1.28,
+                  0.275
+                ]
+              ]
+            },
+            {
+              "id": "tray-bay",
+              "vertices": [
+                [
+                  -0.53,
+                  0.7325,
+                  -0.26
+                ],
+                [
+                  0.06999999999999998,
+                  0.7325,
+                  -0.26
+                ],
+                [
+                  0.06999999999999998,
+                  0.7325,
+                  0.26
+                ],
+                [
+                  -0.53,
+                  0.7325,
+                  0.26
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "pushed": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.6,
+              1.28,
+              0.325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "sorting-top",
+              "vertices": [
+                [
+                  -0.55,
+                  1.28,
+                  -0.275
+                ],
+                [
+                  0.55,
+                  1.28,
+                  -0.275
+                ],
+                [
+                  0.55,
+                  1.28,
+                  0.275
+                ],
+                [
+                  -0.55,
+                  1.28,
+                  0.275
+                ]
+              ]
+            },
+            {
+              "id": "tray-bay",
+              "vertices": [
+                [
+                  -0.53,
+                  0.7325,
+                  -0.26
+                ],
+                [
+                  0.06999999999999998,
+                  0.7325,
+                  -0.26
+                ],
+                [
+                  0.06999999999999998,
+                  0.7325,
+                  0.26
+                ],
+                [
+                  -0.53,
+                  0.7325,
+                  0.26
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "pushed",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0.95
+          ],
+          "units": "rad",
+          "parts": [
+            "flap-front",
+            "flap-in"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Pivoting waste flap above visible receiver and four pass-through tray bays. Sorting ledge and one empty tray bay accept props. No automatic cleaning, waste transfer, hygiene claim or contents removal.",
+      "thumbnail": "assets/dining-tray-return/thumbnail.svg"
+    },
+    {
+      "id": "dining-soup-kettle",
+      "version": 1,
+      "dimensions": [
+        0.43,
+        0.562695071,
+        0.433
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "dining-soup-kettle",
+        "parts": 11,
+        "min": [
+          -0.215,
+          0,
+          -0.215
+        ],
+        "max": [
+          0.215,
+          0.5626950705918479,
+          0.218
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "leftOpen": false,
+            "rightOpen": false,
+            "heating": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.215,
+              0,
+              -0.215
+            ],
+            "max": [
+              0.215,
+              0.377,
+              0.218
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "leftOpen": true,
+            "rightOpen": false,
+            "heating": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.215,
+              0,
+              -0.215
+            ],
+            "max": [
+              0.215,
+              0.5626950705918479,
+              0.218
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "leftOpen": false,
+            "rightOpen": true,
+            "heating": false
+          },
+          "steps": [
+            "right"
+          ],
+          "bounds": {
+            "min": [
+              -0.215,
+              0,
+              -0.215
+            ],
+            "max": [
+              0.215,
+              0.5626950705918479,
+              0.218
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "leftOpen": false,
+            "rightOpen": false,
+            "heating": true
+          },
+          "steps": [
+            "heat"
+          ],
+          "bounds": {
+            "min": [
+              -0.215,
+              0,
+              -0.215
+            ],
+            "max": [
+              0.215,
+              0.377,
+              0.218
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "leftOpen": true,
+            "rightOpen": true,
+            "heating": false
+          },
+          "steps": [
+            "toggle",
+            "right"
+          ],
+          "bounds": {
+            "min": [
+              -0.215,
+              0,
+              -0.215
+            ],
+            "max": [
+              0.215,
+              0.5626950705918479,
+              0.218
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "leftOpen": true,
+            "rightOpen": false,
+            "heating": true
+          },
+          "steps": [
+            "toggle",
+            "heat"
+          ],
+          "bounds": {
+            "min": [
+              -0.215,
+              0,
+              -0.215
+            ],
+            "max": [
+              0.215,
+              0.5626950705918479,
+              0.218
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "leftOpen": false,
+            "rightOpen": true,
+            "heating": true
+          },
+          "steps": [
+            "right",
+            "heat"
+          ],
+          "bounds": {
+            "min": [
+              -0.215,
+              0,
+              -0.215
+            ],
+            "max": [
+              0.215,
+              0.5626950705918479,
+              0.218
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "leftOpen": true,
+            "rightOpen": true,
+            "heating": true
+          },
+          "steps": [
+            "toggle",
+            "right",
+            "heat"
+          ],
+          "bounds": {
+            "min": [
+              -0.215,
+              0,
+              -0.215
+            ],
+            "max": [
+              0.215,
+              0.5626950705918479,
+              0.218
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "leftOpen",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            0,
+            -1.25
+          ],
+          "units": "rad",
+          "parts": [
+            "leftOpen-closed",
+            "leftOpen-open"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Two retained split lid leaves open independently for service; separate warming indication. Wide ladle-access vessel, not a rice/pressure cooker. No food, liquid, heating, thermostat, timing or food-safety simulation.",
+      "thumbnail": "assets/dining-soup-kettle/thumbnail.svg"
+    }
+  ]
+}

@@ -1,6 +1,26 @@
 # Catalog balance and next production priorities
 
-## Current review: family care room, 2026-11-30 04:00 KST
+## Current review: shared dining service, 2026-12-01 04:00 KST
+
+One cycle, UTC file date 2026-11-30. Clean fetched base `8f1926cc2ba5da6187a5ff289e90c9d90fa32ded`, one worktree, remote main only. Reviewed 310 previous source records, original room and 31 batch previews. [Brief](dining-brief-2026-11-30.md), [315-row inventory](catalog-inventory-2026-11-30.md), [audit](dining-catalog-audit.json), [production](dining-2026-11-30.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 296 | 112 | 56 | 128 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 315 | 114 | 59 | 142 |
+
+Five original service configurations complete food distribution and tray return beyond existing preparation, café and retail equipment: hot-well counter, plate elevator, beverage urn, tray return and split-lid soup kettle. New 0 S / 3 M / 2 L, all operating depictions, twenty poses. Twelve reused instances from eight IDs supply dining, counter, props and rear wall. Internal plates, pans and waste receiver are not extra counts. Five short of ten because generic tables, carts, cabinets, cups and small variants would duplicate established sources. Small share 38.5% → 37.8%. Last ten actual music–dining batches: **79 sources (7 S / 21 M / 51 L)**. Thirty-two batches contribute 295 sources plus original lamp. Overlapping H/O/C tags 260/136/296 do not count finished rooms.
+
+**Next priorities:**
+
+1. Assess reading/library or parcel fulfilment roles against existing office archives, retail shelving and lobby logistics before another theme; add distinct access/handling functions rather than shelf variants. Food-service breadth now exists.
+2. Consider deeper state semantics for existing process equipment: elapsed progress, pause/cancel and persistent quantities remain absent. Indicator endpoints must not be described as physical operation.
+3. Joined enclosure construction, arbitrary support-authoring UI and continuous clearance remain gaps. Preserve scope; no unsolicited separate game prototype. Existing cutaway wall panels are reusable fixtures, not a complete building system.
+
+
+## Historical review: family care room, 2026-11-30 04:00 KST
 
 Only this cycle; UTC file date 2026-11-29. Clean fetched base `84b71c7be8876f8fabf6e4d94b924add9f9537c6`, one worktree, remote main only, no open PRs. Reviewed all 302 prior records and original room plus 30 batch overviews. [Brief](family-brief-2026-11-29.md), [310-row inventory](catalog-inventory-2026-11-29.md), [audit](family-catalog-audit.json), [production](family-2026-11-29.md).
 
