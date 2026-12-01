@@ -315,6 +315,12 @@
     "dining-plate-elevator/asset.json",
     "dining-beverage-urn/asset.json",
     "dining-tray-return/asset.json",
-    "dining-soup-kettle/asset.json"
+    "dining-soup-kettle/asset.json",
+    "reading-carrel/asset.json",
+    "reading-book-trolley/asset.json",
+    "reading-scanner/asset.json",
+    "reading-microfilm-reader/asset.json",
+    "reading-periodical-display/asset.json",
+    "reading-atlas-stand/asset.json"
   ]
 }

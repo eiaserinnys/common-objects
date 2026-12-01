@@ -1,0 +1,93 @@
+{
+  "checks": [
+    "3 capture refusal preserves scene",
+    "3 toggle refusal preserves scene",
+    "4 advance refusal preserves scene",
+    "4 toggle refusal preserves scene",
+    "6 toggle refusal preserves scene",
+    "object-1: all 1 reachable poses in four camera directions",
+    "object-2: all 2 reachable poses in four camera directions",
+    "object-3: all 3 reachable poses in four camera directions",
+    "object-4: all 3 reachable poses in four camera directions",
+    "object-5: all 2 reachable poses in four camera directions",
+    "object-6: all 2 reachable poses in four camera directions",
+    "36 mixed instances: independent states and detached copies restore exactly",
+    "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+    "rotated hosts, seven supported props, trolley brake, scanner and reader restore; occupied stand rejects; grounded ruler stays; copied scanner independent; released moved trolley carries tray; second restore exact",
+    "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+  ],
+  "individualFourAngleCaptures": 52,
+  "pixelChanges": [
+    {
+      "id": "reading-book-trolley",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        1038,
+        534,
+        1388,
+        521
+      ]
+    },
+    {
+      "id": "reading-scanner",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        15152,
+        12509,
+        6618,
+        8752
+      ]
+    },
+    {
+      "id": "reading-scanner",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        15494,
+        12615,
+        6618,
+        8817
+      ]
+    },
+    {
+      "id": "reading-microfilm-reader",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        26034,
+        8031,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "reading-microfilm-reader",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        28297,
+        9414,
+        0,
+        96
+      ]
+    },
+    {
+      "id": "reading-periodical-display",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        10523,
+        3605,
+        117,
+        720
+      ]
+    },
+    {
+      "id": "reading-atlas-stand",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        29961,
+        15258,
+        14523,
+        12871
+      ]
+    }
+  ],
+  "errors": []
+}

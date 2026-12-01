@@ -1,0 +1,677 @@
+{
+  "batch": "reading-2026-12-01",
+  "count": 6,
+  "poses": 13,
+  "objects": [
+    {
+      "id": "reading-carrel",
+      "version": 1,
+      "dimensions": [
+        1.2,
+        1.27,
+        0.75
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "reading-carrel",
+        "parts": 9,
+        "min": [
+          -0.6,
+          0,
+          -0.375
+        ],
+        "max": [
+          0.6,
+          1.27,
+          0.375
+        ]
+      },
+      "states": [
+        {
+          "state": {},
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.375
+            ],
+            "max": [
+              0.6,
+              1.27,
+              0.375
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "desktop",
+              "vertices": [
+                [
+                  -0.55,
+                  0.75,
+                  -0.325
+                ],
+                [
+                  0.55,
+                  0.75,
+                  -0.325
+                ],
+                [
+                  0.55,
+                  0.75,
+                  0.325
+                ],
+                [
+                  -0.55,
+                  0.75,
+                  0.325
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [],
+      "interactionNote": "Fixed privacy panels, work surface and open knee space. Intentionally static. No acoustic isolation, connectivity or occupancy model.",
+      "thumbnail": "assets/reading-carrel/thumbnail.svg"
+    },
+    {
+      "id": "reading-book-trolley",
+      "version": 1,
+      "dimensions": [
+        0.85,
+        1.02,
+        0.61
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "reading-book-trolley",
+        "parts": 21,
+        "min": [
+          -0.425,
+          0,
+          -0.29
+        ],
+        "max": [
+          0.425,
+          1.02,
+          0.32
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "braked": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.425,
+              0,
+              -0.29
+            ],
+            "max": [
+              0.425,
+              1.02,
+              0.32
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "bottom-shelf",
+              "vertices": [
+                [
+                  -0.36,
+                  0.105,
+                  -0.23
+                ],
+                [
+                  0.36,
+                  0.105,
+                  -0.23
+                ],
+                [
+                  0.36,
+                  0.105,
+                  0.23
+                ],
+                [
+                  -0.36,
+                  0.105,
+                  0.23
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "braked": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.425,
+              0,
+              -0.29
+            ],
+            "max": [
+              0.425,
+              1.02,
+              0.32
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "bottom-shelf",
+              "vertices": [
+                [
+                  -0.36,
+                  0.105,
+                  -0.23
+                ],
+                [
+                  0.36,
+                  0.105,
+                  -0.23
+                ],
+                [
+                  0.36,
+                  0.105,
+                  0.23
+                ],
+                [
+                  -0.36,
+                  0.105,
+                  0.23
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "braked",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.065,
+            0.035
+          ],
+          "units": "m",
+          "parts": [
+            "brake-up",
+            "brake-down"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Opposed inclined shelves retain books against lips; end handles and lower horizontal supply deck. Brake changes pedal and locks placement controls. No rolling physics, wheel steering or book inventory.",
+      "thumbnail": "assets/reading-book-trolley/thumbnail.svg"
+    },
+    {
+      "id": "reading-scanner",
+      "version": 1,
+      "dimensions": [
+        0.64,
+        0.66,
+        0.58
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "reading-scanner",
+        "parts": 20,
+        "min": [
+          -0.32,
+          0,
+          -0.29
+        ],
+        "max": [
+          0.32,
+          0.66,
+          0.29
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "closed": false,
+            "captured": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.32,
+              0,
+              -0.29
+            ],
+            "max": [
+              0.32,
+              0.66,
+              0.29
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "captured": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.32,
+              0,
+              -0.29
+            ],
+            "max": [
+              0.32,
+              0.66,
+              0.29
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "captured": true
+          },
+          "steps": [
+            "toggle",
+            "capture"
+          ],
+          "bounds": {
+            "min": [
+              -0.32,
+              0,
+              -0.29
+            ],
+            "max": [
+              0.32,
+              0.66,
+              0.29
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "closed",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            -1.15,
+            0
+          ],
+          "units": "rad",
+          "parts": [
+            "up-rear",
+            "down-rear"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Overhead camera and retained hinged compression frame over sample. Lower frame before capture indication; reset capture before opening. No transparent glazing, actual image acquisition, OCR, files, network or scanning time.",
+      "thumbnail": "assets/reading-scanner/thumbnail.svg"
+    },
+    {
+      "id": "reading-microfilm-reader",
+      "version": 1,
+      "dimensions": [
+        0.64,
+        0.63,
+        0.56
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "reading-microfilm-reader",
+        "parts": 29,
+        "min": [
+          -0.32,
+          0,
+          -0.28
+        ],
+        "max": [
+          0.32,
+          0.63,
+          0.28
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "powered": false,
+            "stepped": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.32,
+              0,
+              -0.28
+            ],
+            "max": [
+              0.32,
+              0.63,
+              0.28
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "powered": true,
+            "stepped": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.32,
+              0,
+              -0.28
+            ],
+            "max": [
+              0.32,
+              0.63,
+              0.28
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "powered": true,
+            "stepped": true
+          },
+          "steps": [
+            "toggle",
+            "advance"
+          ],
+          "bounds": {
+            "min": [
+              -0.32,
+              0,
+              -0.28
+            ],
+            "max": [
+              0.32,
+              0.63,
+              0.28
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "stepped",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0,
+            1.5707963267948966
+          ],
+          "units": "rad",
+          "parts": [
+            "first--0.2-spoke",
+            "next--0.2-spoke"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Power illuminates an illustrative frame; advance rotates retained reel spokes and changes frame marks together. Return frame before power off. No real film transport, image retrieval, text recognition, file storage or continuous reel motion.",
+      "thumbnail": "assets/reading-microfilm-reader/thumbnail.svg"
+    },
+    {
+      "id": "reading-periodical-display",
+      "version": 1,
+      "dimensions": [
+        0.86,
+        1.415,
+        0.77
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "reading-periodical-display",
+        "parts": 18,
+        "min": [
+          -0.43,
+          0,
+          -0.28
+        ],
+        "max": [
+          0.43,
+          1.415,
+          0.49000000000000005
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "out": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.43,
+              0,
+              -0.28
+            ],
+            "max": [
+              0.43,
+              1.415,
+              0.405
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "out": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.43,
+              0,
+              -0.28
+            ],
+            "max": [
+              0.43,
+              1.415,
+              0.49000000000000005
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "out",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            0,
+            0.25
+          ],
+          "units": "m",
+          "parts": [
+            "in-display",
+            "out-display"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Two inclined front-facing display rows and retained lower pull-out tray moving .25 m. No publication contents counted; no inventory, soft-page motion or detachable shelf.",
+      "thumbnail": "assets/reading-periodical-display/thumbnail.svg"
+    },
+    {
+      "id": "reading-atlas-stand",
+      "version": 1,
+      "dimensions": [
+        1,
+        1.052150446,
+        0.75
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "reading-atlas-stand",
+        "parts": 7,
+        "min": [
+          -0.5,
+          0,
+          -0.375
+        ],
+        "max": [
+          0.5,
+          1.0521504457607944,
+          0.375
+        ]
+      },
+      "states": [
+        {
+          "state": {
+            "tilted": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.5,
+              0,
+              -0.375
+            ],
+            "max": [
+              0.5,
+              0.9400000000000001,
+              0.375
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "reading-deck",
+              "vertices": [
+                [
+                  -0.45,
+                  0.9075,
+                  -0.315
+                ],
+                [
+                  0.45,
+                  0.9075,
+                  -0.315
+                ],
+                [
+                  0.45,
+                  0.9075,
+                  0.315
+                ],
+                [
+                  -0.45,
+                  0.9075,
+                  0.315
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "tilted": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.5,
+              0,
+              -0.3522126937414833
+            ],
+            "max": [
+              0.5,
+              1.0521504457607944,
+              0.3648687898665144
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "tilted",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0.4
+          ],
+          "units": "rad",
+          "parts": [
+            "level-deck",
+            "tilted-deck"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Whole large-document deck and retaining lip pivot .40 rad. Horizontal attachment surface is unavailable while tilted; attached props block tilt. No slope parenting, paper deformation, friction or load certification.",
+      "thumbnail": "assets/reading-atlas-stand/thumbnail.svg"
+    }
+  ]
+}

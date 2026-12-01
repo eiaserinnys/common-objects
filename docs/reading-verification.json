@@ -1,0 +1,173 @@
+{
+  "cycle": "2026-12-02 04:00 KST",
+  "base": "360268356bdfde72611a2e980955e6b6ea2ff453",
+  "accepted": 6,
+  "targetShortfall": 4,
+  "reason": "Six distinct reference-room access/handling configurations; generic tables, shelves, seats, lamps and stationery reused.",
+  "independent": 302,
+  "registrations": 321,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 2,
+    "large": 4
+  },
+  "sceneInstances": 18,
+  "reusedSourceIds": 10,
+  "reusedInstances": 12,
+  "reachablePoses": 13,
+  "tests": {
+    "fullPassed": 256,
+    "fullFailed": 0,
+    "readingTestsIncluded": 9,
+    "catalogRegistrations": 321,
+    "build": "passed",
+    "builtInputBytesMatch": 14
+  },
+  "browser": {
+    "checks": [
+      "3 capture refusal preserves scene",
+      "3 toggle refusal preserves scene",
+      "4 advance refusal preserves scene",
+      "4 toggle refusal preserves scene",
+      "6 toggle refusal preserves scene",
+      "object-1: all 1 reachable poses in four camera directions",
+      "object-2: all 2 reachable poses in four camera directions",
+      "object-3: all 3 reachable poses in four camera directions",
+      "object-4: all 3 reachable poses in four camera directions",
+      "object-5: all 2 reachable poses in four camera directions",
+      "object-6: all 2 reachable poses in four camera directions",
+      "36 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "rotated hosts, seven supported props, trolley brake, scanner and reader restore; occupied stand rejects; grounded ruler stays; copied scanner independent; released moved trolley carries tray; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 52,
+    "pixelChanges": [
+      {
+        "id": "reading-book-trolley",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          1038,
+          534,
+          1388,
+          521
+        ]
+      },
+      {
+        "id": "reading-scanner",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          15152,
+          12509,
+          6618,
+          8752
+        ]
+      },
+      {
+        "id": "reading-scanner",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          15494,
+          12615,
+          6618,
+          8817
+        ]
+      },
+      {
+        "id": "reading-microfilm-reader",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          26034,
+          8031,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "reading-microfilm-reader",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          28297,
+          9414,
+          0,
+          96
+        ]
+      },
+      {
+        "id": "reading-periodical-display",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          10523,
+          3605,
+          117,
+          720
+        ]
+      },
+      {
+        "id": "reading-atlas-stand",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          29961,
+          15258,
+          14523,
+          12871
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 18,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "visualReview": [
+    "all three four-direction pose contact sheets",
+    "four whole-room directions",
+    "combined translated/rotated hosts and seven support relations",
+    "mobile 390px"
+  ],
+  "issuesCorrected": [
+    "trolley central spine moved clear of supported tray",
+    "scanner frame touches sample edges"
+  ],
+  "excludedLegacyIssue": "Unchanged stationery-bookend unused top support failed strict solid geometry check; not used in accepted fixture.",
+  "limits": [
+    "fictional estimated dimensions",
+    "SVG coordinate projection, not GLB",
+    "no OCR, document capture/files, retrieval, elapsed progress or actual film transport",
+    "no slope attachments, physics, swept collision or general collision prevention",
+    "no low-end device performance measurement",
+    "rear-wall cutaway, not complete building system"
+  ],
+  "sha256": {
+    "assets/reading-atlas-stand/asset.json": "bbbacf9f5ac993c371d9347f15d759f3de2af5bc09842e8511167c996c25e34b",
+    "assets/reading-atlas-stand/thumbnail.svg": "dc41b5051b94ef6d8f106036cbb41207df4aa8db2929de1012cb9137551eb5d8",
+    "assets/reading-book-trolley/asset.json": "19714d1d79b807d76bf1965ea2f4b87ea137889d22726985c07a7b0f5f4db080",
+    "assets/reading-book-trolley/thumbnail.svg": "7aee043365fa5d723f88643a7b13411e0be496814341144b3ddb98b7c1a934eb",
+    "assets/reading-carrel/asset.json": "3aef3b807b3da6a8a28efd14b43d3fab071ac666484d212cf8a71ee66f72e5c5",
+    "assets/reading-carrel/thumbnail.svg": "b02ae34cd454c4dc9412b3f213927d60b37c83f4cc0bb8e0723e28855f4f2937",
+    "assets/reading-interior/assembly.json": "180159b3d7eefa656937c28938a70e463ec1d65933f1c6a2696aa1ccb4aaa45d",
+    "assets/reading-microfilm-reader/asset.json": "bf882f786793379ee72cdaae3ba5d0229b653d135903cf1768471cff3ba5776b",
+    "assets/reading-microfilm-reader/thumbnail.svg": "de1eb20911d5030ddcb04143b5cbcf8b9b828aca22a076e2d25d3b7da5993ca2",
+    "assets/reading-periodical-display/asset.json": "91529a0574bf9fc4fc90f76167e233cb5545ce6770d92b297e73fc71ee8d6a1d",
+    "assets/reading-periodical-display/thumbnail.svg": "11d3a852da7ef54556e1ebc6b36668f2ecef30127e33ddbf9056d80d4171c360",
+    "assets/reading-scanner/asset.json": "64539fb465d362c916e1dbde6cbdcd5c545470c47bd780084811f375b4e7a301",
+    "assets/reading-scanner/thumbnail.svg": "2e0c8773be2519693854e1aa70b12f8b6b92b1e3a3eae6b129bf6920997c2950",
+    "preview/reading.html": "b362dd1805b1639e83c25eff5fbd4b27c063cc331eadf6f320cf25689ec8f3df",
+    "scripts/batches/reading-2026-12-01.mjs": "1f8e75151e764548bb12d1893f37ec8e0d5ea05e0d97d09874e00b0685b8fe76",
+    "scripts/reading-browser-check.py": "b1a98c0fcc07dd14104384334403ceb4f020322499cd284eca958674efc26e81",
+    "scripts/reading-check.mjs": "39df9e6866c415287a23a40e2a87d518608e796f0ec1142c64228fb55e424fe4",
+    "scripts/reading-inventory.py": "df1b7817e50f05894b0015bb858f72ca8388de874d667218c006f7e7265677ab",
+    "scripts/reading-room-check.py": "02ee7bb91e91288f4800f94433a4d6f1cc92f44a935caece035b14412473c428",
+    "scripts/reading-scene.mjs": "1b3e927b15139c6457216781f840e452bc6bad665e7c101c2a76ee742d687cb3",
+    "tests/reading.test.js": "63078dbfcee34bea0ff72e061178cbb51ae6a4a0ec176d795cf67e37edb7afb3"
+  }
+}

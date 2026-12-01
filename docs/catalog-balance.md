@@ -1,6 +1,26 @@
 # Catalog balance and next production priorities
 
-## Current review: shared dining service, 2026-12-01 04:00 KST
+## Current review: reading and reference room, 2026-12-02 04:00 KST
+
+One cycle, UTC file date 2026-12-01. Clean fetched base `360268356bdfde72611a2e980955e6b6ea2ff453`, one worktree, remote main only. Reconciled all 315 prior records and inspected original room plus 32 batch overviews. [Brief](reading-brief-2026-12-01.md), [321-row inventory](catalog-inventory-2026-12-01.md), [audit](reading-catalog-audit.json), [production](reading-2026-12-01.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 302 | 112 | 58 | 132 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 321 | 114 | 61 | 146 |
+
+Six original reference-room configurations add privacy, opposed book transport, overhead capture, reel-based reference viewing, front-facing periodical access and large-document tilt. They complement existing office sorting/archive furniture rather than duplicate shelves, task chairs, lamps, books or small stationery. New 0 S / 2 M / 4 L; five operating depictions and one static carrel, thirteen poses. Twelve reused instances from ten IDs furnish eighteen placements and seven support relations. Four below ten to avoid near-duplicate storage and small tools. Internal sample/reels/lips are parts. Small share 37.8% → 37.1%. Last ten actual lobby–reading batches: **75 sources (6 S / 22 M / 47 L)**. Thirty-three batches contribute 301 sources plus original lamp. H/O/C candidate tags overlap: 264/142/302, not completed-room counts.
+
+**Next priorities:**
+
+1. Assess packing/fulfilment or maintenance workflow gaps against existing lobby parcel equipment, retail conveyor and repair tools; add genuinely missing handling roles, not another cart or cupboard.
+2. Revisit existing process semantics and legacy support metadata deliberately with immutable version history. Indicators and discrete reel/capture endpoints do not implement OCR, files or elapsed progress.
+3. General attachment-authoring controls, full joined enclosures and continuous collision remain absent. Preserve scope; no separate unsolicited game prototype. Current rear-wall cutaways are demonstration assemblies, not new whole-room counts.
+
+
+## Historical review: shared dining service, 2026-12-01 04:00 KST
 
 One cycle, UTC file date 2026-11-30. Clean fetched base `8f1926cc2ba5da6187a5ff289e90c9d90fa32ded`, one worktree, remote main only. Reviewed 310 previous source records, original room and 31 batch previews. [Brief](dining-brief-2026-11-30.md), [315-row inventory](catalog-inventory-2026-11-30.md), [audit](dining-catalog-audit.json), [production](dining-2026-11-30.md).
 
