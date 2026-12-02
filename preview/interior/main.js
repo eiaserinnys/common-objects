@@ -255,8 +255,10 @@ async function boot(){
   try{
     renderer||=createGLRenderer(canvas);
     catalog||=createCatalog({colors,opener:hud.button('add'),compact,onPick:id=>attempt(()=>add(id))});
-    app.roomTypes||=await loadRoomTypes(new URL(root.dataset.rooms,document.baseURI));
-    app.assets||=await loadAssets(new URL(root.dataset.assets,document.baseURI),hud.progress);
+    [app.roomTypes,app.assets]=await Promise.all([
+      app.roomTypes||loadRoomTypes(new URL(root.dataset.rooms,document.baseURI)),
+      app.assets||loadAssets(new URL(root.dataset.assets,document.baseURI),hud.progress),
+    ]);
     app.ready=true;
     openSeed(new URLSearchParams(location.hash.slice(1)).get('seed')||lastSeed()||newSeed());
     exposeDebug({app,canvas,pickAt,project,visibility});
