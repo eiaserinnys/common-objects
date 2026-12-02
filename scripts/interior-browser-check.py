@@ -426,7 +426,10 @@ def waiting_and_failures(run):
         page.route(is_assets, lambda route: held.append(route))
         page.goto(run.base)
         page.wait_for_selector('#loading')
-        page.wait_for_timeout(500)
+        for _ in range(200):
+            if held:
+                break
+            page.wait_for_timeout(100)
         check(held and page.locator('#toolbar').is_visible() and page.locator('#progress').is_visible(), 'loading scene lacks the final frame')
         check(page.get_attribute('[data-command="add"]', 'aria-disabled') == 'true', 'toolbar is enabled while loading')
         run.capture(page, name)
