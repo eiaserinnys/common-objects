@@ -717,5 +717,11 @@
       -0.41,
       0.6
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "study"
+    ]
+  }
 }

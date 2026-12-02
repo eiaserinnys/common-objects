@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "rooms": [
+    {
+      "key": "living",
+      "name": "거실",
+      "color": "#d9c3a0",
+      "minArea": 24,
+      "count": [
+        13,
+        20
+      ],
+      "pairs": []
+    },
+    {
+      "key": "bedroom",
+      "name": "침실",
+      "color": "#c9bfd6",
+      "minArea": 18,
+      "count": [
+        13,
+        19
+      ],
+      "pairs": [
+        {
+          "table": "bedroom-dressing-desk",
+          "seat": "cafe-dining-chair",
+          "count": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "family",
+      "name": "아이방",
+      "color": "#f0d3b8",
+      "minArea": 18,
+      "count": [
+        13,
+        19
+      ],
+      "pairs": []
+    },
+    {
+      "key": "kitchen",
+      "name": "주방",
+      "color": "#d6cfae",
+      "minArea": 22,
+      "count": [
+        17,
+        24
+      ],
+      "pairs": []
+    },
+    {
+      "key": "dining",
+      "name": "식당",
+      "color": "#cfae8c",
+      "minArea": 22,
+      "count": [
+        14,
+        21
+      ],
+      "pairs": [
+        {
+          "table": "workplace-meeting-table",
+          "seat": "cafe-dining-chair",
+          "count": [
+            4,
+            6
+          ]
+        },
+        {
+          "table": "cafe-pedestal-table",
+          "seat": "cafe-dining-chair",
+          "count": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bathroom",
+      "name": "욕실",
+      "color": "#b9d2d4",
+      "minArea": 17,
+      "count": [
+        13,
+        19
+      ],
+      "pairs": []
+    },
+    {
+      "key": "study",
+      "name": "서재",
+      "color": "#b99f7f",
+      "minArea": 18,
+      "count": [
+        14,
+        20
+      ],
+      "pairs": [
+        {
+          "table": "reading-carrel",
+          "seat": "workplace-task-chair",
+          "count": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "office",
+      "name": "사무실",
+      "color": "#b8c2c8",
+      "minArea": 24,
+      "count": [
+        15,
+        22
+      ],
+      "pairs": [
+        {
+          "table": "workplace-meeting-table",
+          "seat": "workplace-task-chair",
+          "count": [
+            4,
+            6
+          ]
+        },
+        {
+          "table": "workplace-desk",
+          "seat": "workplace-task-chair",
+          "count": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "laundry",
+      "name": "세탁실",
+      "color": "#c4d6cc",
+      "minArea": 18,
+      "count": [
+        14,
+        20
+      ],
+      "pairs": []
+    },
+    {
+      "key": "music",
+      "name": "음악실",
+      "color": "#c7a6a0",
+      "minArea": 22,
+      "count": [
+        12,
+        17
+      ],
+      "pairs": []
+    },
+    {
+      "key": "play",
+      "name": "놀이방",
+      "color": "#a9c2a4",
+      "minArea": 26,
+      "count": [
+        14,
+        20
+      ],
+      "pairs": [
+        {
+          "table": "cafe-pedestal-table",
+          "seat": "cafe-dining-chair",
+          "count": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fitness",
+      "name": "운동실",
+      "color": "#aab4c4",
+      "minArea": 24,
+      "count": [
+        14,
+        20
+      ],
+      "pairs": []
+    },
+    {
+      "key": "workshop",
+      "name": "공방",
+      "color": "#c2b194",
+      "minArea": 24,
+      "count": [
+        16,
+        23
+      ],
+      "pairs": [
+        {
+          "table": "utility-folding-table",
+          "seat": "repair-mechanic-stool",
+          "count": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "key": "greenhouse",
+      "name": "온실",
+      "color": "#a8bd8d",
+      "minArea": 20,
+      "count": [
+        14,
+        21
+      ],
+      "pairs": []
+    },
+    {
+      "key": "cafe",
+      "name": "카페",
+      "color": "#c79f7b",
+      "minArea": 26,
+      "count": [
+        17,
+        24
+      ],
+      "pairs": [
+        {
+          "table": "cafe-pedestal-table",
+          "seat": "cafe-dining-chair",
+          "count": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shop",
+      "name": "상점",
+      "color": "#d3c9b6",
+      "minArea": 24,
+      "count": [
+        13,
+        19
+      ],
+      "pairs": []
+    },
+    {
+      "key": "salon",
+      "name": "미용실",
+      "color": "#d8b6c1",
+      "minArea": 22,
+      "count": [
+        14,
+        20
+      ],
+      "pairs": [
+        {
+          "table": "salon-manicure-table",
+          "seat": "cafe-dining-chair",
+          "count": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pet",
+      "name": "반려동물실",
+      "color": "#d9cb98",
+      "minArea": 20,
+      "count": [
+        13,
+        18
+      ],
+      "pairs": []
+    },
+    {
+      "key": "lobby",
+      "name": "로비",
+      "color": "#c9c6bd",
+      "minArea": 17,
+      "count": [
+        13,
+        18
+      ],
+      "pairs": []
+    },
+    {
+      "key": "plantroom",
+      "name": "기계실",
+      "color": "#a9aaa2",
+      "minArea": 20,
+      "count": [
+        13,
+        17
+      ],
+      "pairs": []
+    }
+  ]
+}

@@ -7,7 +7,7 @@ import {loweredWalls,wallBoxes,floorBoxes,hiddenInstances} from '../../renderer/
 import {pickInstance,descendsFrom} from '../../renderer/interior/pick.js';
 import {roleOf} from '../../renderer/interior/place.js';
 import {addAsset,duplicateInstance,moveInstance,dropProp,rotateInstance,removeInstance,runAction,roomAt,canMove,canRotate,canDelete} from '../../renderer/interior/edit.js';
-import {loadAssets} from './load.js';
+import {loadAssets,loadRoomTypes} from './load.js';
 import {lastSeed,savedScene,rememberSeed,saveSeedScene} from './storage.js';
 import {attachGestures} from './gestures.js';
 import {createHud} from './hud.js';
@@ -25,7 +25,7 @@ const color=name=>{
 const colors={background:color('--color-bg'),surface:color('--color-surface'),ink:color('--color-ink'),accent:color('--color-accent')};
 
 const app={
-  ready:false,assets:null,plan:null,seed:null,instances:[],selected:null,wallMode:'cut',
+  ready:false,assets:null,roomTypes:null,plan:null,seed:null,instances:[],selected:null,wallMode:'cut',
   camera:{yaw:-.5,pitch:.95,distance:40,target:[0,0,0]},atHome:true,undo:[],redo:[],drag:null,
 };
 let renderer=null,catalog=null,sceneryKey='',frame=0;
@@ -93,7 +93,7 @@ function home(){
   app.atHome=true;redraw();
 }
 function openSeed(seed){
-  const scene=generateScene(seed,app.assets),saved=savedScene(scene.seed);
+  const scene=generateScene(seed,app.assets,app.roomTypes),saved=savedScene(scene.seed);
   let instances=scene.instances;
   if(saved){
     try{instances=loadScene(saved,app.assets);}
@@ -108,7 +108,7 @@ function travel(from,to){
   const state=from.pop();
   to.push(snapshot());
   const moved=state.seed!==app.seed;
-  if(moved)usePlan(state.seed,generateScene(state.seed,app.assets).plan);
+  if(moved)usePlan(state.seed,generateScene(state.seed,app.assets,app.roomTypes).plan);
   Object.assign(app,{instances:state.instances,selected:state.instances.some(i=>i.id===state.selected)?state.selected:null});
   persist();
   if(moved)home();
@@ -136,7 +136,7 @@ const commands={
     openSeed(newSeed());
   },
   walls(){app.wallMode=app.wallMode==='cut'?'full':'cut';refresh();},
-  add(){if(catalog.isOpen())catalog.close();else catalog.open(app.assets);redraw();},
+  add(){if(catalog.isOpen())catalog.close();else catalog.open(app.assets,app.roomTypes);redraw();},
   close(){catalog.close();redraw();},
   undo(){travel(app.undo,app.redo);},
   redo(){travel(app.redo,app.undo);},
@@ -255,6 +255,7 @@ async function boot(){
   try{
     renderer||=createGLRenderer(canvas);
     catalog||=createCatalog({colors,opener:hud.button('add'),compact,onPick:id=>attempt(()=>add(id))});
+    app.roomTypes||=await loadRoomTypes(new URL(root.dataset.rooms,document.baseURI));
     app.assets||=await loadAssets(new URL(root.dataset.assets,document.baseURI),hud.progress);
     app.ready=true;
     openSeed(new URLSearchParams(location.hash.slice(1)).get('seed')||lastSeed()||newSeed());

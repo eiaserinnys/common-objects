@@ -697,5 +697,11 @@
       -0.205,
       0.2925
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "dining"
+    ],
+    "role": "prop"
+  }
 }

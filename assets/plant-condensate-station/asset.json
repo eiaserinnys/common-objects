@@ -677,5 +677,11 @@
       -0.255,
       0.213
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "plantroom"
+    ],
+    "role": "free"
+  }
 }

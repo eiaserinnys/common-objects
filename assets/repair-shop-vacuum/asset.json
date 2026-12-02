@@ -815,5 +815,11 @@
       -0.444194443,
       0.5075
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "workshop",
+      "plantroom"
+    ]
+  }
 }

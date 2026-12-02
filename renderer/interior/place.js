@@ -2,11 +2,12 @@ import {createInstance} from '../model.js';
 import {transform,point} from '../geometry.js';
 import {instanceBounds,matches} from '../metric-state.js';
 import {resolveAttachments} from '../attachments.js';
-import {STRUCTURAL_ASSETS,ROLE_OVERRIDES,MOUNT_HEIGHTS} from './rooms.js';
+import {STRUCTURAL_ASSETS} from './rooms.js';
 
 export const WALL_HEIGHT=2.4;
 export const WALL_HALF=.06;
 const INSET=.1,GAP=.04,DOOR_CLEARANCE=1.06,TALL=1.1;
+const MOUNT_CENTRE=1.5,MOUNT_CLEARANCE=.1;
 const QUARTER=Math.PI/2;
 
 export const round=(v,scale=1000)=>Math.round(v*scale)/scale+0;
@@ -41,7 +42,7 @@ export function defaultBounds(asset){
 }
 
 export function roleOf(asset){
-  if(ROLE_OVERRIDES[asset.id])return ROLE_OVERRIDES[asset.id];
+  if(asset.interior.role)return asset.interior.role;
   const anchor=asset.mountAnchors?.[0];
   if(anchor)return anchor.kind==='soffit'?'hang':'mount';
   const {min,max}=defaultBounds(asset),wide=Math.max(max[0]-min[0],max[2]-min[2]);
@@ -147,9 +148,15 @@ export function seatSpots(table,tableAsset,seatAsset,sides){
   return spots;
 }
 
+function mountHeight(asset){
+  const {min,max}=asset.bounds;
+  return asset.interior.mountHeight
+    ??Math.min(MOUNT_CENTRE-(min[1]+max[1])/2,WALL_HEIGHT-MOUNT_CLEARANCE-max[1])+asset.mountAnchors[0].position[1];
+}
+
 export function mountPose(asset,room,side,along){
-  const anchor=asset.mountAnchors[0],face=room.rect[side.edge]+side.sign*WALL_HALF;
-  const target=side.axis==='x'?[along,MOUNT_HEIGHTS[asset.id],face]:[face,MOUNT_HEIGHTS[asset.id],along];
+  const anchor=asset.mountAnchors[0],face=room.rect[side.edge]+side.sign*WALL_HALF,height=mountHeight(asset);
+  const target=side.axis==='x'?[along,height,face]:[face,height,along];
   const offset=point(turned(side.yaw),anchor.position);
   return {position:target.map((v,k)=>round(v-offset[k],1e6)),yaw:side.yaw};
 }

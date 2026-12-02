@@ -1,6 +1,6 @@
 import {createInstance} from '../model.js';
 import {resolveAttachments} from '../attachments.js';
-import {ROOM_TYPES} from './rooms.js';
+import {roomMembers} from './rooms.js';
 import {
   SIDES,area,centre,interiorOf,roleOf,round,footprintRect,occupancyOf,findFloorSpot,fitsFloor,
   seatSpots,mountPose,fixtureFits,alongRange,hangPosition,openSurfaces,placeOnSupport,switchMount,blindMount,
@@ -77,9 +77,9 @@ function placer(random,plan,room,assets,instances,usage,nextId){
   return {own,preferred,mounted,floor,onWall,hung,onSupport,withSeats};
 }
 
-export function furnishRoom(random,plan,room,assets,instances,usage,nextId){
-  const type=ROOM_TYPES[room.type],place=placer(random,plan,room,assets,instances,usage,nextId),{own}=place;
-  const pool=type.assets.map(id=>assets.get(id)),byRole=(...roles)=>pool.filter(a=>roles.includes(roleOf(a)));
+export function furnishRoom(random,plan,room,type,assets,instances,usage,nextId){
+  const place=placer(random,plan,room,assets,instances,usage,nextId),{own}=place;
+  const pool=roomMembers(assets,type.key),byRole=(...roles)=>pool.filter(a=>roles.includes(roleOf(a)));
   const spacious=Math.floor(Math.max(0,area(room.rect)-30)/6);
   const quota=Math.min(MOST-1,random.int(...type.count)+Math.max(0,13-plan.rooms.length)+spacious),listed=id=>pool.some(a=>a.id===id);
 

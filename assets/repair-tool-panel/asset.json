@@ -1994,5 +1994,11 @@
       -0.6,
       0.108
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "workshop"
+    ],
+    "mountHeight": 1.45
+  }
 }

@@ -492,5 +492,25 @@
       -0.91,
       0.04
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "bedroom",
+      "family",
+      "kitchen",
+      "dining",
+      "bathroom",
+      "study",
+      "office",
+      "laundry",
+      "music",
+      "fitness",
+      "workshop",
+      "cafe",
+      "salon",
+      "pet"
+    ],
+    "mountHeight": 2.25
+  }
 }

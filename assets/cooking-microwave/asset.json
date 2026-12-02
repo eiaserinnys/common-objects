@@ -1759,5 +1759,11 @@
       -0.305,
       0.6625
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "kitchen"
+    ],
+    "role": "prop"
+  }
 }

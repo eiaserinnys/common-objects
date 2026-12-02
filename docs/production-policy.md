@@ -20,6 +20,8 @@ Write a brief before modeling: intended space and activity, candidate anchors, r
 
 For machines and equipment, define an observable operation appropriate to the object (for example a drawer sliding, chair adjustment, printer paper path or appliance door/control state). Removing a crank, cover, handle, cushion or motor is a maintenance/disassembly state, **not proof of the machine's ordinary operation**. State keys with names like `cranked` do not establish motion. Static depictions are allowed when honestly labeled; do not claim an interaction the renderer cannot implement. Discrete state representations can be useful, but explain their semantics and limitations. Extend supported state/rendering behavior deliberately and validate it before claiming new capabilities; fixed-joint metadata alone does not implement articulation or physics.
 
+When creating each new metric asset, write its `interior.rooms` as described in [Interior hints](asset-spec.md#interior-hints).
+
 ## Preserve the technical and review contracts
 
 The [asset specification](asset-spec.md) remains authoritative: metre units, scale `[1,1,1]`, Y-up/XZ ground, contact-center origins, honest dimension estimates/calibration, bounds/clearance, support surfaces, part hierarchy/pivots/axes/state, immutable versions and provenance all remain required. Never resize objects independently to fit the camera. Keep source assets separate from renderer and preview UI.

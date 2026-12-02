@@ -6,6 +6,8 @@ async function read(url){
   return response.json();
 }
 
+export const loadRoomTypes=async url=>(await read(url)).rooms;
+
 export async function loadAssets(url,progress){
   const {assets:entries}=await read(url),list=[];
   for(let n=0;n<entries.length;n+=BATCH){

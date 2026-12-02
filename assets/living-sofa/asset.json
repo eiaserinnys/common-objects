@@ -614,5 +614,12 @@
       -1.05,
       0.43
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "salon",
+      "lobby"
+    ]
+  }
 }

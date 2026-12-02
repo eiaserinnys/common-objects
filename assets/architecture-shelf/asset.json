@@ -447,5 +447,19 @@
       -0.425,
       0.2725
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom",
+      "study",
+      "laundry",
+      "workshop",
+      "greenhouse",
+      "pet"
+    ],
+    "mountHeight": 1.45
+  }
 }

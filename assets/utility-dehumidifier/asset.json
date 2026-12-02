@@ -1089,5 +1089,11 @@
       -0.198,
       0.18
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "laundry"
+    ],
+    "role": "free"
+  }
 }

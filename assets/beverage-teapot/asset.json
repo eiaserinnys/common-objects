@@ -444,5 +444,13 @@
       -0.123651048,
       0.062
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "kitchen",
+      "dining",
+      "cafe"
+    ]
+  }
 }

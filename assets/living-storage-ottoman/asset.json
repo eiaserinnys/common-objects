@@ -632,5 +632,12 @@
       -0.37,
       0.27
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "family",
+      "play"
+    ]
+  }
 }

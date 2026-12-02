@@ -274,5 +274,12 @@
   ],
   "format": "metric-svg",
   "renderer": "renderer/svg.js",
-  "previousVersion": "versions/1.json"
+  "previousVersion": "versions/1.json",
+  "interior": {
+    "rooms": [
+      "living",
+      "bedroom",
+      "study"
+    ]
+  }
 }

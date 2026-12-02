@@ -978,5 +978,16 @@
       -0.43,
       0.109
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "bedroom",
+      "family",
+      "bathroom",
+      "study",
+      "fitness"
+    ],
+    "mountHeight": 0.45
+  }
 }

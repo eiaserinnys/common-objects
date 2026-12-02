@@ -243,5 +243,17 @@
       -1.2,
       0.0675
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "office",
+      "music",
+      "fitness",
+      "salon",
+      "lobby",
+      "plantroom"
+    ],
+    "role": "partition"
+  }
 }

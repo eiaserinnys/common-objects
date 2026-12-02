@@ -497,5 +497,12 @@
       -0.3,
       0.18
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "shop",
+      "lobby"
+    ],
+    "role": "free"
+  }
 }

@@ -754,5 +754,12 @@
       -0.45,
       0.184
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "study",
+      "office",
+      "shop"
+    ]
+  }
 }
