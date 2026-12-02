@@ -47,18 +47,22 @@
 <button type="button" class="icon" data-command="redo" aria-label="다시 하기" title="다시 하기 (Shift+Ctrl/⌘+Z)"><svg><use href="#icon-redo"/></svg></button>
 <button type="button" class="icon" data-command="home" aria-label="시점 처음으로" title="시점 처음으로"><svg><use href="#icon-home"/></svg></button>
 </div>
+<div id="scrim" class="scrim"></div>
 <dialog id="catalog" class="surface catalog" aria-label="물건 추가">
 <div class="catalog-head">
+<div class="search">
 <input id="search" type="search" aria-label="이름 검색" placeholder="이름 검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+<button id="search-clear" type="button" class="icon inset" aria-label="검색어 지우기" title="검색어 지우기" hidden><svg><use href="#icon-close"/></svg></button>
+</div>
 <button id="catalog-close" type="button" class="icon" aria-label="닫기" title="닫기 (Esc)"><svg><use href="#icon-close"/></svg></button>
 </div>
 <div id="catalog-scroll" class="catalog-scroll">
 <div id="chips" class="chips" role="group" aria-label="방 종류"></div>
 <ul id="items" class="items"></ul>
-<p id="empty" class="empty" hidden>결과 없음</p>
+<div id="empty" class="empty" hidden><p>결과 없음</p><button id="show-all" type="button" class="pill">전체 보기</button></div>
 </div>
 </dialog>
-<p id="toast" class="surface toast" role="status" aria-live="polite" hidden></p>
+<p id="toast" class="surface toast" role="status" aria-live="polite" tabindex="0" hidden></p>
 </main>
 </body>
 </html>

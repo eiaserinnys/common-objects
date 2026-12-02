@@ -3,6 +3,7 @@ import {createGLRenderer} from '../../renderer/interior/gl.js';
 import {FOV,viewMatrix,projectionMatrix} from '../../renderer/interior/camera.js';
 import {ROOM_TYPES,STRUCTURAL_ASSETS} from '../../renderer/interior/rooms.js';
 import {defaultBounds} from '../../renderer/interior/place.js';
+import {roving} from './hud.js';
 
 const SIZE=192;
 const $=id=>document.getElementById(id);
@@ -16,14 +17,16 @@ function thumbnails(colors){
     const {min,max}=defaultBounds(asset),radius=Math.hypot(...max.map((v,k)=>v-min[k]))/2;
     const instance=createInstance(asset,'thumbnail',max.map((v,k)=>-(v+min[k])/2/radius));
     instance.scale=[1/radius,1/radius,1/radius];
-    renderer.draw({...colors,background:colors.surface,view:viewMatrix(camera),projection:projectionMatrix(1),items:[{asset,instance}]});
+    renderer.draw({...colors,background:null,view:viewMatrix(camera),projection:projectionMatrix(1),items:[{asset,instance}]});
     target.getContext('2d').drawImage(canvas,0,0);
   };
 }
 
-export function createCatalog({colors,opener,narrow,onPick}){
-  const dialog=$('catalog'),search=$('search'),chips=$('chips'),list=$('items'),scroll=$('catalog-scroll'),stage=$('stage');
-  let entries=null,room=null;
+export function createCatalog({colors,opener,compact,onPick}){
+  const dialog=$('catalog'),search=$('search'),clear=$('search-clear'),chips=$('chips'),list=$('items'),scroll=$('catalog-scroll'),stage=$('stage');
+  const behind=['scene','selection','toolbar'].map($);
+  let entries=null,room=null,stopAt=null;
+  const pressed=()=>chips.querySelector('[aria-pressed="true"]');
 
   function filter(){
     const query=search.value.trim().toLowerCase(),members=room&&new Set(ROOM_TYPES[room].assets);
@@ -33,6 +36,13 @@ export function createCatalog({colors,opener,narrow,onPick}){
       if(!element.hidden)count++;
     }
     $('empty').hidden=count>0;
+    clear.hidden=!search.value;
+  }
+  function chooseRoom(key){
+    room=key;
+    for(const chip of chips.children)chip.setAttribute('aria-pressed',String(chip.dataset.room===(key||'')));
+    scroll.scrollTop=0;
+    filter();
   }
 
   function build(assets){
@@ -57,29 +67,43 @@ export function createCatalog({colors,opener,narrow,onPick}){
     list.replaceChildren(...entries.map(e=>e.element));
     chips.replaceChildren(...[[null,'전체'],...Object.entries(ROOM_TYPES).map(([key,type])=>[key,type.name])].map(([key,label])=>{
       const chip=document.createElement('button');
-      chip.type='button';chip.className='pill';chip.textContent=label;chip.setAttribute('aria-pressed',String(key===room));
-      chip.onclick=()=>{
-        room=key;
-        for(const other of chips.children)other.setAttribute('aria-pressed',String(other===chip));
-        scroll.scrollTop=0;
-        filter();
-      };
+      chip.type='button';chip.className='pill';chip.textContent=label;chip.dataset.room=key||'';
+      chip.onclick=()=>chooseRoom(key);
       return chip;
     }));
-    filter();
+    stopAt=roving(chips);
+    chooseRoom(room);
   }
 
   search.addEventListener('input',filter);
+  function emptySearch(){
+    search.value='';
+    filter();
+    search.focus();
+  }
+  clear.addEventListener('click',emptySearch);
+  $('show-all').addEventListener('click',()=>{
+    chooseRoom(null);
+    stopAt(pressed());
+    emptySearch();
+  });
+  chips.addEventListener('focusout',event=>{if(!chips.contains(event.relatedTarget))stopAt(pressed());});
+
+  const modal=()=>dialog.open&&compact.matches;
+  const confine=()=>behind.forEach(element=>element.inert=modal());
+  compact.addEventListener('change',confine);
   function close(){
     if(!dialog.open)return;
     dialog.close();stage.classList.remove('has-panel');opener.setAttribute('aria-expanded','false');
+    confine();
     opener.focus();
   }
   function open(assets){
     if(dialog.open)return;
     dialog.show();stage.classList.add('has-panel');opener.setAttribute('aria-expanded','true');
+    confine();
     if(!entries)build(assets);
-    (narrow()?$('catalog-close'):search).focus();
+    (compact.matches?$('catalog-close'):search).focus();
   }
-  return {open,close,isOpen:()=>dialog.open,width:()=>dialog.open&&!narrow()?dialog.offsetWidth+16:0};
+  return {open,close,modal,isOpen:()=>dialog.open,width:()=>dialog.open&&!compact.matches?dialog.offsetWidth+16:0};
 }

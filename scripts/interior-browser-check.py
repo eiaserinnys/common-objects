@@ -1,5 +1,6 @@
 """Chromium QA of the random interior page: generation, editing, panel focus, narrow widths and failure scenes."""
 import argparse
+import io
 import json
 import math
 import sys
@@ -9,11 +10,12 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
 
+from PIL import Image, ImageChops
 from playwright.sync_api import sync_playwright
 
 PREFIX = '/d/interior'
 READY = 'document.documentElement.dataset.ready === "true"'
-WIDE, NARROW, SMALLEST = ({'width': w, 'height': h} for w, h in ((1440, 900), (390, 844), (360, 780)))
+WIDE, NARROW, SMALLEST, SPLIT = ({'width': w, 'height': h} for w, h in ((1440, 900), (390, 844), (360, 780), (701, 800)))
 BLOCK_WEBGL = ('const original = HTMLCanvasElement.prototype.getContext;'
                'HTMLCanvasElement.prototype.getContext = function (type, ...rest) {'
                " return type === 'webgl2' ? null : original.call(this, type, ...rest); };")
@@ -81,7 +83,7 @@ def is_assets(url):
 class Run:
     def __init__(self, browser, base, out):
         self.browser, self.base, self.out = browser, base, out
-        self.errors, self.passed, self.captures = [], [], []
+        self.errors, self.passed, self.captures, self.fixes = [], [], [], []
 
     def open(self, viewport, address='', watch=True, **options):
         context = self.browser.new_context(viewport=viewport, **options)
@@ -105,6 +107,10 @@ class Run:
     def ok(self, message):
         self.passed.append(message)
         print('ok', message, flush=True)
+
+    def fixed(self, number, steps, result):
+        self.fixes.append((number, steps, result))
+        self.ok(f'review {number}: {result}')
 
 
 def hook(page, call, argument=None):
@@ -267,7 +273,7 @@ def editing(run, page):
     count = len(instances(page))
     press(page, 'Delete')
     check(len(instances(page)) == count, 'a door or window was deleted')
-    page.keyboard.press('Escape')
+    press(page, 'Escape')
     acting = next(t for t in targets if t['actions'] and t['movable'])
     click_at(page, locate(page, acting['id']))
     before = instance(page, acting['id'])['state']
@@ -401,19 +407,20 @@ def touch(run):
 
 
 def waiting_and_failures(run):
-    page = run.open(WIDE, None)
-    held = []
-    page.route(is_assets, lambda route: held.append(route))
-    page.goto(run.base)
-    page.wait_for_selector('#loading')
-    page.wait_for_timeout(500)
-    check(held and page.locator('#toolbar').is_visible() and page.locator('#progress').is_visible(), 'loading scene lacks the final frame')
-    check(page.get_attribute('[data-command="add"]', 'aria-disabled') == 'true', 'toolbar is enabled while loading')
-    run.capture(page, 'loading')
-    held[0].continue_()
-    page.wait_for_function(READY)
-    run.ok('loading keeps the toolbar frame and shows progress, then finishes')
-    page.context.close()
+    for viewport, name in ((WIDE, 'loading'), (NARROW, 'loading-narrow')):
+        page = run.open(viewport, None)
+        held = []
+        page.route(is_assets, lambda route: held.append(route))
+        page.goto(run.base)
+        page.wait_for_selector('#loading')
+        page.wait_for_timeout(500)
+        check(held and page.locator('#toolbar').is_visible() and page.locator('#progress').is_visible(), 'loading scene lacks the final frame')
+        check(page.get_attribute('[data-command="add"]', 'aria-disabled') == 'true', 'toolbar is enabled while loading')
+        run.capture(page, name)
+        held[0].continue_()
+        page.wait_for_function(READY)
+        page.context.close()
+    run.ok('loading keeps the toolbar frame and shows progress at 1440px and 390px, then finishes')
 
     page = run.open(NARROW, None, watch=False)
     page.route(is_assets, lambda route: route.fulfill(status=500, body='broken'))
@@ -438,16 +445,298 @@ def waiting_and_failures(run):
     page.context.close()
 
 
+def open_list(page):
+    if not page.locator('#catalog').is_visible():
+        command(page, 'add')
+    page.wait_for_selector('.item[data-drawn]', state='attached')
+
+
+def add_from_list(page, asset):
+    open_list(page)
+    page.fill('#search', asset)
+    page.click(f'.item[data-asset="{asset}"]')
+    page.wait_for_timeout(250)
+    settle(page)
+
+
+def matches(page, selector, pattern):
+    return page.eval_on_selector(selector, '(element, pattern) => element.matches(pattern)', pattern)
+
+
+def box(page, selector):
+    return page.eval_on_selector(selector, 'element => element.getBoundingClientRect().toJSON()')
+
+
+def action_labels(run):
+    page = run.open(WIDE)
+    open_list(page)
+    result = page.evaluate(r"""async () => {
+      const {assets} = await (await fetch(new URL(document.documentElement.dataset.assets, document.baseURI))).json();
+      const expected = new Map();
+      for (const entry of assets) {
+        const asset = typeof entry === 'string' ? await (await fetch(new URL('../assets/' + entry, document.baseURI))).json() : entry;
+        if (asset.parts) expected.set(asset.id, (asset.actions || []).length);
+      }
+      const blank = [], missing = [];
+      let selected = 0, buttons = 0;
+      for (const item of document.querySelectorAll('.item')) {
+        const id = item.dataset.asset;
+        if (!expected.get(id)) continue;
+        item.click();
+        const shown = [...document.querySelectorAll('#selection-actions button')];
+        selected++;
+        buttons += shown.length;
+        if (shown.length !== expected.get(id)) missing.push(id);
+        if (shown.some(button => !button.textContent.replace(/\s/g, ''))) blank.push(id);
+      }
+      const withActions = [...expected].filter(([, count]) => count).map(([id]) => id);
+      return {blank, missing, selected, buttons, listed: expected.size, withActions: withActions.length};
+    }""")
+    structures = ['architecture-doorway', 'architecture-window']
+    page.context.close()
+    page = run.open(WIDE)
+    command(page, 'walls')
+    for asset in structures:
+        target = next(t for t in hook(page, 'targets(600)') if t['assetId'] == asset)
+        click_at(page, locate(page, target['id']))
+        texts = page.locator('#selection-actions button').all_inner_texts()
+        check(len(texts) == target['actions'] and all(text.strip() for text in texts), f'{asset} action buttons: {texts}')
+        result['selected'] += bool(target['actions'])
+        result['buttons'] += len(texts)
+        press(page, 'Escape')
+    check(result['listed'] == 302 and result['selected'] == result['withActions'], f'not every asset with actions was selected: {result}')
+    check(not result['blank'] and not result['missing'], f'blank or missing action buttons: {result["blank"][:5]} {result["missing"][:5]}')
+    page.context.close()
+    page = run.open(WIDE)
+    add_from_list(page, 'desk-lamp')
+    command(page, 'add')
+    key, button = state(page)['selected'], page.locator('#selection-actions button')
+    for lit, text, name in ((False, 'Turn on', 'desk-lamp-off'), (True, 'Turn off', 'desk-lamp-on'), (False, 'Turn on', None)):
+        check(instance(page, key)['state']['on'] is lit and button.inner_text() == text, f'lamp {instance(page, key)["state"]} shows {button.inner_text()!r}')
+        if name:
+            run.capture(page, name)
+            button.click()
+            settle(page)
+    run.fixed('1', '동작이 있는 물건을 모두 선택, Study lamp 단추 두 번', f'동작 있는 애셋 {result["withActions"]}종의 단추 {result["buttons"]}개에 모두 글자, Study lamp는 Turn on과 Turn off가 상태와 일치')
+    page.context.close()
+
+
+def thumbnails(run):
+    for viewport in (WIDE, NARROW, SMALLEST):
+        page = run.open(viewport)
+        open_list(page)
+        page.wait_for_timeout(500)
+        for mode in ('rest', 'hover'):
+            if mode == 'hover':
+                page.hover('.item >> nth=1')
+            else:
+                page.mouse.move(1, 1)
+            page.wait_for_timeout(150)
+            tile, canvas = page.evaluate("""() => {
+              const item = document.querySelectorAll('.item')[1];
+              return [item.getBoundingClientRect().toJSON(), item.querySelector('canvas').getBoundingClientRect().toJSON()];
+            }""")
+            shot = Image.open(io.BytesIO(page.screenshot(clip={k: tile[k] for k in ('x', 'y', 'width', 'height')}))).convert('RGB')
+            left, top = canvas['x'] - tile['x'], canvas['y'] - tile['y']
+            right, bottom = left + canvas['width'], top + canvas['height']
+            card = shot.getpixel((2, int(top + canvas['height'] / 2)))
+            corners = [shot.getpixel((int(x), int(y))) for x in (left + 5, right - 6) for y in (top + 5, bottom - 6)]
+            check(all(max(abs(a - b) for a, b in zip(corner, card)) <= 2 for corner in corners), f'{viewport["width"]} {mode}: thumbnail frame, card {card}, canvas corners {corners}')
+            drawn = ImageChops.difference(shot, Image.new('RGB', shot.size, card)).crop((int(left) + 8, int(top) + 8, int(right) - 8, int(bottom) - 8)).getbbox()
+            check(drawn, f'{viewport["width"]} {mode}: thumbnail is empty')
+            run.capture(page, f'catalog-{mode}-{viewport["width"]}')
+        page.context.close()
+    run.fixed('2', '1440, 390, 360에서 추가 목록의 카드를 그대로, 그리고 호버', '썸네일 네 모서리 화소가 카드 바탕과 같음(차이 2 이하), 물건은 그려짐')
+
+
+def focus_ring(run):
+    page = run.open(WIDE)
+    first, second = [t for t in hook(page, 'targets(500)') if t['movable'] and t['floor']][:2]
+    ringed = lambda: matches(page, '#scene', ':focus-visible')
+    click_at(page, locate(page, first['id']))
+    press(page, 'Escape')
+    click_at(page, locate(page, second['id']))
+    check(not ringed(), 'focus ring after Escape then clicking an object')
+    press(page, 'Escape')
+    click_at(page, hook(page, 'emptyPoint()'))
+    check(not ringed(), 'focus ring after Escape then clicking the ground')
+    click_at(page, locate(page, first['id']))
+    press(page, 'Delete')
+    click_at(page, locate(page, second['id']))
+    check(not ringed() and state(page)['selected'] == second['id'], 'focus ring after Delete then clicking an object')
+    run.capture(page, 'focus-mouse')
+    press(page, 'r')
+    check(focused(page) == 'scene', 'keyboard shortcuts lost the canvas')
+    press(page, 'Escape')
+    page.focus('[data-command="regenerate"]')
+    press(page, 'Shift+Tab')
+    check(focused(page) == 'scene' and ringed(), 'Tab into the canvas shows no focus ring')
+    run.capture(page, 'focus-tab')
+    run.fixed('3', 'Escape, Delete 뒤 마우스로 물건과 바닥 누르기, Tab으로 캔버스 진입', '마우스 누름 뒤 #scene :focus-visible 거짓, Tab 진입 때는 참')
+    page.context.close()
+
+
+def search_field(run):
+    for viewport in (WIDE, NARROW):
+        width = viewport['width']
+        page = run.open(viewport)
+        open_list(page)
+        total = page.locator('.item:visible').count()
+        check(not page.locator('#search-clear').is_visible(), 'clear button shows on an empty search')
+        page.fill('#search', 'a very long search phrase that does not match any object name at all')
+        field, clear, close, head, sheet = (box(page, s) for s in ('#search', '#search-clear', '#catalog-close', '.catalog-head', '#catalog'))
+        padding = page.eval_on_selector('#search', 'element => parseFloat(getComputedStyle(element).paddingRight)')
+        check(padding >= field['right'] - clear['left'], f'long query runs under the clear button: {padding}')
+        check(abs((clear['top'] + clear['bottom']) - (field['top'] + field['bottom'])) <= 2, 'clear button is not vertically centred')
+        left, right = field['left'] - sheet['left'], sheet['right'] - close['right']
+        check(field['height'] == 44 and close['height'] == 44 and abs(left - right) <= 1, f'head height {field["height"]}, side gaps {left} {right}')
+        check(page.get_attribute('#search-clear', 'aria-label') == '검색어 지우기' and page.locator('#show-all').is_visible(), 'empty result has no way back')
+        run.capture(page, f'search-empty-{width}')
+        page.click('#search-clear')
+        check(page.input_value('#search') == '' and focused(page) == 'search' and not page.locator('#search-clear').is_visible(), 'clear button did not reset the field')
+        page.click('#chips button:nth-child(3)')
+        page.fill('#search', 'zzzz')
+        page.click('#show-all')
+        pressed = page.eval_on_selector('#chips [aria-pressed="true"]', 'element => element.textContent')
+        check(page.input_value('#search') == '' and pressed == '전체' and page.locator('.item:visible').count() == total and focused(page) == 'search', f'show all left {pressed}')
+        page.fill('#search', 'lamp')
+        run.capture(page, f'search-filled-{width}')
+        page.context.close()
+    run.fixed('4', '1440과 390에서 긴 검색어, 지우기 단추, 침실 칩과 빈 결과 뒤 전체 보기', f'지우기 단추는 값이 있을 때만, 세로 가운데, 좌우 여백 대칭 {left:.0f}/{right:.0f}, 누르면 #search 초점. 전체 보기는 검색어와 칩을 되돌려 {total}종')
+
+
+def chips_and_sheet(run):
+    page = run.open(WIDE)
+    open_list(page)
+    steps = 0
+    while steps < 3 and not page.evaluate('document.activeElement.matches(".item")'):
+        page.keyboard.press('Tab')
+        steps += 1
+    check(page.evaluate('document.activeElement.matches(".item")'), f'first item is not within 3 Tabs of the search field: {focused(page)}')
+    stops = 'Array.from(document.querySelectorAll("#chips button"), (chip, n) => chip.tabIndex === 0 ? n : -1).filter(n => n >= 0)'
+    at = 'Array.from(document.querySelectorAll("#chips button")).indexOf(document.activeElement)'
+    check(page.evaluate(stops) == [0], f'chip tab stops {page.evaluate(stops)}')
+    press(page, 'Shift+Tab')
+    moves = []
+    for key in ('ArrowRight', 'End', 'Home', 'ArrowLeft'):
+        press(page, key)
+        moves.append(page.evaluate(at))
+    check(moves == [1, 20, 0, 20], f'chip arrows {moves}')
+    page.click('#chips button:nth-child(3)')
+    press(page, 'ArrowRight')
+    press(page, 'Tab')
+    check(page.evaluate(stops) == [2], f'only the pressed chip should stay tabbable: {page.evaluate(stops)}')
+    inert = lambda: page.eval_on_selector('#scene', 'element => element.inert')
+    camera = state(page)['camera']
+    drag(page, hook(page, 'emptyPoint()'), 80, 30)
+    check(not inert() and state(page)['camera'] != camera and page.locator('#catalog').is_visible(), 'side panel must stay non-modal')
+    page.set_viewport_size(NARROW)
+    page.wait_for_timeout(250)
+    check(inert(), 'crossing to a narrow width did not confine the sheet')
+    page.set_viewport_size(WIDE)
+    page.wait_for_timeout(250)
+    check(not inert(), 'crossing back to a wide width kept the background inert')
+    page.context.close()
+
+    page = run.open(NARROW)
+    add_from_list(page, 'desk-lamp')
+    count, camera = len(instances(page)), state(page)['camera']
+    open_list(page)
+    page.fill('#search', 'lamp')
+    leaked = []
+    for key, times in (('Shift+Tab', 4), ('Tab', 30)):
+        page.focus('#search')
+        for _ in range(times):
+            page.keyboard.press(key)
+            if not page.evaluate('document.activeElement === document.body || !!document.activeElement.closest("#catalog")'):
+                leaked.append(focused(page))
+    check(not leaked, f'focus left the sheet: {leaked[:5]}')
+    page.focus('#catalog-close')
+    press(page, 'Delete')
+    check(len(instances(page)) == count, 'Delete reached the scene behind the sheet')
+    run.capture(page, 'sheet-confined')
+    drag(page, {'x': 195, 'y': 120}, 90, 40)
+    check(state(page)['camera'] == camera, 'dragging above the sheet moved the camera')
+    open_list(page)
+    page.mouse.click(195, 120)
+    settle(page)
+    check(not page.locator('#catalog').is_visible() and focused(page) == 'add' and state(page)['camera'] == camera, f'tap above the sheet: focus {focused(page)}')
+    check(not page.eval_on_selector('#scene', 'element => element.inert'), 'background stayed inert after closing')
+    run.fixed('5', '1440에서 #search부터 Tab, 칩 화살표와 Home, End, 390에서 시트 안 Tab과 Shift+Tab, Delete, 시트 위 끌기와 탭', f'첫 항목까지 Tab {steps}회, 선택 칩만 탭 정지점. 좁은 폭 초점은 시트 안, 위쪽 탭은 닫고 물건 추가로 초점. 넓은 폭은 비모달')
+    page.context.close()
+
+
+def toasts(run):
+    measured = []
+    for viewport in (SPLIT, WIDE):
+        page = run.open(viewport)
+        add_from_list(page, 'retail-scale')
+        print_label = page.locator('#selection-actions button', has_text='Print weighed label')
+        print_label.click()
+        settle(page)
+        message = page.inner_text('#toast')
+        check(len(message) >= 60, f'long toast expected: {message!r}')
+        toast, panel = box(page, '#toast'), box(page, '#catalog')
+        check(toast['left'] >= 8 and toast['right'] <= panel['left'] - 8, f'{viewport["width"]}: toast {toast["left"]:.0f}..{toast["right"]:.0f}, panel {panel["left"]:.0f}')
+        measured.append(f'{viewport["width"]}폭 {toast["left"]:.0f}..{toast["right"]:.0f}(패널 {panel["left"]:.0f})')
+        run.capture(page, f'toast-{viewport["width"]}')
+        if viewport == WIDE:
+            page.hover('#toast')
+            page.wait_for_timeout(3600)
+            check(page.locator('#toast').is_visible(), 'hovered toast closed')
+            run.capture(page, 'toast-hovered')
+            page.mouse.move(5, 5)
+            page.wait_for_timeout(3600)
+            check(not page.locator('#toast').is_visible(), 'toast never closed after the pointer left')
+            print_label.click()
+            page.focus('#toast')
+            page.wait_for_timeout(3600)
+            check(page.locator('#toast').is_visible(), 'focused toast closed')
+            page.focus('#search')
+            page.wait_for_timeout(3600)
+            check(not page.locator('#toast').is_visible(), 'toast never closed after focus left')
+        page.context.close()
+    run.fixed('6', 'retail-scale의 Print weighed label, 701과 1440 패널 연 상태, 호버와 초점 3.6초', ', '.join(measured) + '. 호버와 초점 동안 유지, 떠나면 닫힘')
+
+
+def selection_bar(run):
+    sizes = []
+    for viewport in (WIDE, SPLIT, NARROW, SMALLEST):
+        width = viewport['width']
+        page = run.open(viewport)
+        for asset in ('bakery-mixer', 'retail-conveyor', 'plant-cable-ladder'):
+            add_from_list(page, asset)
+            if width == WIDE['width']:
+                page.click('#catalog-close')
+                settle(page)
+            bar, tools = box(page, '#selection'), box(page, '#toolbar')
+            limit = box(page, '#catalog')['left'] if width == SPLIT['width'] else width
+            check(bar['left'] >= 0 and bar['top'] >= 0 and bar['right'] <= limit and bar['bottom'] <= tools['top'], f'{width} {asset}: bar {bar}, limit {limit}, tools {tools["top"]}')
+            heights = page.eval_on_selector_all('#selection-actions button', 'list => list.map(e => e.getBoundingClientRect().height)')
+            check(all(height == 36 for height in heights), f'{width} {asset}: action heights {heights}')
+            top = page.evaluate('document.querySelector("#selection-name").getBoundingClientRect().top - document.querySelector("#selection").getBoundingClientRect().top')
+            check(top == 13, f'{width} {asset}: top padding {top}')
+            if asset == 'bakery-mixer':
+                sizes.append(f'{width}폭 {bar["width"]:.0f}')
+            run.capture(page, f'selection-{width}-{asset}')
+        page.context.close()
+    run.fixed('7', '1440, 701(패널 열림), 390, 360에서 bakery-mixer, retail-conveyor, plant-cable-ladder 선택', '뷰포트, 패널, 도구 막대 침범 없음, 동작 단추 36px 한 줄, 위 여백 12px. 믹서 막대 폭 ' + ', '.join(sizes))
+
+
+REVIEW = (action_labels, thumbnails, focus_ring, search_field, chips_and_sheet, toasts, selection_bar)
+
+
 OPERATIONS = [
-    ('14', '통과', '패널은 검색 칸(넓음)과 닫기 단추(좁음)에 첫 초점, 닫으면 추가 단추. 삭제와 Esc 선택 해제 뒤 캔버스, 회전 뒤 회전 단추, 실패 장면은 다시 시도 단추'),
-    ('15', '통과', 'Tab은 캔버스, 선택 도구 막대, 도구 막대 순이고 막대 안은 화살표. 패널과 시트는 Esc로 닫히고 선택은 남음. 좁은 폭에서 시트에 가린 두 막대는 visibility로 초점 제외'),
-    ('16', '통과', '360px에서 목록 전체 이름, 칩, 도구 막대, 가장 긴 이름의 선택 막대를 재서 가로 넘침, 잘림, 겹침, 13px 미만 0'),
+    ('14', '통과', '패널은 검색 칸(넓음)과 닫기 단추(좁음)에 첫 초점, 닫으면 추가 단추. 지우기 단추와 전체 보기 뒤 검색 칸. 삭제와 Esc 선택 해제 뒤 캔버스, 회전 뒤 회전 단추, 실패 장면은 다시 시도 단추. 마우스 누름은 캔버스 초점 테두리를 켜지 않음'),
+    ('15', '통과', 'Tab은 캔버스, 선택 도구 막대, 도구 막대 순이고 막대와 칩 묶음 안은 화살표. 패널과 시트는 Esc로 닫히고 선택은 남음. 700px 이하 시트는 배경이 inert라 초점이 시트 안에서만 돌고, 701px 이상 패널은 비모달'),
+    ('16', '통과', '360px에서 목록 전체 이름, 칩, 도구 막대, 가장 긴 이름의 선택 막대를 재서 가로 넘침, 잘림, 겹침, 13px 미만 0. 701px 패널 옆 긴 토스트와 네 폭의 선택 막대도 넘침 없음'),
     ('17', '통과', '애셋 500과 WebGL2 차단 장면이 같은 자리의 안내와 다시 시도 단추로 바뀌고, 500은 다시 시도로 복구'),
     ('18', '통과', '패널을 연 채 1440과 390을 오가면 옆 패널과 아래 시트가 바뀌고 검색어와 목록 스크롤이 남음'),
 ]
 DIALOGS = [
     ('물건 추가 패널(701px 이상)', '도구 막대의 물건 추가', '이름 검색 칸', '목록 항목에서 누르면 놓고 선택(검색 칸에서는 동작 없음)', '닫힘, 선택 유지', '물건 추가 단추'),
-    ('물건 추가 시트(700px 이하)', '도구 막대의 물건 추가', '닫기 단추', '목록 항목에서 누르면 놓고 시트를 닫음', '닫힘', '물건 추가 단추'),
+    ('물건 추가 시트(700px 이하)', '도구 막대의 물건 추가', '닫기 단추', '목록 항목에서 누르면 놓고 시트를 닫음', '닫힘(시트 위 탭도 닫힘)', '물건 추가 단추'),
+    ('검색어 지우기, 전체 보기', '검색어 입력, 빈 결과', '해당 없음', '단추 실행', '패널 닫힘', '검색 칸(단추를 누른 뒤)'),
     ('선택 도구 막대', '물건 누르기', '캔버스에 남음', '초점 받은 단추 실행', '선택 해제', '캔버스'),
 ]
 
@@ -459,6 +748,8 @@ def table(head, rows):
 def operations(run, edges, command_line):
     lines = ['# 조작 결과: 랜덤 실내 꾸미기', '', '## 14번부터 18번', '', *table(['항목', '결과', '근거'], OPERATIONS),
              '', '## 대화상자와 줄 안 편집', '', *table(['대상', '여는 법', '첫 초점', 'Enter', 'Esc', '닫은 뒤 초점'], DIALOGS),
+             '', '## 반려 보완 일곱 건', '', *table(['건', '조작', '단언 결과'], run.fixes),
+             '', '조작 시나리오는 모두 `scripts/interior-browser-check.py`에 있다.',
              '', '## 정렬 좌표(1440x900)', '', edges, '', '## 통과한 단언', '', *('- ' + message for message in run.passed),
              '', '## 실행 명령과 산출물', '', '`' + command_line + '`', '', *(f'- {path}' for path in run.captures)]
     (run.out / 'operations.md').write_text('\n'.join(lines) + '\n')
@@ -488,6 +779,8 @@ def main():
             narrow(run)
             touch(run)
             waiting_and_failures(run)
+            for regression in REVIEW:
+                regression(run)
             check(not run.errors, f'browser errors: {run.errors[:8]}')
             run.ok('no console errors, page errors or responses of 400 and above')
         finally:
@@ -496,4 +789,5 @@ def main():
     print(json.dumps({'checks': len(run.passed), 'captures': len(run.captures), 'operations': str(options.out / 'operations.md')}))
 
 
-main()
+if __name__ == '__main__':
+    main()

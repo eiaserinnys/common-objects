@@ -7,7 +7,10 @@ const area=({rect:r})=>(r.x1-r.x0)*(r.z1-r.z0);
 
 const setDisabled=(button,disabled)=>button.setAttribute('aria-disabled',String(disabled));
 
-function roving(bar){
+const actionText=(action,state)=>action.label
+  ||(action.type==='toggle'&&action.stateKey==='on'?(state.on?'Turn off':'Turn on'):action.id);
+
+export function roving(bar){
   const buttons=[...bar.querySelectorAll('button')];
   const choose=current=>buttons.forEach(b=>b.tabIndex=b===current?0:-1);
   choose(buttons[0]);
@@ -18,12 +21,20 @@ function roving(bar){
     if(next===null)return;
     event.preventDefault();buttons[next].focus();
   });
+  return choose;
 }
 
 export function createHud(command){
   const toolbar=$('toolbar'),selection=$('selection'),selectionBar=selection.querySelector('[role="toolbar"]'),labels=$('labels'),outline=$('outline-path');
   const actions=$('selection-actions'),toast=$('toast');
   let tags=[],toastTimer,shown=null;
+  const held={pointer:false,focus:false};
+  function expire(){
+    clearTimeout(toastTimer);
+    if(!held.pointer&&!held.focus)toastTimer=setTimeout(()=>toast.hidden=true,3200);
+  }
+  for(const [type,by,value] of [['pointerenter','pointer',true],['pointerleave','pointer',false],['focus','focus',true],['blur','focus',false]])
+    toast.addEventListener(type,()=>{held[by]=value;expire();});
   roving(toolbar);roving(selectionBar);
   for(const bar of [toolbar,selection])bar.addEventListener('click',event=>{
     const button=event.target.closest('button');
@@ -45,7 +56,7 @@ export function createHud(command){
 
   function say(message){
     toast.textContent=message;toast.hidden=false;
-    clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.hidden=true,3200);
+    expire();
   }
 
   function toolbarState({ready,canUndo,canRedo,standing}){
@@ -62,13 +73,13 @@ export function createHud(command){
     selectionBar.setAttribute('aria-label','선택한 물건: '+asset.name);
     for(const name of ['rotate','duplicate','delete'])setDisabled(button(name),!can[name]);
     const key=instance.id+asset.id;
-    if(shown===key)return;
-    shown=key;
-    actions.replaceChildren(...asset.actions.map(action=>{
+    if(shown!==key)actions.replaceChildren(...asset.actions.map(action=>{
       const b=document.createElement('button');
-      b.type='button';b.className='pill';b.dataset.command='action';b.dataset.action=action.id;b.textContent=action.label;
+      b.type='button';b.className='pill';b.dataset.command='action';b.dataset.action=action.id;
       return b;
     }));
+    shown=key;
+    asset.actions.forEach((action,n)=>actions.children[n].textContent=actionText(action,instance.state));
   }
 
   function setRooms(rooms){

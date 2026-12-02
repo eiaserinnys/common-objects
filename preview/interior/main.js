@@ -16,7 +16,7 @@ import {exposeDebug} from './debug.js';
 
 const root=document.documentElement,canvas=document.getElementById('scene'),QUARTER=Math.PI/2;
 const clamp=(v,low,high)=>Math.max(low,Math.min(high,v));
-const narrow=()=>matchMedia('(max-width: 700px)').matches;
+const compact=matchMedia('(max-width: 700px)');
 const size=()=>({width:canvas.clientWidth,height:canvas.clientHeight});
 const color=name=>{
   const hex=getComputedStyle(root).getPropertyValue(name).trim();
@@ -126,7 +126,7 @@ function add(assetId){
   const view=size(),centre=ray((view.width-catalog.width())/2,view.height/2),ground=planeHit(centre,0)?.point||app.camera.target;
   const result=addAsset(app.plan,app.instances,app.assets,assetId,[ground[0],ground[2]],editView());
   commit(result.instances,result.id);
-  if(narrow())catalog.close();
+  if(compact.matches)catalog.close();
   reveal(result.id);
 }
 
@@ -196,7 +196,6 @@ attachGestures(canvas,{
     refresh();
   },
   tap(x,y){
-    canvas.focus({preventScroll:true});
     app.selected=pickAt(x,y)?.instance.id||null;
     refresh();
   },
@@ -218,7 +217,7 @@ attachGestures(canvas,{
   },
 });
 
-document.getElementById('catalog-close').addEventListener('click',()=>command('close'));
+for(const id of ['catalog-close','scrim'])document.getElementById(id).addEventListener('click',()=>command('close'));
 addEventListener('keydown',event=>{
   if(!app.ready||event.isComposing)return;
   if(event.key==='Escape'){
@@ -227,7 +226,7 @@ addEventListener('keydown',event=>{
     else if(app.selected){app.selected=null;refresh();canvas.focus();}
     return;
   }
-  if(event.target.matches('input,textarea'))return;
+  if(event.target.matches('input,textarea')||catalog.modal())return;
   const modified=event.ctrlKey||event.metaKey;
   const name=modified&&event.code==='KeyZ'?(event.shiftKey?'redo':'undo')
     :modified||event.altKey?null
@@ -255,7 +254,7 @@ async function boot(){
   hud.screen('loading');refresh();
   try{
     renderer||=createGLRenderer(canvas);
-    catalog||=createCatalog({colors,opener:hud.button('add'),narrow,onPick:id=>attempt(()=>add(id))});
+    catalog||=createCatalog({colors,opener:hud.button('add'),compact,onPick:id=>attempt(()=>add(id))});
     app.assets||=await loadAssets(new URL(root.dataset.assets,document.baseURI),hud.progress);
     app.ready=true;
     openSeed(new URLSearchParams(location.hash.slice(1)).get('seed')||lastSeed()||newSeed());

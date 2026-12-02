@@ -66,7 +66,7 @@ function boxVertices(boxes){
 }
 
 export function createGLRenderer(canvas){
-  const gl=canvas.getContext('webgl2',{antialias:true});
+  const gl=canvas.getContext('webgl2',{antialias:true,alpha:true});
   if(!gl)throw Object.assign(Error('WebGL2 unavailable'),{code:'webgl'});
   const program=compile(gl),uniform=name=>gl.getUniformLocation(program,name);
   const locations={viewProjection:uniform('viewProjection'),model:uniform('model'),outline:uniform('outline'),ink:uniform('ink'),tint:uniform('tint')};
@@ -93,7 +93,7 @@ export function createGLRenderer(canvas){
   }
   function draw({view,projection,items,background,ink,accent}){
     gl.viewport(0,0,canvas.width,canvas.height);
-    gl.clearColor(...background,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+    gl.clearColor(...background?[...background,1]:[0,0,0,0]);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
     gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);
     gl.useProgram(program);
     gl.uniformMatrix4fv(locations.viewProjection,false,mul(projection,view));
@@ -102,7 +102,7 @@ export function createGLRenderer(canvas){
     if(scenery)batches.unshift({buffers:scenery,model:identity});
     for(const outline of [false,true]){
       gl.uniform1i(locations.outline,outline);
-      if(outline){gl.disable(gl.POLYGON_OFFSET_FILL);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);}
+      if(outline){gl.disable(gl.POLYGON_OFFSET_FILL);gl.enable(gl.BLEND);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,background?gl.SRC_ALPHA:gl.ONE,gl.ONE_MINUS_SRC_ALPHA);}
       else{gl.disable(gl.BLEND);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1,1);}
       for(const {buffers,model,selected} of batches){
         const part=outline?buffers.lines:buffers.triangles;

@@ -10,6 +10,7 @@ export function attachGestures(canvas,handlers){
   };
   canvas.addEventListener('pointerdown',event=>{
     if(!handlers.enabled())return;
+    if(canvas.matches(':focus-visible'))canvas.blur();
     canvas.setPointerCapture(event.pointerId);
     const position=at(event);
     pointers.set(event.pointerId,position);
