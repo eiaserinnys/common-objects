@@ -7,6 +7,8 @@ import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {generateScene} from '../renderer/interior/scene.js';
 import * as rooms from '../renderer/interior/rooms.js';
+import {addAsset} from '../renderer/interior/edit.js';
+import {instanceBounds} from '../renderer/metric-state.js';
 
 const root=fileURLToPath(new URL('..',import.meta.url));
 const read=path=>JSON.parse(readFileSync(join(root,'assets',path)));
@@ -16,6 +18,7 @@ const seeds=Array.from({length:40},(_,n)=>'seed-'+(n+1));
 
 const fake=(base,id,room)=>({...structuredClone(assets.get(base)),id,interior:{rooms:[room]}});
 const withFakes=fakes=>new Map([...assets,...fakes.map(a=>[a.id,a])]);
+const unhinted=(base,id)=>{const asset={...structuredClone(assets.get(base)),id};delete asset.interior;return asset;};
 function placements(scenes,id){
   return scenes.flatMap(scene=>scene.instances.filter(i=>i.assetId===id).map(i=>scene.plan.rooms.find(r=>r.id===scene.roomOf[i.id]).type));
 }
@@ -47,6 +50,28 @@ test('등록부에 더한 새 방 종류가 생기고 그 방의 애셋이 놓�
     assert.ok(placed.length>0,asset.id+' never placed');
     assert.deepEqual([...new Set(placed)],[added.key],asset.id);
   }
+});
+
+test('interior 칸이 없는 애셋이 섞여도 장면이 생기고 그 애셋은 자동 배치되지 않는다',()=>{
+  const added=unhinted('kitchen-bread-box','fixture-unhinted-crock'),all=withFakes([added]);
+  const scenes=seeds.map(seed=>generateScene(seed,all,roomTypes()));
+  assert.deepEqual(placements(scenes,added.id),[]);
+  assert.deepEqual(roomTypes().filter(type=>rooms.roomMembers(all,type.key).includes(added)),[]);
+});
+
+test('mountHeight 없는 벽걸이는 세로 가운데 1.5m에 걸리고 키가 크면 윗면이 2.3m에서 눌린다',()=>{
+  const shelf=unhinted('architecture-shelf','fixture-unhinted-shelf');
+  const ladder={...unhinted('plant-cable-ladder','fixture-tall-ladder'),interior:{rooms:[]}};
+  const all=withFakes([shelf,ladder]),{plan}=generateScene('seed-1',assets,roomTypes()),{rect}=plan.rooms[0];
+  const hung=asset=>{
+    const near=[(rect.x0+rect.x1)/2,(rect.z0+rect.z1)/2];
+    const {instances}=addAsset(plan,[],all,asset.id,near,{lowered:new Set(),hidden:new Set(),facing:0});
+    const {min,max}=instanceBounds(asset,instances[0]);
+    return {centre:(min[1]+max[1])/2,top:max[1]};
+  };
+  const low=hung(shelf),tall=hung(ladder);
+  assert.ok(Math.abs(low.centre-1.5)<1e-5&&low.top<=2.3+1e-5,JSON.stringify(low));
+  assert.ok(Math.abs(tall.top-2.3)<1e-5&&tall.centre<1.5,JSON.stringify(tall));
 });
 
 test('validate는 interior.rooms가 없거나 등록부에 없는 방 key를 쓴 애셋을 거부한다',t=>{

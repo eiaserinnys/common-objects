@@ -42,7 +42,7 @@ export function defaultBounds(asset){
 }
 
 export function roleOf(asset){
-  if(asset.interior.role)return asset.interior.role;
+  if(asset.interior?.role)return asset.interior.role;
   const anchor=asset.mountAnchors?.[0];
   if(anchor)return anchor.kind==='soffit'?'hang':'mount';
   const {min,max}=defaultBounds(asset),wide=Math.max(max[0]-min[0],max[2]-min[2]);
@@ -150,7 +150,7 @@ export function seatSpots(table,tableAsset,seatAsset,sides){
 
 function mountHeight(asset){
   const {min,max}=asset.bounds;
-  return asset.interior.mountHeight
+  return asset.interior?.mountHeight
     ??Math.min(MOUNT_CENTRE-(min[1]+max[1])/2,WALL_HEIGHT-MOUNT_CLEARANCE-max[1])+asset.mountAnchors[0].position[1];
 }
 

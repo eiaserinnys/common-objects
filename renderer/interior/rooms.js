@@ -2,7 +2,7 @@ export const DOOR='architecture-doorway';
 export const WINDOW='architecture-window';
 export const STRUCTURAL_ASSETS=[DOOR,WINDOW];
 
-export const roomMembers=(assets,key)=>[...assets.values()].filter(asset=>asset.interior.rooms.includes(key));
+export const roomMembers=(assets,key)=>[...assets.values()].filter(asset=>Array.isArray(asset.interior?.rooms)&&asset.interior.rooms.includes(key));
 
 export function assignRoomTypes(random,plan,roomTypes){
   const types=new Map(roomTypes.map(type=>[type.key,type]));
