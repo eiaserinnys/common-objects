@@ -23,6 +23,18 @@ Open http://localhost:8000/preview/ for the room. Choose **Study lamp ↗** to o
 
 Build output is dist/; serve it with `python3 -m http.server 8000 --directory dist`. Both players use relative local sources, including when served under a subdirectory.
 
+## Random interior
+
+`npm run dev`, then open http://localhost:8000/preview/interior.html. A seed builds a large single floor: rooms along a corridor, joined by doors, furnished with the 302 metric assets. Drag empty space to orbit, right-drag, Shift-drag or two fingers to pan, wheel or pinch to zoom, double-click a room to move into it. Click an object to rotate, duplicate, delete or run its actions, and drag it to move it; small objects can be dropped onto furniture. Shortcuts: R, Delete, Esc, Ctrl/Cmd+Z, Shift+Ctrl/Cmd+Z. The seed is kept in the `#seed=` address and edits are saved in the browser.
+
+```sh
+npm run build-interior
+python3 -m http.server 8000 --directory dist/interior
+python3 scripts/interior-browser-check.py --bundle dist/interior --out dist/interior-shots
+```
+
+The build writes a static bundle that also works under a subdirectory; `node scripts/build-interior.mjs --out <folder>` chooses another folder and empties it first. The browser check needs Python Playwright with its Chromium.
+
 ## Assets
 
 `assets/catalog.json` registers 321 entries: six reading/reference sources, five shared-dining service sources, eight family-care sources, six recreation sources, six salon-service sources, ten pet-care sources, six cooking sources, ten textile studio sources, ten building-service plant sources, eight shared-building service sources, ten music instrument/equipment sources, eleven cycle-repair sources, ten wellness furniture/equipment sources, ten retail furniture/equipment sources, ten architecture/installed-fixture sources, ten workplace furniture/equipment sources, ten bakery equipment sources, ten bedroom furnishings and equipment sources, ten sanitary fixtures and equipment sources, ten living/waiting furniture and equipment sources, ten utility furniture/equipment anchors, ten café furniture/fixture/equipment anchors, five office furniture/equipment anchors, ten home exercise props, ten tea and coffee tools, ten home baking tools, ten tabletop game props, ten indoor gardening props, ten cleaning/laundry props, ten stationery props, ten bathroom props, ten kitchen props, ten sewing props, the metric study lamp, the complete room and its 18 component groups (16 scene blocks, floor/rug, and see-through mechanisms). Original compound groups such as windowsill/cat and shelf/pothos are kept together to preserve the published geometry and animation.

@@ -6,6 +6,7 @@
     "test": "node --test --test-timeout=60000 --test-concurrency=1",
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build.mjs",
+    "build-interior": "node scripts/build-interior.mjs --out dist/interior",
     "dev": "python3 -m http.server 8000",
     "browser-check": "node scripts/browser-check.mjs"
   }

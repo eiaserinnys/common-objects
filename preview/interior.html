@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko" data-assets="../assets/catalog.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f0eee5">
+<link rel="icon" href="data:,">
+<title>실내 꾸미기</title>
+<link rel="stylesheet" href="interior/style.css">
+<script type="module" src="interior/main.js"></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true">
+<symbol id="icon-regenerate" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01"/></symbol>
+<symbol id="icon-walls" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 9.7h18M3 14.3h18M9 5v4.7M15 9.7v4.6M9 14.3V19"/></symbol>
+<symbol id="icon-add" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="icon-undo" viewBox="0 0 24 24"><path d="M9 7 4 12l5 5M4 12h10a6 6 0 0 1 6 6"/></symbol>
+<symbol id="icon-redo" viewBox="0 0 24 24"><path d="m15 7 5 5-5 5M20 12H10a6 6 0 0 0-6 6"/></symbol>
+<symbol id="icon-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7M6 10v10h12V10"/></symbol>
+<symbol id="icon-rotate" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.5-5.4M17 3v4h-4"/></symbol>
+<symbol id="icon-duplicate" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5H6a2 2 0 0 0-2 2v8"/></symbol>
+<symbol id="icon-delete" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+<symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<main id="stage" class="stage">
+<canvas id="scene" tabindex="0" aria-label="실내 공간"></canvas>
+<div id="labels" class="labels" aria-hidden="true"></div>
+<svg id="outline" class="outline" aria-hidden="true"><path id="outline-path"/></svg>
+<div id="screen" class="screen">
+<div id="loading" class="loading"><progress id="progress" aria-label="물건 읽는 중"></progress></div>
+<div id="failure" class="failure" role="alert" hidden><p id="failure-text"></p><button id="retry" type="button" class="pill">다시 시도</button></div>
+</div>
+<div id="selection" class="surface selection" hidden>
+<p id="selection-name" class="selection-name" lang="en"></p>
+<div class="row" role="toolbar" aria-label="선택한 물건">
+<button type="button" class="icon" data-command="rotate" aria-label="90° 회전" title="90° 회전 (R)"><svg><use href="#icon-rotate"/></svg></button>
+<button type="button" class="icon" data-command="duplicate" aria-label="복제" title="복제"><svg><use href="#icon-duplicate"/></svg></button>
+<button type="button" class="icon" data-command="delete" aria-label="삭제" title="삭제 (Delete)"><svg><use href="#icon-delete"/></svg></button>
+</div>
+<div id="selection-actions" class="actions" lang="en"></div>
+</div>
+<div id="toolbar" class="surface toolbar" role="toolbar" aria-label="도구">
+<button type="button" class="icon" data-command="regenerate" aria-label="다시 만들기" title="다시 만들기"><svg><use href="#icon-regenerate"/></svg></button>
+<button type="button" class="icon" data-command="walls" aria-label="벽 세우기" title="벽 세우기" aria-pressed="false"><svg><use href="#icon-walls"/></svg></button>
+<button type="button" class="icon" data-command="add" aria-label="물건 추가" title="물건 추가" aria-haspopup="dialog" aria-expanded="false" aria-controls="catalog"><svg><use href="#icon-add"/></svg></button>
+<button type="button" class="icon" data-command="undo" aria-label="되돌리기" title="되돌리기 (Ctrl/⌘+Z)"><svg><use href="#icon-undo"/></svg></button>
+<button type="button" class="icon" data-command="redo" aria-label="다시 하기" title="다시 하기 (Shift+Ctrl/⌘+Z)"><svg><use href="#icon-redo"/></svg></button>
+<button type="button" class="icon" data-command="home" aria-label="시점 처음으로" title="시점 처음으로"><svg><use href="#icon-home"/></svg></button>
+</div>
+<div id="scrim" class="scrim"></div>
+<dialog id="catalog" class="surface catalog" aria-label="물건 추가">
+<div class="catalog-head">
+<div class="search">
+<input id="search" type="search" aria-label="이름 검색" placeholder="이름 검색" autocomplete="off" spellcheck="false" enterkeyhint="search">
+<button id="search-clear" type="button" class="icon inset" aria-label="검색어 지우기" title="검색어 지우기" hidden><svg><use href="#icon-close"/></svg></button>
+</div>
+<button id="catalog-close" type="button" class="icon" aria-label="닫기" title="닫기 (Esc)"><svg><use href="#icon-close"/></svg></button>
+</div>
+<div id="catalog-scroll" class="catalog-scroll">
+<div id="chips" class="chips" role="group" aria-label="방 종류"></div>
+<ul id="items" class="items"></ul>
+<div id="empty" class="empty" hidden><p>결과 없음</p><button id="show-all" type="button" class="pill">전체 보기</button></div>
+</div>
+</dialog>
+<p id="toast" class="surface toast" role="status" aria-live="polite" tabindex="0" hidden></p>
+</main>
+</body>
+</html>
