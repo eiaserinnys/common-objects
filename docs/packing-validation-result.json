@@ -1,0 +1,818 @@
+{
+  "batch": "packing-2026-12-02",
+  "count": 6,
+  "poses": 16,
+  "objects": [
+    {
+      "id": "packing-lift-table",
+      "version": 1,
+      "dimensions": [
+        0.9,
+        1.02,
+        0.65
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "packing-lift-table",
+        "parts": 20,
+        "min": [
+          -0.45,
+          0,
+          -0.325
+        ],
+        "max": [
+          0.45,
+          1.02,
+          0.325
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "shop",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "high": false,
+            "braked": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.45,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.45,
+              0.67,
+              0.325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "work-deck",
+              "vertices": [
+                [
+                  -0.4,
+                  0.67,
+                  -0.275
+                ],
+                [
+                  0.4,
+                  0.67,
+                  -0.275
+                ],
+                [
+                  0.4,
+                  0.67,
+                  0.275
+                ],
+                [
+                  -0.4,
+                  0.67,
+                  0.275
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": false,
+            "braked": true
+          },
+          "steps": [
+            "brake"
+          ],
+          "bounds": {
+            "min": [
+              -0.45,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.45,
+              0.67,
+              0.325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "work-deck",
+              "vertices": [
+                [
+                  -0.4,
+                  0.67,
+                  -0.275
+                ],
+                [
+                  0.4,
+                  0.67,
+                  -0.275
+                ],
+                [
+                  0.4,
+                  0.67,
+                  0.275
+                ],
+                [
+                  -0.4,
+                  0.67,
+                  0.275
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": true,
+            "braked": true
+          },
+          "steps": [
+            "brake",
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.45,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.45,
+              1.02,
+              0.325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "work-deck",
+              "vertices": [
+                [
+                  -0.4,
+                  1.02,
+                  -0.275
+                ],
+                [
+                  0.4,
+                  1.02,
+                  -0.275
+                ],
+                [
+                  0.4,
+                  1.02,
+                  0.275
+                ],
+                [
+                  -0.4,
+                  1.02,
+                  0.275
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "high",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.65,
+            1
+          ],
+          "units": "m",
+          "parts": [
+            "low-deck",
+            "high-deck"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Retained scissor links/deck move between two heights .35 m apart. Brake before lift; lower before releasing brake. Attached supplies follow deck. No hydraulic force, capacity, safety certification or interpolation.",
+      "thumbnail": "assets/packing-lift-table/thumbnail.svg"
+    },
+    {
+      "id": "packing-paper-dispenser",
+      "version": 1,
+      "dimensions": [
+        0.6675,
+        0.335,
+        0.62
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "packing-paper-dispenser",
+        "parts": 15,
+        "min": [
+          -0.33,
+          0,
+          -0.21
+        ],
+        "max": [
+          0.3375,
+          0.335,
+          0.41000000000000003
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "shop",
+          "workshop"
+        ],
+        "role": "prop"
+      },
+      "states": [
+        {
+          "state": {
+            "fed": false,
+            "cut": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.33,
+              0,
+              -0.21
+            ],
+            "max": [
+              0.3375,
+              0.335,
+              0.23249999999999998
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "fed": true,
+            "cut": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.33,
+              0,
+              -0.21
+            ],
+            "max": [
+              0.3375,
+              0.335,
+              0.41000000000000003
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "fed": true,
+            "cut": true
+          },
+          "steps": [
+            "toggle",
+            "cut"
+          ],
+          "bounds": {
+            "min": [
+              -0.33,
+              0,
+              -0.21
+            ],
+            "max": [
+              0.3375,
+              0.335,
+              0.41000000000000003
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "cut",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            -0.25,
+            0.25
+          ],
+          "units": "m",
+          "parts": [
+            "blade-left",
+            "blade-right"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Crank/feed endpoint extends retained paper .20 m; cutter carriage traverses rail. Feed before cut, return cutter before retracting feed. No severed output, paper inventory, blade physics or motor.",
+      "thumbnail": "assets/packing-paper-dispenser/thumbnail.svg"
+    },
+    {
+      "id": "packing-case-sealer",
+      "version": 1,
+      "dimensions": [
+        0.85,
+        1.3175,
+        1.25
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "packing-case-sealer",
+        "parts": 29,
+        "min": [
+          -0.42500000000000004,
+          0,
+          -0.625
+        ],
+        "max": [
+          0.42500000000000004,
+          1.3175000000000001,
+          0.625
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "shop",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "down": false,
+            "passed": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.42500000000000004,
+              0,
+              -0.625
+            ],
+            "max": [
+              0.42500000000000004,
+              1.3175000000000001,
+              0.625
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "down": true,
+            "passed": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.42500000000000004,
+              0,
+              -0.625
+            ],
+            "max": [
+              0.42500000000000004,
+              1.3175000000000001,
+              0.625
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "down": true,
+            "passed": true
+          },
+          "steps": [
+            "toggle",
+            "advance"
+          ],
+          "bounds": {
+            "min": [
+              -0.42500000000000004,
+              0,
+              -0.625
+            ],
+            "max": [
+              0.42500000000000004,
+              1.3175000000000001,
+              0.625
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "passed",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            -0.4,
+            0.4
+          ],
+          "units": "m",
+          "parts": [
+            "entry-carton",
+            "exit-carton"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Head lowers to the sample carton top; transport shifts retained carton .80 m from entry to exit and shows tape seam. Lower head before advance; return carton before raising head. Endpoint illustration only: no continuous belt, adhesion, automatic arbitrary parcel handling or safety model.",
+      "thumbnail": "assets/packing-case-sealer/thumbnail.svg"
+    },
+    {
+      "id": "packing-strapper",
+      "version": 1,
+      "dimensions": [
+        1.1,
+        1.64,
+        0.65
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "packing-strapper",
+        "parts": 20,
+        "min": [
+          -0.55,
+          0,
+          -0.325
+        ],
+        "max": [
+          0.55,
+          1.6400000000000001,
+          0.325
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "shop",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "powered": false,
+            "tight": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.55,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.55,
+              1.6400000000000001,
+              0.325
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "powered": true,
+            "tight": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.55,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.55,
+              1.6400000000000001,
+              0.325
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "powered": true,
+            "tight": true
+          },
+          "steps": [
+            "toggle",
+            "tighten"
+          ],
+          "bounds": {
+            "min": [
+              -0.55,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.55,
+              1.6400000000000001,
+              0.325
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "tight",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0.33,
+            0.225
+          ],
+          "units": "m",
+          "parts": [
+            "loose-side-1",
+            "tight-side-1"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Power indication and retained loop tightening around a fixed sample. Power before tension endpoint; release loop before power-off. No actual strap feed, tension, welding, cutting, arbitrary loads or elapsed cycle.",
+      "thumbnail": "assets/packing-strapper/thumbnail.svg"
+    },
+    {
+      "id": "packing-floor-scale",
+      "version": 1,
+      "dimensions": [
+        0.8,
+        1.12,
+        0.95
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "packing-floor-scale",
+        "parts": 13,
+        "min": [
+          -0.4,
+          0,
+          -0.525
+        ],
+        "max": [
+          0.4,
+          1.1199999999999999,
+          0.425
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "shop",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "weighed": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.4,
+              0,
+              -0.525
+            ],
+            "max": [
+              0.4,
+              1.1199999999999999,
+              0.425
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "weigh-deck",
+              "vertices": [
+                [
+                  -0.35,
+                  0.11,
+                  -0.375
+                ],
+                [
+                  0.35,
+                  0.11,
+                  -0.375
+                ],
+                [
+                  0.35,
+                  0.11,
+                  0.375
+                ],
+                [
+                  -0.35,
+                  0.11,
+                  0.375
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "weighed": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.4,
+              0,
+              -0.525
+            ],
+            "max": [
+              0.4,
+              1.1199999999999999,
+              0.425
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "weigh-deck",
+              "vertices": [
+                [
+                  -0.35,
+                  0.11,
+                  -0.375
+                ],
+                [
+                  0.35,
+                  0.11,
+                  -0.375
+                ],
+                [
+                  0.35,
+                  0.11,
+                  0.375
+                ],
+                [
+                  -0.35,
+                  0.11,
+                  0.375
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [],
+      "interactionNote": "Large supported platform and separate upright display change from zero to a symbolic reading. It does not detect payload, compute mass, calibrate or print labels; attached suitcase is a geometric load probe.",
+      "thumbnail": "assets/packing-floor-scale/thumbnail.svg"
+    },
+    {
+      "id": "packing-pallet-truck",
+      "version": 1,
+      "dimensions": [
+        0.62,
+        1.125,
+        1.605
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "packing-pallet-truck",
+        "parts": 17,
+        "min": [
+          -0.31,
+          0,
+          -0.9
+        ],
+        "max": [
+          0.31,
+          1.125,
+          0.7050000000000001
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "shop",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "high": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.31,
+              0,
+              -0.9
+            ],
+            "max": [
+              0.31,
+              1.125,
+              0.7050000000000001
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "high": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.31,
+              0,
+              -0.9
+            ],
+            "max": [
+              0.31,
+              1.125,
+              0.7050000000000001
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "high",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.12,
+            0.24
+          ],
+          "units": "m",
+          "parts": [
+            "low-heel",
+            "raised-heel"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Both retained forks/heel rise .12 m above fixed rollers. Empty forks only; no fictitious solid support between them. No pallet counted, arbitrary load binding, hydraulic pump cycle, steering, collision or rolling physics.",
+      "thumbnail": "assets/packing-pallet-truck/thumbnail.svg"
+    }
+  ]
+}

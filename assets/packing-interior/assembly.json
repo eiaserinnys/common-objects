@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "instances": [
+    {
+      "id": "object-1",
+      "assetId": "packing-lift-table",
+      "assetVersion": 1,
+      "position": [
+        -2,
+        0,
+        0.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "high": false,
+        "braked": false
+      }
+    },
+    {
+      "id": "object-2",
+      "assetId": "packing-paper-dispenser",
+      "assetVersion": 1,
+      "position": [
+        -2.2,
+        0.92,
+        -1.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "fed": false,
+        "cut": false
+      },
+      "attachment": {
+        "parentId": "object-7",
+        "surfaceId": "worktop",
+        "offset": [
+          -0.2,
+          -0.1
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-3",
+      "assetId": "packing-case-sealer",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "down": false,
+        "passed": false
+      }
+    },
+    {
+      "id": "object-4",
+      "assetId": "packing-strapper",
+      "assetVersion": 1,
+      "position": [
+        2.2,
+        0,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "powered": false,
+        "tight": false
+      }
+    },
+    {
+      "id": "object-5",
+      "assetId": "packing-floor-scale",
+      "assetVersion": 1,
+      "position": [
+        1.5,
+        0,
+        1.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "weighed": false
+      }
+    },
+    {
+      "id": "object-6",
+      "assetId": "packing-pallet-truck",
+      "assetVersion": 1,
+      "position": [
+        -0.3,
+        0,
+        1.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "high": false
+      }
+    },
+    {
+      "id": "object-7",
+      "assetId": "office-sorting-table",
+      "assetVersion": 1,
+      "position": [
+        -2,
+        0,
+        -1.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-8",
+      "assetId": "stationery-tape-dispenser",
+      "assetVersion": 1,
+      "position": [
+        -1.55,
+        0.92,
+        -1.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "loaded": true
+      },
+      "attachment": {
+        "parentId": "object-7",
+        "surfaceId": "worktop",
+        "offset": [
+          0.45,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-9",
+      "assetId": "stationery-ruler",
+      "assetVersion": 1,
+      "position": [
+        -1.8,
+        0.67,
+        0.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "sleeved": false
+      },
+      "attachment": {
+        "parentId": "object-1",
+        "surfaceId": "work-deck",
+        "offset": [
+          0.2,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-10",
+      "assetId": "bedroom-suitcase",
+      "assetVersion": 1,
+      "position": [
+        1.5,
+        0.11,
+        0.94
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": false,
+        "extended": false
+      },
+      "attachment": {
+        "parentId": "object-5",
+        "surfaceId": "weigh-deck",
+        "offset": [
+          0,
+          -0.16
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-11",
+      "assetId": "office-archive-shelf",
+      "assetVersion": 1,
+      "position": [
+        -3,
+        0,
+        2.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-12",
+      "assetId": "stationery-letter-tray",
+      "assetVersion": 1,
+      "position": [
+        -2.2,
+        0.67,
+        0.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "loaded": true
+      },
+      "attachment": {
+        "parentId": "object-1",
+        "surfaceId": "work-deck",
+        "offset": [
+          -0.2,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-13",
+      "assetId": "bathroom-tissue-box",
+      "assetVersion": 1,
+      "position": [
+        -3,
+        0.5025,
+        2.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "loaded": true
+      },
+      "attachment": {
+        "parentId": "object-11",
+        "surfaceId": "shelf-1",
+        "offset": [
+          0,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-14",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        -2.4,
+        0,
+        -2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-15",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        -2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-16",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        2.4,
+        0,
+        -2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-17",
+      "assetId": "cafe-dining-chair",
+      "assetVersion": 1,
+      "position": [
+        -2,
+        0,
+        -0.5
+      ],
+      "rotation": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    }
+  ]
+}

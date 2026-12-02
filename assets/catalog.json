@@ -321,6 +321,12 @@
     "reading-scanner/asset.json",
     "reading-microfilm-reader/asset.json",
     "reading-periodical-display/asset.json",
-    "reading-atlas-stand/asset.json"
+    "reading-atlas-stand/asset.json",
+    "packing-lift-table/asset.json",
+    "packing-paper-dispenser/asset.json",
+    "packing-case-sealer/asset.json",
+    "packing-strapper/asset.json",
+    "packing-floor-scale/asset.json",
+    "packing-pallet-truck/asset.json"
   ]
 }

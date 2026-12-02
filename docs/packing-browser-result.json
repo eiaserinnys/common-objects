@@ -1,0 +1,127 @@
+{
+  "checks": [
+    "1 toggle refusal preserves scene",
+    "1 brake refusal preserves scene",
+    "2 cut refusal preserves scene",
+    "2 toggle refusal preserves scene",
+    "3 advance refusal preserves scene",
+    "3 toggle refusal preserves scene",
+    "4 tighten refusal preserves scene",
+    "4 toggle refusal preserves scene",
+    "real input blur followed by brake click commits placement and action once; button survives refresh",
+    "object-1: all 3 reachable poses in four camera directions",
+    "object-2: all 3 reachable poses in four camera directions",
+    "object-3: all 3 reachable poses in four camera directions",
+    "object-4: all 3 reachable poses in four camera directions",
+    "object-5: all 2 reachable poses in four camera directions",
+    "object-6: all 2 reachable poses in four camera directions",
+    "34 mixed instances: independent states and detached copies restore exactly",
+    "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+    "rotated hosts, six supports, lifted supplies and active machinery restore; brake release rejects while raised; ruler detached and grounded; tray lowers and follows released table; copied strapper independent; second restore exact",
+    "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+  ],
+  "individualFourAngleCaptures": 64,
+  "pixelChanges": [
+    {
+      "id": "packing-lift-table",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        788,
+        392,
+        1047,
+        506
+      ]
+    },
+    {
+      "id": "packing-lift-table",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        65524,
+        31862,
+        49381,
+        48444
+      ]
+    },
+    {
+      "id": "packing-paper-dispenser",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        18807,
+        5916,
+        0,
+        4256
+      ]
+    },
+    {
+      "id": "packing-paper-dispenser",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        21354,
+        7701,
+        0,
+        5194
+      ]
+    },
+    {
+      "id": "packing-case-sealer",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        2752,
+        2976,
+        126,
+        2626
+      ]
+    },
+    {
+      "id": "packing-case-sealer",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        18730,
+        15916,
+        6873,
+        10816
+      ]
+    },
+    {
+      "id": "packing-strapper",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        115,
+        49,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "packing-strapper",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        2588,
+        1532,
+        978,
+        947
+      ]
+    },
+    {
+      "id": "packing-floor-scale",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        440,
+        216,
+        0,
+        15
+      ]
+    },
+    {
+      "id": "packing-pallet-truck",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        9310,
+        11876,
+        9051,
+        10434
+      ]
+    }
+  ],
+  "errors": []
+}

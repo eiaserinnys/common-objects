@@ -1,6 +1,26 @@
 # Catalog balance and next production priorities
 
-## Current review: reading and reference room, 2026-12-02 04:00 KST
+## Current review: packing and dispatch, 2026-12-03 04:00 KST
+
+One cycle, UTC file date 2026-12-02. Clean fetched base `96cd8c7c688acd60c55066786cec49dbbf31189b`, no open PRs. Reconciled 321 prior registrations and 33 batch previews. Preserved upstream room registry, interior UI and publication work. [Brief](packing-brief-2026-12-02.md), [327-row inventory](catalog-inventory-2026-12-02.md), [audit](packing-catalog-audit.json), [production and QA](packing-2026-12-02.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 308 | 112 | 59 | 137 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 327 | 114 | 62 | 151 |
+
+Six original packing configurations fill back-of-shop dispatch roles beyond lobby receiving, checkout conveyor and generic office/repair furniture. Lift table, paper feeder/cutter, carton sealer, arch strapper, parcel scale and pallet truck add 0 S / 1 M / 5 L with sixteen discrete poses. Eleven reused instances from nine IDs complete seventeen placements with six support relations. Four below ten to avoid generic carts, cupboards, printers, boxes and small variants. Small share 37.1% → 36.4%. Last ten actual plant–packing batches: **73 sources (6 S / 21 M / 46 L)**. Thirty-four batches contribute 307 sources plus original lamp. Overlapping H/O/C candidate tags: 264/148/308; not completed-room counts. All six new metric sources explicitly carry registered shop/workshop hints, verified in the actual add-list UI.
+
+**Next priorities:**
+
+1. Assess domestic entry/dressing or shared cloakroom access roles against bedroom storage, lobby lockers and salon furniture; prioritize a distinct usable configuration, not another generic cabinet or bench. Recent production now covers reading, dining and dispatch.
+2. Deepen existing process semantics deliberately: discrete sealer/strapper/scale endpoints do not implement adhesive, tension, measured mass or arbitrary parcel transport. Preserve immutable source versions when revising accepted geometry.
+3. Full joined enclosures, general attachment authoring and continuous clearance remain outside these batch previews. Preserve the separate interior/publication scope and avoid unsolicited game development.
+
+
+## Historical review: reading and reference room, 2026-12-02 04:00 KST
 
 One cycle, UTC file date 2026-12-01. Clean fetched base `360268356bdfde72611a2e980955e6b6ea2ff453`, one worktree, remote main only. Reconciled all 315 prior records and inspected original room plus 32 batch overviews. [Brief](reading-brief-2026-12-01.md), [321-row inventory](catalog-inventory-2026-12-01.md), [audit](reading-catalog-audit.json), [production](reading-2026-12-01.md).
 

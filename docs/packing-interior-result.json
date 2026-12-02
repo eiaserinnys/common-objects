@@ -1,0 +1,19 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    "shop: all six new sources visible under matching chip",
+    "workshop: all six new sources visible under matching chip",
+    "bedroom: no packing sources, negative room filter verified",
+    "shop add-list click creates selected unit-scale lift table"
+  ],
+  "assetIds": [
+    "packing-lift-table",
+    "packing-paper-dispenser",
+    "packing-case-sealer",
+    "packing-strapper",
+    "packing-floor-scale",
+    "packing-pallet-truck"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}

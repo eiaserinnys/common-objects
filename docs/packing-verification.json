@@ -1,0 +1,221 @@
+{
+  "cycle": "2026-12-03 04:00 KST",
+  "base": "96cd8c7c688acd60c55066786cec49dbbf31189b",
+  "accepted": 6,
+  "targetShortfall": 4,
+  "reason": "Six distinct packing roles; generic furniture, carts, boxes and small-tool filler avoided.",
+  "independent": 308,
+  "registrations": 327,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 1,
+    "large": 5
+  },
+  "sceneInstances": 17,
+  "reusedSourceIds": 9,
+  "reusedInstances": 11,
+  "supportRelations": 6,
+  "reachablePoses": 16,
+  "tests": {
+    "fullPassed": 276,
+    "fullFailed": 0,
+    "packingTestsIncluded": 9,
+    "catalogRegistrations": 327,
+    "build": "passed",
+    "builtInputBytesMatch": 15
+  },
+  "browser": {
+    "checks": [
+      "1 toggle refusal preserves scene",
+      "1 brake refusal preserves scene",
+      "2 cut refusal preserves scene",
+      "2 toggle refusal preserves scene",
+      "3 advance refusal preserves scene",
+      "3 toggle refusal preserves scene",
+      "4 tighten refusal preserves scene",
+      "4 toggle refusal preserves scene",
+      "real input blur followed by brake click commits placement and action once; button survives refresh",
+      "object-1: all 3 reachable poses in four camera directions",
+      "object-2: all 3 reachable poses in four camera directions",
+      "object-3: all 3 reachable poses in four camera directions",
+      "object-4: all 3 reachable poses in four camera directions",
+      "object-5: all 2 reachable poses in four camera directions",
+      "object-6: all 2 reachable poses in four camera directions",
+      "34 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "rotated hosts, six supports, lifted supplies and active machinery restore; brake release rejects while raised; ruler detached and grounded; tray lowers and follows released table; copied strapper independent; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 64,
+    "pixelChanges": [
+      {
+        "id": "packing-lift-table",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          788,
+          392,
+          1047,
+          506
+        ]
+      },
+      {
+        "id": "packing-lift-table",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          65524,
+          31862,
+          49381,
+          48444
+        ]
+      },
+      {
+        "id": "packing-paper-dispenser",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          18807,
+          5916,
+          0,
+          4256
+        ]
+      },
+      {
+        "id": "packing-paper-dispenser",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          21354,
+          7701,
+          0,
+          5194
+        ]
+      },
+      {
+        "id": "packing-case-sealer",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          2752,
+          2976,
+          126,
+          2626
+        ]
+      },
+      {
+        "id": "packing-case-sealer",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          18730,
+          15916,
+          6873,
+          10816
+        ]
+      },
+      {
+        "id": "packing-strapper",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          115,
+          49,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "packing-strapper",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          2588,
+          1532,
+          978,
+          947
+        ]
+      },
+      {
+        "id": "packing-floor-scale",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          440,
+          216,
+          0,
+          15
+        ]
+      },
+      {
+        "id": "packing-pallet-truck",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          9310,
+          11876,
+          9051,
+          10434
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 17,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "interiorRoomFilters": {
+    "route": "/preview/interior.html",
+    "checks": [
+      "shop: all six new sources visible under matching chip",
+      "workshop: all six new sources visible under matching chip",
+      "bedroom: no packing sources, negative room filter verified",
+      "shop add-list click creates selected unit-scale lift table"
+    ],
+    "assetIds": [
+      "packing-lift-table",
+      "packing-paper-dispenser",
+      "packing-case-sealer",
+      "packing-strapper",
+      "packing-floor-scale",
+      "packing-pallet-truck"
+    ],
+    "errors": [],
+    "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+  },
+  "regeneration": {
+    "isolatedRegeneration": true,
+    "preservedExistingRooms": [
+      "workshop"
+    ],
+    "sourceAssetsUnmodified": true
+  },
+  "overview": {
+    "cameraDistance": 11.5,
+    "finalOverviewCaptures": 4,
+    "errors": []
+  },
+  "sha256": {
+    "assets/packing-lift-table/asset.json": "663e4d060a814927ec1bd686b49858279562b0cb8b3ec58353917593519ef635",
+    "assets/packing-lift-table/thumbnail.svg": "a67ada44ad05021d0e8a590c14c9482d5cb84f34b98d3b8c57fcfda2962ff002",
+    "assets/packing-paper-dispenser/asset.json": "af7dd9d9b8f367552fe1c14ffca7b77dbec3e2c6584bbccd806dfe6bc73d590c",
+    "assets/packing-paper-dispenser/thumbnail.svg": "774ca8e67bf9c8a52fd80b8bc4be0dfa47524c15a78bfe5c37b0fc909d201803",
+    "assets/packing-case-sealer/asset.json": "8d1119c50ee552eb9cedd2ece1079e113c7e134bae27918cb4bd5c90a3f5fe73",
+    "assets/packing-case-sealer/thumbnail.svg": "5dcb4fffac408201e45478784899c05e1e0ac4125df5909e276f94944f1ce180",
+    "assets/packing-strapper/asset.json": "a603bc56cd9fd6f7f97fd5c6dd8c1750d8dc0fc142300d91a333cc1076badb92",
+    "assets/packing-strapper/thumbnail.svg": "ea003613b2a66637f1f5c6e3161aba5d03be66e678d87220422f6f28fb8c91a8",
+    "assets/packing-floor-scale/asset.json": "0a42a3e37d227b1ca4168eb2c5937e56daa7e5c6f3d4bef4c1c3ecfa7932356c",
+    "assets/packing-floor-scale/thumbnail.svg": "456f553a84d63ec704c8974d37caeee8bc7a7ae1d76275c962a5c5f796f1d570",
+    "assets/packing-pallet-truck/asset.json": "ba6e431351742bf05c4149767e7abdfe62184c6423d98634232c307938bcb8a5",
+    "assets/packing-pallet-truck/thumbnail.svg": "a9c41c1f6d5e566f081295efb6445e0450f6eba3a0114e2e9bfad60d1dd07f1d",
+    "assets/packing-interior/assembly.json": "a282f0c1d87430e0889081c8e31d72c1033fb65ad07daaeb3c7b7d4e149385a7",
+    "preview/packing.html": "2440f838ddcd7b2ac4c5ccdf1c8ec781c66f129fbfc6634e7e530b068c620bba",
+    "preview/metric-batch.js": "d35e07842c8e45d4e579d1a14a354b7615fde3be3d724f26a123c783d62a57e4",
+    "scripts/batches/packing-2026-12-02.mjs": "f160491ee2c7a42110aed2e02f53f2a0580f6b0e5c91e3ef778e5ca606fe318a",
+    "scripts/packing-scene.mjs": "681fe0651fffd3fa081b984ccd060bb1db457d2a0fee48d31cc5b2b38557ded2",
+    "tests/packing.test.js": "de0062ad4569870ad514e64c2d935c07c95ca7db45aed3fc67cbe6ce5b11fe4c",
+    "scripts/packing-browser-check.py": "a9146692803b8df57011172ae81903b659f28693a0b8503befe0731b918372ef",
+    "scripts/packing-interior-check.py": "4d6330157ce1714a87a858a7dff166f20e4b13af8094f073a9b46d16906b564f",
+    "scripts/packing-room-check.py": "b0d12deb242febce5abecc67530683e988e5bb5aff626d8228b3420e32287398",
+    "scripts/packing-regeneration-check.py": "981d28253953fd59da2e2885edf101307b1af82b8273b99279fdcaf51af7c909"
+  }
+}
