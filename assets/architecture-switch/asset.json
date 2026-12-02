@@ -312,5 +312,29 @@
       -0.0425,
       0.024862228
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "bedroom",
+      "family",
+      "kitchen",
+      "dining",
+      "bathroom",
+      "study",
+      "office",
+      "laundry",
+      "music",
+      "play",
+      "fitness",
+      "workshop",
+      "cafe",
+      "shop",
+      "salon",
+      "pet",
+      "lobby",
+      "plantroom"
+    ],
+    "mountHeight": 1.15
+  }
 }

@@ -748,5 +748,11 @@
       -0.3,
       0.24
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "music"
+    ]
+  }
 }

@@ -3743,5 +3743,11 @@
       -0.74,
       0.74
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "play"
+    ],
+    "role": "center"
+  }
 }

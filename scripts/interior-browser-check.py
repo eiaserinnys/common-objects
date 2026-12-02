@@ -50,6 +50,17 @@ OVERFLOW = """() => {
 }"""
 
 
+ASSETS = Path(__file__).resolve().parent.parent / 'assets'
+
+
+def read_asset_json(path):
+    return json.loads((ASSETS / path).read_text(encoding='utf-8'))
+
+
+def metric_asset_count():
+    return sum('parts' in read_asset_json(entry) for entry in read_asset_json('catalog.json')['assets'])
+
+
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
@@ -298,9 +309,11 @@ def adding_and_walls(run, page):
     check(page.locator('#empty').is_visible(), 'empty search has no result message')
     run.capture(page, 'add-empty')
     page.fill('#search', '')
+    chips = page.locator('#chips button').count()
+    check(chips == len(read_asset_json('interior-rooms.json')['rooms']) + 1, f'room chips {chips}')
     page.click('#chips button:nth-child(3)')
     some = page.locator('#items li:visible').count()
-    check(0 < some < 300, f'room chip shows {some}')
+    check(0 < some < metric_asset_count() - 2, f'room chip shows {some}')
     page.click('#chips button:nth-child(1)')
     page.keyboard.press('Enter')
     page.locator('.item').first.click()
@@ -504,7 +517,7 @@ def action_labels(run):
         result['selected'] += bool(target['actions'])
         result['buttons'] += len(texts)
         press(page, 'Escape')
-    check(result['listed'] == 302 and result['selected'] == result['withActions'], f'not every asset with actions was selected: {result}')
+    check(result['listed'] == metric_asset_count() and result['selected'] == result['withActions'], f'not every asset with actions was selected: {result}')
     check(not result['blank'] and not result['missing'], f'blank or missing action buttons: {result["blank"][:5]} {result["missing"][:5]}')
     page.context.close()
     page = run.open(WIDE)
@@ -621,7 +634,8 @@ def chips_and_sheet(run):
     for key in ('ArrowRight', 'End', 'Home', 'ArrowLeft'):
         press(page, key)
         moves.append(page.evaluate(at))
-    check(moves == [1, 20, 0, 20], f'chip arrows {moves}')
+    last = page.locator('#chips button').count() - 1
+    check(moves == [1, last, 0, last], f'chip arrows {moves}')
     page.click('#chips button:nth-child(3)')
     press(page, 'ArrowRight')
     press(page, 'Tab')

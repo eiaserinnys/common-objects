@@ -989,5 +989,11 @@
       -0.45,
       0.261
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "kitchen"
+    ],
+    "mountHeight": 1.9
+  }
 }

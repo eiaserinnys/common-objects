@@ -656,5 +656,11 @@
       -0.2175,
       0.21
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "bathroom"
+    ],
+    "role": "free"
+  }
 }

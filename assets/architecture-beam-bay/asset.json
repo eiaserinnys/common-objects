@@ -348,5 +348,16 @@
       -1.45,
       0.112
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "dining",
+      "workshop",
+      "greenhouse",
+      "cafe",
+      "shop",
+      "plantroom"
+    ]
+  }
 }

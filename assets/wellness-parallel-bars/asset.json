@@ -790,5 +790,11 @@
       -0.45,
       1.1
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "fitness"
+    ],
+    "role": "center"
+  }
 }

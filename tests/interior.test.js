@@ -4,14 +4,15 @@ import {readFileSync} from 'node:fs';
 import {createInstance,saveScene,loadScene} from '../renderer/model.js';
 import {transform,point} from '../renderer/geometry.js';
 import {generateScene} from '../renderer/interior/scene.js';
-import {ROOM_TYPES,STRUCTURAL_ASSETS} from '../renderer/interior/rooms.js';
+import {STRUCTURAL_ASSETS} from '../renderer/interior/rooms.js';
 
 const root=new URL('../assets/',import.meta.url);
 const read=path=>JSON.parse(readFileSync(new URL(path,root)));
 const assets=new Map(read('catalog.json').assets.map(read).filter(a=>a.parts).map(a=>[a.id,a]));
+const generate=seed=>generateScene(seed,assets,read('interior-rooms.json').rooms);
 const seeds=count=>Array.from({length:count},(_,n)=>'seed-'+(n+1));
 const cache=new Map();
-const scene=seed=>cache.get(seed)||cache.set(seed,generateScene(seed,assets)).get(seed);
+const scene=seed=>cache.get(seed)||cache.set(seed,generate(seed)).get(seed);
 
 function footprint(instance){
   const m=transform(instance.position,instance.rotation,instance.scale);
@@ -31,7 +32,7 @@ const doorSides=door=>[-1,1].map(side=>{
 const standsOnFloor=instance=>!instance.attachment&&!instance.mount&&!STRUCTURAL_ASSETS.includes(instance.assetId)&&!assets.get(instance.assetId).mountAnchors?.length;
 
 test('같은 시드는 같은 장면을, 다른 시드는 다른 평면을 만든다',()=>{
-  assert.equal(JSON.stringify(generateScene('repeat',assets).instances),JSON.stringify(generateScene('repeat',assets).instances));
+  assert.equal(JSON.stringify(generate('repeat').instances),JSON.stringify(generate('repeat').instances));
   const plans=seeds(5).map(seed=>JSON.stringify(scene(seed).plan.rooms.map(r=>r.rect)));
   assert.equal(new Set(plans).size,5);
 });
@@ -66,14 +67,12 @@ test('바닥 물건은 방 안에 들고 서로 겹치지 않으며 문 앞 1.0m
   }
 });
 
-test('parts 있는 애셋 302개 모두에 자리가 있고 시드 40개에서 90% 이상이 놓인다',()=>{
-  const listed=new Set([...STRUCTURAL_ASSETS,...Object.values(ROOM_TYPES).flatMap(type=>type.assets)]);
-  assert.equal(assets.size,302);
-  assert.deepEqual([...assets.keys()].filter(id=>!listed.has(id)),[]);
-  assert.deepEqual([...listed].filter(id=>!assets.has(id)),[]);
+test('parts 있는 애셋 모두에 interior.rooms가 있고 자동 배치 대상은 시드 40개에서 90% 이상이 놓인다',()=>{
+  assert.deepEqual([...assets.values()].filter(a=>!Array.isArray(a.interior?.rooms)).map(a=>a.id),[]);
+  const automatic=[...assets.values()].filter(a=>a.interior.rooms.length).map(a=>a.id);
   const placed=new Set(seeds(40).flatMap(seed=>scene(seed).instances.map(i=>i.assetId)));
-  const missing=[...assets.keys()].filter(id=>!placed.has(id));
-  assert.ok(placed.size>=assets.size*.9,'never placed: '+missing.join(', '));
+  const missing=automatic.filter(id=>!placed.has(id));
+  assert.ok(automatic.length-missing.length>=automatic.length*.9,'never placed: '+missing.join(', '));
 });
 
 test('생성한 가구, 문, 창은 장면 저장과 읽기를 통과한다',()=>{

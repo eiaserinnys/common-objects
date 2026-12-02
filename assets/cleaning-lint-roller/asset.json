@@ -371,5 +371,12 @@
       -0.06,
       0.12275
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "bedroom",
+      "laundry",
+      "pet"
+    ]
+  }
 }

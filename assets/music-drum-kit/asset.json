@@ -1630,5 +1630,11 @@
       -0.815,
       0.717
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "music"
+    ],
+    "role": "center"
+  }
 }

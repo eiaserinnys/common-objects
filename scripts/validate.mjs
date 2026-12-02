@@ -3,6 +3,7 @@ import {readFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {mesh,point,worldParts} from '../renderer/geometry.js';
 import {validateProcedural} from './validate-svg.mjs';
+import {WALL_HEIGHT} from '../renderer/interior/place.js';
 const vector=(v,n=3)=>Array.isArray(v)&&v.length===n&&v.every(Number.isFinite);
 export function validate(a){
  assert.equal(a.schemaVersion,1);assert.match(a.id,/^[a-z][a-z0-9-]*$/);assert.ok(Number.isInteger(a.version)&&a.version>0);
@@ -32,6 +33,33 @@ export function validate(a){
  assert.deepEqual(a.footprint,[[min[0],min[2]],[max[0],min[2]],[max[0],max[2]],[min[0],max[2]]].map(v=>v.map(n=>Math.round(n*1e9)/1e9)));
  return {id:a.id,parts:a.parts.length,min,max};
 }
+const INTERIOR_ROLES=['center','free','partition','prop','wall'];
+const HINTS_GUIDE='See "Interior hints" in docs/asset-spec.md.';
+const countRange=v=>Array.isArray(v)&&v.length===2&&v.every(Number.isInteger)&&v[0]>=1&&v[1]>=v[0];
+export function validateRoomRegistry(registry,assets){
+ const check=(ok,problem)=>assert.ok(ok,`assets/interior-rooms.json: ${problem}. ${HINTS_GUIDE}`);
+ check(registry.schemaVersion===1&&Array.isArray(registry.rooms),'needs schemaVersion 1 and a rooms array');
+ const keys=[];
+ for(const room of registry.rooms){
+  check(/^[a-z][a-z0-9-]*$/.test(room.key)&&!keys.includes(room.key),`room key "${room.key}" must be unique lowercase kebab-case`);keys.push(room.key);
+  check(typeof room.name==='string'&&room.name.trim(),`${room.key}.name must be a non-empty string`);
+  check(/^#[0-9a-f]{6}$/i.test(room.color),`${room.key}.color must be #rrggbb`);
+  check(Number.isFinite(room.minArea)&&room.minArea>0,`${room.key}.minArea must be a positive number`);
+  check(countRange(room.count),`${room.key}.count must be [min,max] positive integers`);
+  check(Array.isArray(room.pairs),`${room.key}.pairs must be an array`);
+  for(const pair of room.pairs)check(assets.get(pair.table)?.parts&&assets.get(pair.seat)?.parts&&countRange(pair.count),`${room.key}.pairs entries need table and seat ids of metric assets and count [min,max]`);
+ }
+ for(const key of ['lobby','bedroom','bathroom'])check(keys.includes(key),`room "${key}" is required by the generator`);
+ return keys;
+}
+export function validateInterior(asset,keys){
+ const check=(ok,field,problem)=>assert.ok(ok,`${asset.id}: ${field} ${problem}. ${HINTS_GUIDE} Room keys: ${keys.join(', ')}`);
+ const hints=asset.interior;
+ check(Array.isArray(hints?.rooms),'interior.rooms','is missing: list room keys, or [] to keep the asset in the add list only');
+ for(const key of hints.rooms)check(keys.includes(key),'interior.rooms',`has unknown room key "${key}"`);
+ if(hints.role!==undefined)check(INTERIOR_ROLES.includes(hints.role),'interior.role',`must be one of ${INTERIOR_ROLES.join(', ')}`);
+ if(hints.mountHeight!==undefined)check(Number.isFinite(hints.mountHeight)&&hints.mountHeight>0&&hints.mountHeight<=WALL_HEIGHT,'interior.mountHeight',`must be a number of metres above 0 and at most ${WALL_HEIGHT}`);
+}
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const catalog=JSON.parse(await readFile(new URL('../assets/catalog.json',import.meta.url))),assets=new Map();
  for(const path of catalog.assets){
@@ -39,8 +67,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const a=JSON.parse(await readFile(new URL('../assets/'+path,import.meta.url)));
   assert.ok(!assets.has(a.id));assets.set(a.id,a);
  }
+ const rooms=validateRoomRegistry(JSON.parse(await readFile(new URL('../assets/interior-rooms.json',import.meta.url))),assets);
  for(const a of assets.values()){
   if(a.format==='procedural-svg')console.log(await validateProcedural(a,assets));
-  else {assert.ok(a.format===undefined||a.format==='metric-svg');console.log(validate(a));}
+  else {assert.ok(a.format===undefined||a.format==='metric-svg');console.log(validate(a));validateInterior(a,rooms);}
  }
 }

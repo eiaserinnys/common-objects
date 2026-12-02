@@ -25,7 +25,7 @@ Build output is dist/; serve it with `python3 -m http.server 8000 --directory di
 
 ## Random interior
 
-`npm run dev`, then open http://localhost:8000/preview/interior.html. A seed builds a large single floor: rooms along a corridor, joined by doors, furnished with the 302 metric assets. Drag empty space to orbit, right-drag, Shift-drag or two fingers to pan, wheel or pinch to zoom, double-click a room to move into it. Click an object to rotate, duplicate, delete or run its actions, and drag it to move it; small objects can be dropped onto furniture. Shortcuts: R, Delete, Esc, Ctrl/Cmd+Z, Shift+Ctrl/Cmd+Z. The seed is kept in the `#seed=` address and edits are saved in the browser.
+`npm run dev`, then open http://localhost:8000/preview/interior.html. A seed builds a large single floor: rooms along a corridor, joined by doors, furnished with the catalog's metric assets. Room types live in `assets/interior-rooms.json` and each asset names its rooms in `asset.json` ([interior hints](docs/asset-spec.md#interior-hints)), so new assets and room types join without code changes. Drag empty space to orbit, right-drag, Shift-drag or two fingers to pan, wheel or pinch to zoom, double-click a room to move into it. Click an object to rotate, duplicate, delete or run its actions, and drag it to move it; small objects can be dropped onto furniture. Shortcuts: R, Delete, Esc, Ctrl/Cmd+Z, Shift+Ctrl/Cmd+Z. The seed is kept in the `#seed=` address and edits are saved in the browser.
 
 ```sh
 npm run build-interior
@@ -33,7 +33,7 @@ python3 -m http.server 8000 --directory dist/interior
 python3 scripts/interior-browser-check.py --bundle dist/interior --out dist/interior-shots
 ```
 
-The build writes a static bundle that also works under a subdirectory; `node scripts/build-interior.mjs --out <folder>` chooses another folder and empties it first. The browser check needs Python Playwright with its Chromium.
+The build writes a static bundle that also works under a subdirectory, with the source commit and asset count in `build.json`; `node scripts/build-interior.mjs --out <folder>` chooses another folder and empties it first. The browser check needs Python Playwright with its Chromium.
 
 ## Assets
 

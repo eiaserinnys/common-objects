@@ -359,5 +359,14 @@
       -0.2,
       0.2
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "kitchen",
+      "dining",
+      "play",
+      "greenhouse",
+      "cafe"
+    ]
+  }
 }

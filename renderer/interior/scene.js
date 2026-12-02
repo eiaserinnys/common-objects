@@ -13,9 +13,9 @@ function openingInstance(asset,opening){
   return instance;
 }
 
-export function generateScene(seed,assets){
+export function generateScene(seed,assets,roomTypes){
   const random=createRandom(seed),plan=generatePlan(random);
-  plan.rooms=assignRoomTypes(random,plan);
+  plan.rooms=assignRoomTypes(random,plan,roomTypes);
   const instances=[
     ...plan.doors.map(d=>openingInstance(assets.get(DOOR),d)),
     ...plan.windows.map(w=>openingInstance(assets.get(WINDOW),w)),
@@ -24,7 +24,9 @@ export function generateScene(seed,assets){
   let serial=0;
   for(const d of plan.doors)roomOf[d.instanceId]=d.into;
   for(const w of plan.windows)roomOf[w.instanceId]=w.into;
-  for(const room of random.shuffle(plan.rooms))
-    for(const instance of furnishRoom(random,plan,room,assets,instances,usage,()=>'object-'+(++serial)))roomOf[instance.id]=room.id;
+  for(const room of random.shuffle(plan.rooms)){
+    const type=roomTypes.find(t=>t.key===room.type);
+    for(const instance of furnishRoom(random,plan,room,type,assets,instances,usage,()=>'object-'+(++serial)))roomOf[instance.id]=room.id;
+  }
   return {seed:String(seed),plan,instances,roomOf};
 }

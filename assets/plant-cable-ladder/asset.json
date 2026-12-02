@@ -1311,5 +1311,11 @@
       -0.26,
       0.0675
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "plantroom"
+    ],
+    "mountHeight": 1.2
+  }
 }

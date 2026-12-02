@@ -20,6 +20,22 @@ First follow [production policy](production-policy.md): review cumulative and re
 
 Create one directory per asset, author metric source and provenance, append catalog paths, then validate and inspect each. Build copies all catalog sources. The default preview loads the complete published room; preview/desk-lamp.html loads the metric lamp explicitly. The renderer currently shares geometry across copies of one asset. No daily scheduler is included in this repository.
 
+## Interior hints
+
+The random interior page (`preview/interior.html`) learns where an asset belongs only from data. Every metric asset with `parts` carries an `interior` object in its `asset.json`:
+
+```json
+"interior": {"rooms": ["kitchen", "dining"], "role": "prop"}
+```
+
+- `rooms` (required): room keys from `assets/interior-rooms.json`. The asset is placed automatically in those room types and listed under their chips in the add list. An empty array means no automatic placement; the asset is only in the add list (doors, windows and other structure).
+- `role` (optional): overrides the placement derived from size and mount anchors. One of `center` (middle of the room), `free`, `partition`, `prop` (on furniture or floor), `wall` (against a wall).
+- `mountHeight` (optional, wall-anchored assets): height in metres of the mount anchor, above 0 and at most 2.4. Without it the asset's vertical centre hangs at 1.5 m, lowered if needed so its top stays 0.1 m under the 2.4 m wall.
+
+Room types are registered in `assets/interior-rooms.json`. To add one, append an entry to `rooms` with a unique `key`, a Korean `name`, a floor `color` (`#rrggbb`), `minArea` (m²), `count` ([min,max] objects) and `pairs` (table and chair sets as `{table, seat, count: [min,max]}`, possibly empty), then list the key in the `interior.rooms` of its assets.
+
+`npm run validate` enforces this: it fails on a missing `interior.rooms`, an unknown room key, a role or mount height out of range, or a malformed registry.
+
 ## Rendering constraints
 The active previews use SVG painter sorting. Intersecting geometry can show ordering artifacts; there is no shared WebGL depth buffer. The earlier WebGL renderer remains available for metric consumers. No transparent sorting, shadows, physics, GLB exporter or performance guarantees are included. Geometry buffers are cached; rendering is event-driven. Test representative low-end devices before choosing scene budgets. Do not use per-object camera scaling to make differently sized objects appear equal.
 

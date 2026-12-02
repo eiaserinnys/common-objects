@@ -705,5 +705,15 @@
       -0.23,
       0.22
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "bedroom",
+      "dining",
+      "music",
+      "play",
+      "cafe",
+      "salon"
+    ]
+  }
 }

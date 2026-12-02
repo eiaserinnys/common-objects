@@ -509,5 +509,11 @@
       -0.117,
       0.085
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "greenhouse"
+    ]
+  }
 }

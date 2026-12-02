@@ -1625,5 +1625,11 @@
       -0.046,
       0.046
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "bedroom",
+      "bathroom"
+    ]
+  }
 }

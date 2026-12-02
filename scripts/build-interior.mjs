@@ -1,6 +1,7 @@
 import {cp,mkdir,rm,readFile,writeFile,readdir,stat} from 'node:fs/promises';
 import {resolve,relative,join,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
 
 const MOST_FILES=200,MOST_BYTES=50*1024*1024;
 const root=fileURLToPath(new URL('..',import.meta.url));
@@ -18,7 +19,7 @@ for(const path of ['preview/interior','renderer/interior','renderer/geometry.js'
 }
 
 let page=await readFile(source('preview/interior.html'),'utf8');
-for(const [from,to] of [['href="interior/style.css"','href="preview/interior/style.css"'],['src="interior/main.js"','src="preview/interior/main.js"'],['data-assets="../assets/catalog.json"','data-assets="assets.json"']]){
+for(const [from,to] of [['href="interior/style.css"','href="preview/interior/style.css"'],['src="interior/main.js"','src="preview/interior/main.js"'],['data-assets="../assets/catalog.json"','data-assets="assets.json"'],['data-rooms="../assets/interior-rooms.json"','data-rooms="interior-rooms.json"']]){
   if(!page.includes(from))throw Error('preview/interior.html no longer contains '+from);
   page=page.replace(from,to);
 }
@@ -30,6 +31,9 @@ for(const path of catalog.assets){
   if(asset.parts)assets.push(asset);
 }
 await writeFile(join(out,'assets.json'),JSON.stringify({schemaVersion:1,assets}));
+await cp(source('assets/interior-rooms.json'),join(out,'interior-rooms.json'));
+const commit=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
+await writeFile(join(out,'build.json'),JSON.stringify({commit,assets:assets.length,builtAt:new Date().toISOString()})+'\n');
 
 const files=(await readdir(out,{recursive:true,withFileTypes:true})).filter(e=>e.isFile());
 const bytes=(await Promise.all(files.map(e=>stat(join(e.parentPath,e.name))))).reduce((sum,s)=>sum+s.size,0);

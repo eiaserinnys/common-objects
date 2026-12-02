@@ -713,5 +713,11 @@
       -0.32,
       0.19
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "bathroom",
+      "salon"
+    ]
+  }
 }

@@ -884,5 +884,11 @@
       -0.28,
       0.59
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "family",
+      "dining"
+    ]
+  }
 }

@@ -635,5 +635,13 @@
       -0.7,
       0.35
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "kitchen",
+      "office",
+      "workshop",
+      "greenhouse"
+    ]
+  }
 }

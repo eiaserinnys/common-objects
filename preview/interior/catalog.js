@@ -1,7 +1,7 @@
 import {createInstance} from '../../renderer/model.js';
 import {createGLRenderer} from '../../renderer/interior/gl.js';
 import {FOV,viewMatrix,projectionMatrix} from '../../renderer/interior/camera.js';
-import {ROOM_TYPES,STRUCTURAL_ASSETS} from '../../renderer/interior/rooms.js';
+import {roomMembers,STRUCTURAL_ASSETS} from '../../renderer/interior/rooms.js';
 import {defaultBounds} from '../../renderer/interior/place.js';
 import {roving} from './hud.js';
 
@@ -25,14 +25,14 @@ function thumbnails(colors){
 export function createCatalog({colors,opener,compact,onPick}){
   const dialog=$('catalog'),search=$('search'),clear=$('search-clear'),chips=$('chips'),list=$('items'),scroll=$('catalog-scroll'),stage=$('stage');
   const behind=['scene','selection','toolbar'].map($);
-  let entries=null,room=null,stopAt=null;
+  let entries=null,loaded=null,room=null,stopAt=null;
   const pressed=()=>chips.querySelector('[aria-pressed="true"]');
 
   function filter(){
-    const query=search.value.trim().toLowerCase(),members=room&&new Set(ROOM_TYPES[room].assets);
+    const query=search.value.trim().toLowerCase(),members=room&&new Set(roomMembers(loaded,room));
     let count=0;
     for(const {asset,element} of entries){
-      element.hidden=!!(members&&!members.has(asset.id))||!!query&&!(asset.name+' '+asset.id).toLowerCase().includes(query);
+      element.hidden=!!(members&&!members.has(asset))||!!query&&!(asset.name+' '+asset.id).toLowerCase().includes(query);
       if(!element.hidden)count++;
     }
     $('empty').hidden=count>0;
@@ -45,7 +45,8 @@ export function createCatalog({colors,opener,compact,onPick}){
     filter();
   }
 
-  function build(assets){
+  function build(assets,roomTypes){
+    loaded=assets;
     const draw=thumbnails(colors);
     const observer=new IntersectionObserver(seen=>{
       for(const {isIntersecting,target} of seen)if(isIntersecting){
@@ -65,7 +66,7 @@ export function createCatalog({colors,opener,compact,onPick}){
       return {asset,element};
     });
     list.replaceChildren(...entries.map(e=>e.element));
-    chips.replaceChildren(...[[null,'전체'],...Object.entries(ROOM_TYPES).map(([key,type])=>[key,type.name])].map(([key,label])=>{
+    chips.replaceChildren(...[[null,'전체'],...roomTypes.map(type=>[type.key,type.name])].map(([key,label])=>{
       const chip=document.createElement('button');
       chip.type='button';chip.className='pill';chip.textContent=label;chip.dataset.room=key||'';
       chip.onclick=()=>chooseRoom(key);
@@ -98,11 +99,11 @@ export function createCatalog({colors,opener,compact,onPick}){
     confine();
     opener.focus();
   }
-  function open(assets){
+  function open(assets,roomTypes){
     if(dialog.open)return;
     dialog.show();stage.classList.add('has-panel');opener.setAttribute('aria-expanded','true');
     confine();
-    if(!entries)build(assets);
+    if(!entries)build(assets,roomTypes);
     (compact.matches?$('catalog-close'):search).focus();
   }
   return {open,close,modal,isOpen:()=>dialog.open,width:()=>dialog.open&&!compact.matches?dialog.offsetWidth+16:0};

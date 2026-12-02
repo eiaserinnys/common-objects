@@ -593,5 +593,14 @@
       -0.7,
       0.36
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "kitchen",
+      "laundry",
+      "workshop",
+      "greenhouse",
+      "pet"
+    ]
+  }
 }

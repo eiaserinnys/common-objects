@@ -355,5 +355,12 @@
       -0.64,
       0.16
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "cafe",
+      "shop",
+      "lobby"
+    ]
+  }
 }

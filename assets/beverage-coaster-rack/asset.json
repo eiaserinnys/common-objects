@@ -515,5 +515,13 @@
       -0.07,
       0.07
     ]
-  ]
+  ],
+  "interior": {
+    "rooms": [
+      "living",
+      "kitchen",
+      "cafe",
+      "lobby"
+    ]
+  }
 }
