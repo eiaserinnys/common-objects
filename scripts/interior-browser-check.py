@@ -778,6 +778,7 @@ def main():
     target.add_argument('--bundle', type=Path)
     target.add_argument('--url')
     parser.add_argument('--out', type=Path, required=True)
+    parser.add_argument('--smoke', action='store_true')
     options = parser.parse_args()
     options.out.mkdir(parents=True, exist_ok=True)
     for old in [*options.out.glob('*.png'), options.out / 'operations.md']:
@@ -789,21 +790,27 @@ def main():
         try:
             run = Run(browser, base, options.out)
             page = first_screen(run, WIDE, 'wide-first')
-            regenerate_and_camera(run, page)
-            editing(run, page)
-            edges = adding_and_walls(run, page)
-            page.context.close()
-            narrow(run)
-            touch(run)
-            waiting_and_failures(run)
-            for regression in REVIEW:
-                regression(run)
+            if not options.smoke:
+                regenerate_and_camera(run, page)
+                editing(run, page)
+                edges = adding_and_walls(run, page)
+                page.context.close()
+                narrow(run)
+                touch(run)
+                waiting_and_failures(run)
+                for regression in REVIEW:
+                    regression(run)
             check(not run.errors, f'browser errors: {run.errors[:8]}')
             run.ok('no console errors, page errors or responses of 400 and above')
         finally:
             browser.close()
-    operations(run, edges, 'python3 ' + ' '.join(sys.argv))
-    print(json.dumps({'checks': len(run.passed), 'captures': len(run.captures), 'operations': str(options.out / 'operations.md')}))
+    summary = {'checks': len(run.passed), 'captures': len(run.captures)}
+    if options.smoke:
+        summary['mode'] = 'smoke'
+    else:
+        operations(run, edges, 'python3 ' + ' '.join(sys.argv))
+        summary['operations'] = str(options.out / 'operations.md')
+    print(json.dumps(summary))
 
 
 if __name__ == '__main__':

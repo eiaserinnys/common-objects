@@ -31,9 +31,12 @@ Build output is dist/; serve it with `python3 -m http.server 8000 --directory di
 npm run build-interior
 python3 -m http.server 8000 --directory dist/interior
 python3 scripts/interior-browser-check.py --bundle dist/interior --out dist/interior-shots
+python3 scripts/interior-browser-check.py --url https://pages.eiaserinnys.me/d/common-objects-interior/ --smoke --out dist/interior-smoke
 ```
 
 The build writes a static bundle that also works under a subdirectory, with the source commit and asset count in `build.json`; `node scripts/build-interior.mjs --out <folder>` chooses another folder and empties it first. The browser check needs Python Playwright with its Chromium.
+
+With `--smoke`, usable with either `--bundle` or `--url`, the check opens only the wide first screen, requires no browser errors and writes no `operations.md`.
 
 ## Assets
 
