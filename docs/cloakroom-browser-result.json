@@ -1,0 +1,124 @@
+{
+  "checks": [
+    "4 step refusal preserves scene",
+    "4 toggle refusal preserves scene",
+    "5 heat refusal preserves scene",
+    "5 toggle refusal preserves scene",
+    "12 toggle refusal preserves scene",
+    "real input blur followed by upper-bin click commits placement and action once; button survives refresh",
+    "object-1: all 4 reachable poses in four camera directions",
+    "object-2: all 2 reachable poses in four camera directions",
+    "object-3: all 2 reachable poses in four camera directions",
+    "object-4: all 3 reachable poses in four camera directions",
+    "object-5: all 3 reachable poses in four camera directions",
+    "object-6: all 2 reachable poses in four camera directions",
+    "34 mixed instances: independent states and detached copies restore exactly",
+    "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+    "rotated nested supports and active endpoints restore; occupied liner refuses removal; brush detaches and grounds; empty liner removes; tray follows rail while brush stays; copied press independent; second restore exact",
+    "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+  ],
+  "individualFourAngleCaptures": 64,
+  "pixelChanges": [
+    {
+      "id": "cloakroom-cabinet",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        13464,
+        6730,
+        124,
+        2230
+      ]
+    },
+    {
+      "id": "cloakroom-cabinet",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        15391,
+        6356,
+        95,
+        1551
+      ]
+    },
+    {
+      "id": "cloakroom-cabinet",
+      "pose": 3,
+      "changedPixelsByCamera": [
+        28840,
+        13077,
+        219,
+        3781
+      ]
+    },
+    {
+      "id": "cloakroom-rail",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        6051,
+        3524,
+        4728,
+        3410
+      ]
+    },
+    {
+      "id": "cloakroom-carousel",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        7432,
+        1815,
+        5530,
+        4731
+      ]
+    },
+    {
+      "id": "cloakroom-dryer",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        280,
+        127,
+        0,
+        16
+      ]
+    },
+    {
+      "id": "cloakroom-dryer",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        2964,
+        1222,
+        0,
+        28
+      ]
+    },
+    {
+      "id": "cloakroom-press",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        15767,
+        14039,
+        2494,
+        7996
+      ]
+    },
+    {
+      "id": "cloakroom-press",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        16074,
+        14157,
+        2494,
+        8008
+      ]
+    },
+    {
+      "id": "cloakroom-cubicle",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        31892,
+        7234,
+        8030,
+        3
+      ]
+    }
+  ],
+  "errors": []
+}

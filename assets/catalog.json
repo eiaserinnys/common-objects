@@ -327,6 +327,12 @@
     "packing-case-sealer/asset.json",
     "packing-strapper/asset.json",
     "packing-floor-scale/asset.json",
-    "packing-pallet-truck/asset.json"
+    "packing-pallet-truck/asset.json",
+    "cloakroom-cabinet/asset.json",
+    "cloakroom-rail/asset.json",
+    "cloakroom-carousel/asset.json",
+    "cloakroom-dryer/asset.json",
+    "cloakroom-press/asset.json",
+    "cloakroom-cubicle/asset.json"
   ]
 }

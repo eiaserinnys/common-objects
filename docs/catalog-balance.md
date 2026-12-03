@@ -1,6 +1,26 @@
 # Catalog balance and next production priorities
 
-## Current review: packing and dispatch, 2026-12-03 04:00 KST
+## Current review: dressing and cloakroom, 2026-12-04 04:00 KST
+
+One cycle; UTC file date 2026-12-03. Clean fetched base `aac88be4a4ded7fc38fbcc61a4d3ca6c4ee73bf1`, no open PRs. Reconciled all 327 prior records and inspected 34 batch overviews plus original room. [Brief](cloakroom-brief-2026-12-03.md), [333-row inventory](catalog-inventory-2026-12-03.md), [audit](cloakroom-catalog-audit.json), [production and QA](cloakroom-2026-12-03.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 314 | 112 | 60 | 142 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 333 | 114 | 63 | 156 |
+
+Six original dressing configurations add pivoting shoe access, lowering garment rail, rotating hanging access, inverted boot drying, upright trouser clamping and an enclosing fitting fixture. Existing wardrobe, plain coat stand, bench, mirror, umbrella rack, shoe polisher and flat steam press are not replicated. New 0 S / 1 M / 5 L; sixteen poses. Eleven reused instances from nine source IDs provide seventeen placements and four bindings, including a nested tray/brush support. Four short of ten to avoid generic furniture or miniature garment filler. Small share 36.4% → 35.7%. Last ten actual textile–cloakroom batches: **69 sources (6 S / 19 M / 44 L)**. Thirty-five batches contribute 313 plus original lamp. Overlapping H/O/C candidate tags: 270/150/314. Registered room hints vary by use and are verified in all five relevant chips, with kitchen exclusion and one actual addition.
+
+**Next priorities:**
+
+1. Assess indoor plant propagation and greenhouse work roles against existing small gardening tools, seed tray and pot caddy; a planting workbench, irrigation/propagation anchor or larger plant handling structure could complete a currently tool-heavy room. Avoid another small trowel or generic shelf.
+2. Existing machines remain discrete visual endpoints. Prioritize justified semantic depth before more heater/fan variants; no drying efficacy, garment physics or certified load behavior is implemented.
+3. Keep source hints and regeneration coverage. Batch cutaways and the fitting fixture are not new whole-room registrations; do not expand into unrelated game, laboratory or deployment work.
+
+
+## Historical review: packing and dispatch, 2026-12-03 04:00 KST
 
 One cycle, UTC file date 2026-12-02. Clean fetched base `96cd8c7c688acd60c55066786cec49dbbf31189b`, no open PRs. Reconciled 321 prior registrations and 33 batch previews. Preserved upstream room registry, interior UI and publication work. [Brief](packing-brief-2026-12-02.md), [327-row inventory](catalog-inventory-2026-12-02.md), [audit](packing-catalog-audit.json), [production and QA](packing-2026-12-02.md).
 

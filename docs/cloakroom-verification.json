@@ -1,0 +1,252 @@
+{
+  "cycle": "2026-12-04 04:00 KST",
+  "base": "aac88be4a4ded7fc38fbcc61a4d3ca6c4ee73bf1",
+  "accepted": 6,
+  "targetShortfall": 4,
+  "reason": "Six distinct dressing access and care roles; existing benches, mirrors, racks and supplies reused.",
+  "independent": 314,
+  "registrations": 333,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 1,
+    "large": 5
+  },
+  "sceneInstances": 17,
+  "reusedSourceIds": 9,
+  "reusedInstances": 11,
+  "supportRelations": 4,
+  "reachablePoses": 16,
+  "tests": {
+    "fullPassed": 285,
+    "fullFailed": 0,
+    "cloakroomTestsIncluded": 9,
+    "catalogRegistrations": 333,
+    "build": "passed",
+    "builtInputBytesMatch": 15
+  },
+  "browser": {
+    "checks": [
+      "4 step refusal preserves scene",
+      "4 toggle refusal preserves scene",
+      "5 heat refusal preserves scene",
+      "5 toggle refusal preserves scene",
+      "12 toggle refusal preserves scene",
+      "real input blur followed by upper-bin click commits placement and action once; button survives refresh",
+      "object-1: all 4 reachable poses in four camera directions",
+      "object-2: all 2 reachable poses in four camera directions",
+      "object-3: all 2 reachable poses in four camera directions",
+      "object-4: all 3 reachable poses in four camera directions",
+      "object-5: all 3 reachable poses in four camera directions",
+      "object-6: all 2 reachable poses in four camera directions",
+      "34 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "rotated nested supports and active endpoints restore; occupied liner refuses removal; brush detaches and grounds; empty liner removes; tray follows rail while brush stays; copied press independent; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 64,
+    "pixelChanges": [
+      {
+        "id": "cloakroom-cabinet",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          13464,
+          6730,
+          124,
+          2230
+        ]
+      },
+      {
+        "id": "cloakroom-cabinet",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          15391,
+          6356,
+          95,
+          1551
+        ]
+      },
+      {
+        "id": "cloakroom-cabinet",
+        "pose": 3,
+        "changedPixelsByCamera": [
+          28840,
+          13077,
+          219,
+          3781
+        ]
+      },
+      {
+        "id": "cloakroom-rail",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          6051,
+          3524,
+          4728,
+          3410
+        ]
+      },
+      {
+        "id": "cloakroom-carousel",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          7432,
+          1815,
+          5530,
+          4731
+        ]
+      },
+      {
+        "id": "cloakroom-dryer",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          280,
+          127,
+          0,
+          16
+        ]
+      },
+      {
+        "id": "cloakroom-dryer",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          2964,
+          1222,
+          0,
+          28
+        ]
+      },
+      {
+        "id": "cloakroom-press",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          15767,
+          14039,
+          2494,
+          7996
+        ]
+      },
+      {
+        "id": "cloakroom-press",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          16074,
+          14157,
+          2494,
+          8008
+        ]
+      },
+      {
+        "id": "cloakroom-cubicle",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          31892,
+          7234,
+          8030,
+          3
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 17,
+    "cameraDistance": 14,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "interiorRoomFilters": {
+    "route": "/preview/interior.html",
+    "checks": [
+      {
+        "room": "bedroom",
+        "visible": [
+          "cloakroom-cabinet",
+          "cloakroom-rail",
+          "cloakroom-carousel",
+          "cloakroom-press"
+        ]
+      },
+      {
+        "room": "lobby",
+        "visible": [
+          "cloakroom-cabinet",
+          "cloakroom-dryer"
+        ]
+      },
+      {
+        "room": "shop",
+        "visible": [
+          "cloakroom-rail",
+          "cloakroom-carousel",
+          "cloakroom-cubicle"
+        ]
+      },
+      {
+        "room": "laundry",
+        "visible": [
+          "cloakroom-dryer",
+          "cloakroom-press"
+        ]
+      },
+      {
+        "room": "fitness",
+        "visible": [
+          "cloakroom-cubicle"
+        ]
+      },
+      {
+        "room": "kitchen",
+        "visible": []
+      },
+      "bedroom add-list creates selected unit-scale cabinet"
+    ],
+    "assetIds": [
+      "cloakroom-cabinet",
+      "cloakroom-rail",
+      "cloakroom-carousel",
+      "cloakroom-dryer",
+      "cloakroom-press",
+      "cloakroom-cubicle"
+    ],
+    "errors": [],
+    "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+  },
+  "regeneration": {
+    "isolatedRegeneration": true,
+    "preservedExistingRooms": [
+      "bedroom"
+    ],
+    "sourceAssetsUnmodified": true
+  },
+  "sha256": {
+    "assets/cloakroom-cabinet/asset.json": "e72195ed0f91b170f46f330f2a6f747550b4014c3a43660c87e12a98e45841bd",
+    "assets/cloakroom-cabinet/thumbnail.svg": "de89f959363574ab284279e1d6fb8c73cc6b948e72996c41476f92fba712e52a",
+    "assets/cloakroom-rail/asset.json": "f196a0306c3120339ac608c0d84d1c409765ffc59a3c6b959ab855974e969c62",
+    "assets/cloakroom-rail/thumbnail.svg": "9c040ecf501e34947482ecba845793fbdc2275fa0ff57dca30f58d4364cc7f67",
+    "assets/cloakroom-carousel/asset.json": "6ceb9e161bb13703367e33acf2aab3b85eade4dabf17b84974b708425134638d",
+    "assets/cloakroom-carousel/thumbnail.svg": "ee316045343831d477f6832301b7e96d8f3b00d9656138520e0406c2c4b88f1c",
+    "assets/cloakroom-dryer/asset.json": "59c4a6c89ede4ad0996c51a47dafba2925fb75d9b39f8e800f5529fb00d3c1ac",
+    "assets/cloakroom-dryer/thumbnail.svg": "1c95299e7cb6ab2936bb1191a330000447ea9346e4382b96e762495ad6abda25",
+    "assets/cloakroom-press/asset.json": "2a0b4607cb6322351ffb121b57c67c86223ead5ac601bb2e71b8b4185962c69f",
+    "assets/cloakroom-press/thumbnail.svg": "1384e56cd77bd1de84515a91249cf67f91182a8cd67a7fa3ad945e460385f094",
+    "assets/cloakroom-cubicle/asset.json": "07cea05143ef4510d48d632a185ac1363c1e6d93209df3693438a871249db720",
+    "assets/cloakroom-cubicle/thumbnail.svg": "0430285e81bda5d5285e5ac24439c5a72f8f549e95a854a9e80a82445dca3b9b",
+    "assets/cloakroom-interior/assembly.json": "e1a42f07c9b8aca6ec631d4e0635c1ae607574aec56556f2fdcf6259216365d6",
+    "preview/cloakroom.html": "427f7299735892c555ce8b1852e9ec72a54ec9a4b4aa7c3558ced772116b37e1",
+    "preview/metric-batch.js": "d35e07842c8e45d4e579d1a14a354b7615fde3be3d724f26a123c783d62a57e4",
+    "scripts/batches/cloakroom-2026-12-03.mjs": "52c4fba37ac626cc0cf99d1cfa835b845107e70fd5c17ec9a42274d98aff4033",
+    "scripts/cloakroom-scene.mjs": "adbbd74786aa3d6e7a559e0daa90ee620b17540bbbedd88789c78edc2cb6c073",
+    "tests/cloakroom.test.js": "eba2621c3ab386902220084d148c823ffdd36bca43de336f9767fb210a7a102b",
+    "scripts/cloakroom-browser-check.py": "f230f45d3ff51649363fc632f152d5db07208121287a873201707c3a188a3c97",
+    "scripts/cloakroom-interior-check.py": "127b5b8fd4df87422f2ddce237f1b6e98a673132c7cce2c27bbeb1b07723eb0f",
+    "scripts/cloakroom-room-check.py": "5a626836f8a2744765fce8fdfc8ad8f2501d3d79b946fdfeb6d098b5bd5f9250",
+    "scripts/cloakroom-regeneration-check.py": "6cd1e5196ee6c1000446f0f0fc87fb049658ef51b7a38ebff39d6866cd738ade"
+  }
+}

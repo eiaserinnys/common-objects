@@ -1,0 +1,13 @@
+{
+  "views": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "instances": 17,
+  "cameraDistance": 14,
+  "cameraOnlyPreservesScene": true,
+  "browserErrors": [],
+  "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+}

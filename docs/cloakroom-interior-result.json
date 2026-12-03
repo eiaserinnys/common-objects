@@ -1,0 +1,57 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    {
+      "room": "bedroom",
+      "visible": [
+        "cloakroom-cabinet",
+        "cloakroom-rail",
+        "cloakroom-carousel",
+        "cloakroom-press"
+      ]
+    },
+    {
+      "room": "lobby",
+      "visible": [
+        "cloakroom-cabinet",
+        "cloakroom-dryer"
+      ]
+    },
+    {
+      "room": "shop",
+      "visible": [
+        "cloakroom-rail",
+        "cloakroom-carousel",
+        "cloakroom-cubicle"
+      ]
+    },
+    {
+      "room": "laundry",
+      "visible": [
+        "cloakroom-dryer",
+        "cloakroom-press"
+      ]
+    },
+    {
+      "room": "fitness",
+      "visible": [
+        "cloakroom-cubicle"
+      ]
+    },
+    {
+      "room": "kitchen",
+      "visible": []
+    },
+    "bedroom add-list creates selected unit-scale cabinet"
+  ],
+  "assetIds": [
+    "cloakroom-cabinet",
+    "cloakroom-rail",
+    "cloakroom-carousel",
+    "cloakroom-dryer",
+    "cloakroom-press",
+    "cloakroom-cubicle"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}
