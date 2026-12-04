@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "instances": [
+    {
+      "id": "object-1",
+      "assetId": "greenhouse-bench",
+      "assetVersion": 1,
+      "position": [
+        -2,
+        0,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "shifted": false
+      }
+    },
+    {
+      "id": "object-2",
+      "assetId": "greenhouse-propagator",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": false
+      }
+    },
+    {
+      "id": "object-3",
+      "assetId": "greenhouse-light",
+      "assetVersion": 1,
+      "position": [
+        2.1,
+        0,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "high": false,
+        "on": false
+      }
+    },
+    {
+      "id": "object-4",
+      "assetId": "greenhouse-irrigator",
+      "assetVersion": 1,
+      "position": [
+        -2,
+        0,
+        0.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "primed": false,
+        "flowing": false
+      }
+    },
+    {
+      "id": "object-5",
+      "assetId": "greenhouse-mixer",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        0.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "closed": false,
+        "stepped": false
+      }
+    },
+    {
+      "id": "object-6",
+      "assetId": "greenhouse-plant",
+      "assetVersion": 1,
+      "position": [
+        2.3,
+        0,
+        1.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-7",
+      "assetId": "gardening-pot-caddy",
+      "assetVersion": 1,
+      "position": [
+        -2.3,
+        0.26,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "matted": true
+      },
+      "attachment": {
+        "parentId": "object-1",
+        "surfaceId": "lower-deck",
+        "offset": [
+          -0.3,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-8",
+      "assetId": "gardening-sieve",
+      "assetVersion": 1,
+      "position": [
+        -2.3,
+        0.366,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "loaded": true
+      },
+      "attachment": {
+        "parentId": "object-7",
+        "surfaceId": "mat-top",
+        "offset": [
+          0,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-9",
+      "assetId": "gardening-seed-tray",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0.49,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "filled": true
+      },
+      "attachment": {
+        "parentId": "object-2",
+        "surfaceId": "seed-bed",
+        "offset": [
+          0,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-10",
+      "assetId": "gardening-watering-can",
+      "assetVersion": 1,
+      "position": [
+        -2.43,
+        0.92,
+        -1.36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "closed": true
+      },
+      "attachment": {
+        "parentId": "object-1",
+        "surfaceId": "work-pad",
+        "offset": [
+          -0.43,
+          0.14
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-11",
+      "assetId": "gardening-moisture-meter",
+      "assetVersion": 1,
+      "position": [
+        -2.43,
+        0.92,
+        -1.65
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "capped": true
+      },
+      "attachment": {
+        "parentId": "object-1",
+        "surfaceId": "work-pad",
+        "offset": [
+          -0.43,
+          -0.15
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-12",
+      "assetId": "gardening-seed-tray",
+      "assetVersion": 1,
+      "position": [
+        2.1,
+        0.08,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "filled": true
+      },
+      "attachment": {
+        "parentId": "object-3",
+        "surfaceId": "base-deck",
+        "offset": [
+          0,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-13",
+      "assetId": "repair-mechanic-stool",
+      "assetVersion": 1,
+      "position": [
+        -0.5,
+        0,
+        1.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "high": false
+      }
+    },
+    {
+      "id": "object-14",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        -2.4,
+        0,
+        -2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-15",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        -2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-16",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        2.4,
+        0,
+        -2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-17",
+      "assetId": "gardening-trowel",
+      "assetVersion": 1,
+      "position": [
+        -1.65,
+        0.26,
+        -1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "sheathed": true
+      },
+      "attachment": {
+        "parentId": "object-1",
+        "surfaceId": "lower-deck",
+        "offset": [
+          0.35,
+          0
+        ],
+        "yaw": 0
+      }
+    }
+  ]
+}

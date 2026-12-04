@@ -333,6 +333,12 @@
     "cloakroom-carousel/asset.json",
     "cloakroom-dryer/asset.json",
     "cloakroom-press/asset.json",
-    "cloakroom-cubicle/asset.json"
+    "cloakroom-cubicle/asset.json",
+    "greenhouse-bench/asset.json",
+    "greenhouse-propagator/asset.json",
+    "greenhouse-light/asset.json",
+    "greenhouse-irrigator/asset.json",
+    "greenhouse-mixer/asset.json",
+    "greenhouse-plant/asset.json"
   ]
 }

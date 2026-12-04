@@ -1,6 +1,26 @@
 # Catalog balance and next production priorities
 
-## Current review: dressing and cloakroom, 2026-12-04 04:00 KST
+## Current review: indoor plant workroom, 2026-12-05 04:00 KST
+
+One cycle; UTC file date 2026-12-04. Fetched base `19c683ad110c6b6cf4db2bc53c9b3436b45c339e`; upstream browser smoke #6 preserved. Reviewed all 333 preceding registrations and 35 batch overviews. [Brief](greenhouse-brief-2026-12-04.md), [339-row inventory](catalog-inventory-2026-12-04.md), [audit](greenhouse-catalog-audit.json), [production and QA](greenhouse-2026-12-04.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 320 | 112 | 61 | 147 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 339 | 114 | 64 | 161 |
+
+The ten existing gardening sources were small tools and accessories. Six original anchors now supply potting, covered propagation, elevated lighting, guarded water preparation, drum mixing depiction and a large plant specimen. Building-services equipment does not fill these horticultural roles. Added 0 S / 1 M / 5 L; five interactive sources and one static plant, fifteen poses. Eleven reused instances from eight IDs make seventeen placements with seven support bindings including nested caddy/sieve. Four short of ten deliberately: generic shelves, carts and miniature tool variants would duplicate accepted sources. Small share 35.7% → 35.0%. Last ten actual cooking–greenhouse batches: **65 sources (3 S / 19 M / 43 L)**. Thirty-six batches contribute 319 plus original lamp. Overlapping H/O/C candidate tags: 276/151/320; these are not completed-room counts.
+
+**Next priorities:**
+
+1. Audit accessible bathing and transfer configurations against current bathroom, family-care and fitness assets before selecting another service room; prioritize a missing spatial role over duplicate cabinets or tools.
+2. Existing machinery provides discrete visual operating states. Any deeper watering, growth, lighting or mixing behavior needs explicit semantics and tests; do not imply simulated processes.
+3. Continue use-specific room hints, regeneration preservation and nested-support checks. Keep standalone room/publication work separate from daily asset production.
+
+
+## Historical review: dressing and cloakroom, 2026-12-04 04:00 KST
 
 One cycle; UTC file date 2026-12-03. Clean fetched base `aac88be4a4ded7fc38fbcc61a4d3ca6c4ee73bf1`, no open PRs. Reconciled all 327 prior records and inspected 34 batch overviews plus original room. [Brief](cloakroom-brief-2026-12-03.md), [333-row inventory](catalog-inventory-2026-12-03.md), [audit](cloakroom-catalog-audit.json), [production and QA](cloakroom-2026-12-03.md).
 

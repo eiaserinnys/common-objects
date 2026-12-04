@@ -1,0 +1,250 @@
+{
+  "cycle": "2026-12-05 04:00 KST",
+  "base": "19c683ad110c6b6cf4db2bc53c9b3436b45c339e",
+  "accepted": 6,
+  "targetShortfall": 4,
+  "reason": "Six distinct indoor horticultural anchors; existing tools, stool and walls reused.",
+  "independent": 320,
+  "registrations": 339,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 1,
+    "large": 5
+  },
+  "sceneInstances": 17,
+  "reusedSourceIds": 8,
+  "reusedInstances": 11,
+  "supportRelations": 7,
+  "reachablePoses": 15,
+  "tests": {
+    "fullPassed": 294,
+    "fullFailed": 0,
+    "greenhouseTestsIncluded": 9,
+    "catalogRegistrations": 339,
+    "build": "passed",
+    "builtInputBytesMatch": 15
+  },
+  "browser": {
+    "checks": [
+      "4 flow refusal preserves scene",
+      "4 toggle refusal preserves scene",
+      "5 crank refusal preserves scene",
+      "5 toggle refusal preserves scene",
+      "7 toggle refusal preserves scene",
+      "real input blur followed by light-power click commits placement and action once; button survives refresh",
+      "object-1: all 2 reachable poses in four camera directions",
+      "object-2: all 2 reachable poses in four camera directions",
+      "object-3: all 4 reachable poses in four camera directions",
+      "object-4: all 3 reachable poses in four camera directions",
+      "object-5: all 3 reachable poses in four camera directions",
+      "object-6: all 1 reachable poses in four camera directions",
+      "34 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "seven transformed supports and active endpoints restore; occupied caddy mat refuses removal; sieve detaches and grounds; empty mat removes; caddy follows bench while sieve stays; copied drum independent; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 60,
+    "pixelChanges": [
+      {
+        "id": "greenhouse-bench",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          6361,
+          1912,
+          71,
+          663
+        ]
+      },
+      {
+        "id": "greenhouse-propagator",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          30341,
+          16950,
+          6683,
+          3835
+        ]
+      },
+      {
+        "id": "greenhouse-light",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          14620,
+          5280,
+          13494,
+          7130
+        ]
+      },
+      {
+        "id": "greenhouse-light",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          393,
+          101,
+          3924,
+          1504
+        ]
+      },
+      {
+        "id": "greenhouse-light",
+        "pose": 3,
+        "changedPixelsByCamera": [
+          14620,
+          5279,
+          13493,
+          7121
+        ]
+      },
+      {
+        "id": "greenhouse-irrigator",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          1491,
+          1074,
+          0,
+          248
+        ]
+      },
+      {
+        "id": "greenhouse-irrigator",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          4692,
+          3093,
+          1337,
+          3121
+        ]
+      },
+      {
+        "id": "greenhouse-mixer",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          7843,
+          8797,
+          8250,
+          607
+        ]
+      },
+      {
+        "id": "greenhouse-mixer",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          18482,
+          11198,
+          16481,
+          4327
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 17,
+    "cameraDistance": 14,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "interiorRoomFilters": {
+    "route": "/preview/interior.html",
+    "checks": [
+      {
+        "room": "greenhouse",
+        "visible": [
+          "greenhouse-bench",
+          "greenhouse-propagator",
+          "greenhouse-light",
+          "greenhouse-irrigator",
+          "greenhouse-mixer",
+          "greenhouse-plant"
+        ]
+      },
+      {
+        "room": "workshop",
+        "visible": [
+          "greenhouse-bench",
+          "greenhouse-irrigator",
+          "greenhouse-mixer"
+        ]
+      },
+      {
+        "room": "living",
+        "visible": [
+          "greenhouse-plant"
+        ]
+      },
+      {
+        "room": "office",
+        "visible": [
+          "greenhouse-plant"
+        ]
+      },
+      {
+        "room": "cafe",
+        "visible": [
+          "greenhouse-plant"
+        ]
+      },
+      {
+        "room": "bedroom",
+        "visible": []
+      },
+      "greenhouse add-list creates selected unit-scale bench"
+    ],
+    "assetIds": [
+      "greenhouse-bench",
+      "greenhouse-propagator",
+      "greenhouse-light",
+      "greenhouse-irrigator",
+      "greenhouse-mixer",
+      "greenhouse-plant"
+    ],
+    "errors": [],
+    "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+  },
+  "regeneration": {
+    "isolatedRegeneration": true,
+    "preservedExistingRooms": [
+      "workshop"
+    ],
+    "sourceAssetsUnmodified": true
+  },
+  "sha256": {
+    "assets/greenhouse-bench/asset.json": "022de48e909e455c28aecf1b90f6a6b50695b9abc9028cf483e848b6907f1241",
+    "assets/greenhouse-bench/thumbnail.svg": "dd8372e1dc510f78c5b5823b73cfc60d5a080ae5603e4c8371cc3dfed36542bc",
+    "assets/greenhouse-propagator/asset.json": "bd5dbc42d2062be58997880d6a1ae040acb001f35ead9187f55e7d698ac3e117",
+    "assets/greenhouse-propagator/thumbnail.svg": "5614852b30d8ab06ed8f52da50a37028588b564b2d24cb004f4d2d272f87e726",
+    "assets/greenhouse-light/asset.json": "8e122cce6a16cf807453d0367f4245604c1104a8e7dcfed547f3f62679e11744",
+    "assets/greenhouse-light/thumbnail.svg": "c5f5221d2520d6bfc4195ed6a10191f25ed9d7569797d2cd31f86100bcd408c9",
+    "assets/greenhouse-irrigator/asset.json": "f8115f550d537dc5b38b1347d95fb158904fb9ae182c3deefc5e5d6598cdd5ee",
+    "assets/greenhouse-irrigator/thumbnail.svg": "80a41e9ac0948c967d76190ec53981475b36f3839b766e9958c42ad8d7a0beda",
+    "assets/greenhouse-mixer/asset.json": "ee33849fc322b55a5a77b59149d6ba2a5799613272dda7d04c5696dc02c27713",
+    "assets/greenhouse-mixer/thumbnail.svg": "8a05560dfa31ea6659e7ef7c9b20812cff1e27af5b12eae9bf809541bc5f0f1c",
+    "assets/greenhouse-plant/asset.json": "dce212eb9b5e521733c1dd702ff2a747bc9759f5f1fbd280b72e1f07fbf5a194",
+    "assets/greenhouse-plant/thumbnail.svg": "cc7f2af4d8d199e7841eee7e4b5bdbfabd75f23b97e679b5a48834d1ea643f91",
+    "assets/greenhouse-interior/assembly.json": "907b880a58deb8269ec43861e851d1c1614adf97060b67301dd0bec7ac6f4eaa",
+    "preview/greenhouse.html": "fb96cef176eb1e2ccb2fa926c44b1df4aec3b54ebfb8eee00dda605681cb56d3",
+    "preview/metric-batch.js": "d35e07842c8e45d4e579d1a14a354b7615fde3be3d724f26a123c783d62a57e4",
+    "scripts/batches/greenhouse-2026-12-04.mjs": "af51fb9cdd2c711b33ff5342716f99a3e8bb7a935f621035cc6f27621c9859e2",
+    "scripts/greenhouse-scene.mjs": "539e8efae67b772ace175acad49da6ad4fffd152736b0b926eb4a3b9b23d7f22",
+    "tests/greenhouse.test.js": "92bd2c33ba5d38bc9b8296e60f0e7ebb6af87c70fba85c200f44876cf1ae80c9",
+    "scripts/greenhouse-browser-check.py": "2619fc93b35adbe11e3132aaff56b2f113420240b26896203c6b7b67b0a95531",
+    "scripts/greenhouse-interior-check.py": "10ef50dbcd5773a23999891b73223914905054d4ae98a17bbd968e6f3dc91daa",
+    "scripts/greenhouse-room-check.py": "8ab41e075ad67ec1025d5a7ccce845d87dc957bd0978d7cc6008219587e91066",
+    "scripts/greenhouse-regeneration-check.py": "2252fe3e2e27f958ea16338139cdbf37d22bc1fda651b6de040e64bbe897ca07"
+  },
+  "upstreamSmoke": {
+    "checks": 2,
+    "captures": 1,
+    "mode": "smoke",
+    "browser": "installed system Chromium; SwiftShader headless",
+    "upstreamScriptUnmodified": true
+  },
+  "upstreamSmokeSha256": "2a138da732521d84f538de3e14bfa07c6e915b1220c847801bb374bdc6cd3aa0"
+}

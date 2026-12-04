@@ -1,0 +1,114 @@
+{
+  "checks": [
+    "4 flow refusal preserves scene",
+    "4 toggle refusal preserves scene",
+    "5 crank refusal preserves scene",
+    "5 toggle refusal preserves scene",
+    "7 toggle refusal preserves scene",
+    "real input blur followed by light-power click commits placement and action once; button survives refresh",
+    "object-1: all 2 reachable poses in four camera directions",
+    "object-2: all 2 reachable poses in four camera directions",
+    "object-3: all 4 reachable poses in four camera directions",
+    "object-4: all 3 reachable poses in four camera directions",
+    "object-5: all 3 reachable poses in four camera directions",
+    "object-6: all 1 reachable poses in four camera directions",
+    "34 mixed instances: independent states and detached copies restore exactly",
+    "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+    "seven transformed supports and active endpoints restore; occupied caddy mat refuses removal; sieve detaches and grounds; empty mat removes; caddy follows bench while sieve stays; copied drum independent; second restore exact",
+    "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+  ],
+  "individualFourAngleCaptures": 60,
+  "pixelChanges": [
+    {
+      "id": "greenhouse-bench",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        6361,
+        1912,
+        71,
+        663
+      ]
+    },
+    {
+      "id": "greenhouse-propagator",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        30341,
+        16950,
+        6683,
+        3835
+      ]
+    },
+    {
+      "id": "greenhouse-light",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        14620,
+        5280,
+        13494,
+        7130
+      ]
+    },
+    {
+      "id": "greenhouse-light",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        393,
+        101,
+        3924,
+        1504
+      ]
+    },
+    {
+      "id": "greenhouse-light",
+      "pose": 3,
+      "changedPixelsByCamera": [
+        14620,
+        5279,
+        13493,
+        7121
+      ]
+    },
+    {
+      "id": "greenhouse-irrigator",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        1491,
+        1074,
+        0,
+        248
+      ]
+    },
+    {
+      "id": "greenhouse-irrigator",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        4692,
+        3093,
+        1337,
+        3121
+      ]
+    },
+    {
+      "id": "greenhouse-mixer",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        7843,
+        8797,
+        8250,
+        607
+      ]
+    },
+    {
+      "id": "greenhouse-mixer",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        18482,
+        11198,
+        16481,
+        4327
+      ]
+    }
+  ],
+  "errors": []
+}

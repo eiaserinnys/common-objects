@@ -1,0 +1,7 @@
+{
+  "isolatedRegeneration": true,
+  "preservedExistingRooms": [
+    "workshop"
+  ],
+  "sourceAssetsUnmodified": true
+}

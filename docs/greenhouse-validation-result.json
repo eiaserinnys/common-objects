@@ -1,0 +1,920 @@
+{
+  "batch": "greenhouse-2026-12-04",
+  "count": 6,
+  "poses": 15,
+  "objects": [
+    {
+      "id": "greenhouse-bench",
+      "version": 1,
+      "dimensions": [
+        1.4,
+        0.98,
+        0.7
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "greenhouse-bench",
+        "parts": 37,
+        "min": [
+          -0.7,
+          0,
+          -0.35000000000000003
+        ],
+        "max": [
+          0.7,
+          0.98,
+          0.35000000000000003
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "greenhouse",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "shifted": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.7,
+              0,
+              -0.35000000000000003
+            ],
+            "max": [
+              0.7,
+              0.98,
+              0.35000000000000003
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "work-pad",
+              "vertices": [
+                [
+                  -0.6699999999999999,
+                  0.92,
+                  -0.3
+                ],
+                [
+                  -0.19,
+                  0.92,
+                  -0.3
+                ],
+                [
+                  -0.19,
+                  0.92,
+                  0.3
+                ],
+                [
+                  -0.6699999999999999,
+                  0.92,
+                  0.3
+                ]
+              ]
+            },
+            {
+              "id": "lower-deck",
+              "vertices": [
+                [
+                  -0.61,
+                  0.26,
+                  -0.26
+                ],
+                [
+                  0.61,
+                  0.26,
+                  -0.26
+                ],
+                [
+                  0.61,
+                  0.26,
+                  0.26
+                ],
+                [
+                  -0.61,
+                  0.26,
+                  0.26
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "shifted": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.7,
+              0,
+              -0.35000000000000003
+            ],
+            "max": [
+              0.7,
+              0.98,
+              0.35000000000000003
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "work-pad",
+              "vertices": [
+                [
+                  -0.6699999999999999,
+                  0.92,
+                  -0.3
+                ],
+                [
+                  -0.19,
+                  0.92,
+                  -0.3
+                ],
+                [
+                  -0.19,
+                  0.92,
+                  0.3
+                ],
+                [
+                  -0.6699999999999999,
+                  0.92,
+                  0.3
+                ]
+              ]
+            },
+            {
+              "id": "lower-deck",
+              "vertices": [
+                [
+                  -0.61,
+                  0.26,
+                  -0.26
+                ],
+                [
+                  0.61,
+                  0.26,
+                  -0.26
+                ],
+                [
+                  0.61,
+                  0.26,
+                  0.26
+                ],
+                [
+                  -0.61,
+                  0.26,
+                  0.26
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "shifted",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0.18,
+            0.38
+          ],
+          "units": "m",
+          "parts": [
+            "left-sieve-rail-0.25",
+            "right-sieve-rail-0.25"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Retained sieve carriage traverses a recessed catch well; separate work pad and lower shelf stay usable. No soil particles, measured sieving or arbitrary tool transport.",
+      "thumbnail": "assets/greenhouse-bench/thumbnail.svg"
+    },
+    {
+      "id": "greenhouse-propagator",
+      "version": 1,
+      "dimensions": [
+        1.1,
+        1.356913991,
+        0.728978346
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "greenhouse-propagator",
+        "parts": 22,
+        "min": [
+          -0.55,
+          0,
+          -0.36897834552186426
+        ],
+        "max": [
+          0.55,
+          1.356913991294467,
+          0.36
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "greenhouse"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "open": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.55,
+              0,
+              -0.3675
+            ],
+            "max": [
+              0.55,
+              0.8325,
+              0.36
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "seed-bed",
+              "vertices": [
+                [
+                  -0.48,
+                  0.49,
+                  -0.29
+                ],
+                [
+                  0.48,
+                  0.49,
+                  -0.29
+                ],
+                [
+                  0.48,
+                  0.49,
+                  0.29
+                ],
+                [
+                  -0.48,
+                  0.49,
+                  0.29
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "open": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.55,
+              0,
+              -0.36897834552186426
+            ],
+            "max": [
+              0.55,
+              1.356913991294467,
+              0.36
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "seed-bed",
+              "vertices": [
+                [
+                  -0.48,
+                  0.49,
+                  -0.29
+                ],
+                [
+                  0.48,
+                  0.49,
+                  -0.29
+                ],
+                [
+                  0.48,
+                  0.49,
+                  0.29
+                ],
+                [
+                  -0.48,
+                  0.49,
+                  0.29
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "open",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            -0.9
+          ],
+          "units": "rad",
+          "parts": [
+            "closed-back-rim",
+            "open-back-rim"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Retained cover pivots about rear hinge to expose the seed bed. Opaque glazing is deliberate SVG material, not transparency. No heating, humidity, vent automation or germination simulation.",
+      "thumbnail": "assets/greenhouse-propagator/thumbnail.svg"
+    },
+    {
+      "id": "greenhouse-light",
+      "version": 1,
+      "dimensions": [
+        1.2,
+        1.6525,
+        0.65
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "greenhouse-light",
+        "parts": 14,
+        "min": [
+          -0.6,
+          0,
+          -0.325
+        ],
+        "max": [
+          0.6,
+          1.6524999999999999,
+          0.325
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "greenhouse"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "high": false,
+            "on": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.6,
+              1.6524999999999999,
+              0.325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "base-deck",
+              "vertices": [
+                [
+                  -0.51,
+                  0.08,
+                  -0.235
+                ],
+                [
+                  0.51,
+                  0.08,
+                  -0.235
+                ],
+                [
+                  0.51,
+                  0.08,
+                  0.235
+                ],
+                [
+                  -0.51,
+                  0.08,
+                  0.235
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": true,
+            "on": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.6,
+              1.6524999999999999,
+              0.325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "base-deck",
+              "vertices": [
+                [
+                  -0.51,
+                  0.08,
+                  -0.235
+                ],
+                [
+                  0.51,
+                  0.08,
+                  -0.235
+                ],
+                [
+                  0.51,
+                  0.08,
+                  0.235
+                ],
+                [
+                  -0.51,
+                  0.08,
+                  0.235
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": false,
+            "on": true
+          },
+          "steps": [
+            "power"
+          ],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.6,
+              1.6524999999999999,
+              0.325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "base-deck",
+              "vertices": [
+                [
+                  -0.51,
+                  0.08,
+                  -0.235
+                ],
+                [
+                  0.51,
+                  0.08,
+                  -0.235
+                ],
+                [
+                  0.51,
+                  0.08,
+                  0.235
+                ],
+                [
+                  -0.51,
+                  0.08,
+                  0.235
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": true,
+            "on": true
+          },
+          "steps": [
+            "toggle",
+            "power"
+          ],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.6,
+              1.6524999999999999,
+              0.325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "base-deck",
+              "vertices": [
+                [
+                  -0.51,
+                  0.08,
+                  -0.235
+                ],
+                [
+                  0.51,
+                  0.08,
+                  -0.235
+                ],
+                [
+                  0.51,
+                  0.08,
+                  0.235
+                ],
+                [
+                  -0.51,
+                  0.08,
+                  0.235
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "high",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            1,
+            1.4
+          ],
+          "units": "m",
+          "parts": [
+            "low-fixture",
+            "high-fixture"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Fixture and its sleeves move .40 m on retained uprights; independent light face indication. No illumination, power wiring, spectral output, plant growth or exposure timing.",
+      "thumbnail": "assets/greenhouse-light/thumbnail.svg"
+    },
+    {
+      "id": "greenhouse-irrigator",
+      "version": 1,
+      "dimensions": [
+        0.76,
+        0.8025,
+        0.56
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "greenhouse-irrigator",
+        "parts": 14,
+        "min": [
+          -0.38,
+          0,
+          -0.28
+        ],
+        "max": [
+          0.38,
+          0.8025,
+          0.28
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "greenhouse",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "primed": false,
+            "flowing": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.38,
+              0,
+              -0.28
+            ],
+            "max": [
+              0.38,
+              0.8025,
+              0.28
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "primed": true,
+            "flowing": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.38,
+              0,
+              -0.28
+            ],
+            "max": [
+              0.38,
+              0.8025,
+              0.28
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "primed": true,
+            "flowing": true
+          },
+          "steps": [
+            "toggle",
+            "flow"
+          ],
+          "bounds": {
+            "min": [
+              -0.38,
+              0,
+              -0.28
+            ],
+            "max": [
+              0.38,
+              0.8025,
+              0.28
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "flowing",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0,
+            1.5707963267948966
+          ],
+          "units": "rad",
+          "parts": [
+            "valve-closed",
+            "valve-open"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Prime indication then valve opening shows a stream into its retained receiver. Close delivery before resetting prime. Small prepared-water station, not the existing building booster skid. No real fluid, pump pressure, dosing, moisture sensing or cross-asset irrigation.",
+      "thumbnail": "assets/greenhouse-irrigator/thumbnail.svg"
+    },
+    {
+      "id": "greenhouse-mixer",
+      "version": 1,
+      "dimensions": [
+        1.27,
+        0.9825,
+        0.54
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "greenhouse-mixer",
+        "parts": 35,
+        "min": [
+          -0.78,
+          0,
+          -0.27
+        ],
+        "max": [
+          0.49,
+          0.9824999999999999,
+          0.27
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "greenhouse",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "closed": false,
+            "stepped": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.78,
+              0,
+              -0.27
+            ],
+            "max": [
+              0.49,
+              0.9824999999999999,
+              0.27
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "stepped": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.48,
+              0,
+              -0.27
+            ],
+            "max": [
+              0.49,
+              0.9824999999999999,
+              0.27
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "stepped": true
+          },
+          "steps": [
+            "toggle",
+            "crank"
+          ],
+          "bounds": {
+            "min": [
+              -0.48,
+              0,
+              -0.27
+            ],
+            "max": [
+              0.49,
+              0.97,
+              0.27
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "stepped",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0.39269908169872414
+          ],
+          "units": "rad",
+          "parts": [
+            "rest-crank",
+            "turned-crank"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Close retained end hatch before indexing barrel ribs and crank; return indexed pose before opening hatch. Opaque barrel does not show internal media. No real blending, particulate flow, torque or continuous cycle.",
+      "thumbnail": "assets/greenhouse-mixer/thumbnail.svg"
+    },
+    {
+      "id": "greenhouse-plant",
+      "version": 1,
+      "dimensions": [
+        0.852678408,
+        1.53399043,
+        0.827787518
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "greenhouse-plant",
+        "parts": 67,
+        "min": [
+          -0.41134104044330355,
+          0,
+          -0.4633204485809527
+        ],
+        "max": [
+          0.4413373675590793,
+          1.5339904300625737,
+          0.364467069347662
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "greenhouse",
+          "living",
+          "office",
+          "cafe"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {},
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.41134104044330355,
+              0,
+              -0.4633204485809527
+            ],
+            "max": [
+              0.4413373675590793,
+              1.5339904300625737,
+              0.364467069347662
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [],
+      "interactionNote": "Static original potted plant: trunk, nine branching sprays and leaf plates form one independent source. No species identification, growth, wilting, watering response, wind or detachable leaves.",
+      "thumbnail": "assets/greenhouse-plant/thumbnail.svg"
+    }
+  ]
+}

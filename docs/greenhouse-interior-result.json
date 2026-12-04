@@ -1,0 +1,57 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    {
+      "room": "greenhouse",
+      "visible": [
+        "greenhouse-bench",
+        "greenhouse-propagator",
+        "greenhouse-light",
+        "greenhouse-irrigator",
+        "greenhouse-mixer",
+        "greenhouse-plant"
+      ]
+    },
+    {
+      "room": "workshop",
+      "visible": [
+        "greenhouse-bench",
+        "greenhouse-irrigator",
+        "greenhouse-mixer"
+      ]
+    },
+    {
+      "room": "living",
+      "visible": [
+        "greenhouse-plant"
+      ]
+    },
+    {
+      "room": "office",
+      "visible": [
+        "greenhouse-plant"
+      ]
+    },
+    {
+      "room": "cafe",
+      "visible": [
+        "greenhouse-plant"
+      ]
+    },
+    {
+      "room": "bedroom",
+      "visible": []
+    },
+    "greenhouse add-list creates selected unit-scale bench"
+  ],
+  "assetIds": [
+    "greenhouse-bench",
+    "greenhouse-propagator",
+    "greenhouse-light",
+    "greenhouse-irrigator",
+    "greenhouse-mixer",
+    "greenhouse-plant"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}
