@@ -1,0 +1,632 @@
+{
+  "batch": "bathing-2026-12-05",
+  "count": 4,
+  "poses": 11,
+  "objects": [
+    {
+      "id": "bathing-bath",
+      "version": 1,
+      "dimensions": [
+        1.5,
+        0.91,
+        1.3625
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "bathing-bath",
+        "parts": 17,
+        "min": [
+          -0.75,
+          0,
+          -0.4
+        ],
+        "max": [
+          0.75,
+          0.9099999999999999,
+          0.9624999999999999
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "bathroom"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "closed": false,
+            "filled": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.75,
+              0.9099999999999999,
+              0.9624999999999999
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "filled": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.75,
+              0.9099999999999999,
+              0.45999999999999996
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "filled": true
+          },
+          "steps": [
+            "toggle",
+            "fill"
+          ],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.75,
+              0.9099999999999999,
+              0.45999999999999996
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "closed",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            -1.5707963267948966,
+            0
+          ],
+          "units": "rad",
+          "parts": [
+            "open-hinge",
+            "closed-hinge"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Retained door swings clear of a low threshold; close before fill depiction and drain before opening. Seated side-entry configuration, not a deep-bathtub recolor. No watertightness, temperature, drainage time, occupancy, transfer or safety certification.",
+      "thumbnail": "assets/bathing-bath/thumbnail.svg"
+    },
+    {
+      "id": "bathing-transfer",
+      "version": 1,
+      "dimensions": [
+        1.155,
+        0.88,
+        0.585
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "bathing-transfer",
+        "parts": 20,
+        "min": [
+          -0.5775,
+          0,
+          -0.29250000000000004
+        ],
+        "max": [
+          0.5775,
+          0.88,
+          0.29250000000000004
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "bathroom"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "shifted": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.5775,
+              0,
+              -0.29250000000000004
+            ],
+            "max": [
+              0.5775,
+              0.88,
+              0.29250000000000004
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "shifted": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.5775,
+              0,
+              -0.29250000000000004
+            ],
+            "max": [
+              0.5775,
+              0.88,
+              0.29250000000000004
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "shifted",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            -0.29,
+            0.29
+          ],
+          "units": "m",
+          "parts": [
+            "left-seat",
+            "right-seat"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Seat, back and sleeves travel together .58 m across fixed rails. Not the fixed draining seat or wheeled wheelchair. No occupant, latch certification, continuous travel, body transfer or load calculation.",
+      "thumbnail": "assets/bathing-transfer/thumbnail.svg"
+    },
+    {
+      "id": "bathing-platform",
+      "version": 1,
+      "dimensions": [
+        1.9,
+        1.195,
+        0.8
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "bathing-platform",
+        "parts": 15,
+        "min": [
+          -0.95,
+          0,
+          -0.4
+        ],
+        "max": [
+          0.95,
+          1.195,
+          0.4
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "bathroom",
+          "bedroom"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "high": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.95,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.95,
+              0.9450000000000001,
+              0.4
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "deck",
+              "vertices": [
+                [
+                  -0.86,
+                  0.71,
+                  -0.31
+                ],
+                [
+                  0.86,
+                  0.71,
+                  -0.31
+                ],
+                [
+                  0.86,
+                  0.71,
+                  0.31
+                ],
+                [
+                  -0.86,
+                  0.71,
+                  0.31
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.95,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.95,
+              1.195,
+              0.4
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "deck",
+              "vertices": [
+                [
+                  -0.86,
+                  0.96,
+                  -0.31
+                ],
+                [
+                  0.86,
+                  0.96,
+                  -0.31
+                ],
+                [
+                  0.86,
+                  0.96,
+                  0.31
+                ],
+                [
+                  -0.86,
+                  0.96,
+                  0.31
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "high",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.67,
+            0.92
+          ],
+          "units": "m",
+          "parts": [
+            "low-deck",
+            "high-deck"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Adult-length horizontal deck, retained telescoping supports and rear rail move together .25 m. Independent placement supports follow both heights. Not an infant cabinet or reclining treatment couch. No occupant, clinical use, restraint, motor or load certification.",
+      "thumbnail": "assets/bathing-platform/thumbnail.svg"
+    },
+    {
+      "id": "bathing-basin",
+      "version": 1,
+      "dimensions": [
+        1.08,
+        1.1425,
+        0.7
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "bathing-basin",
+        "parts": 31,
+        "min": [
+          -0.54,
+          0,
+          -0.35
+        ],
+        "max": [
+          0.54,
+          1.1424999999999998,
+          0.35
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "bathroom"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "high": false,
+            "flowing": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.54,
+              0,
+              -0.35
+            ],
+            "max": [
+              0.54,
+              0.9425,
+              0.35
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "side-pad",
+              "vertices": [
+                [
+                  -0.505,
+                  0.7925,
+                  -0.28
+                ],
+                [
+                  -0.245,
+                  0.7925,
+                  -0.28
+                ],
+                [
+                  -0.245,
+                  0.7925,
+                  0.28
+                ],
+                [
+                  -0.505,
+                  0.7925,
+                  0.28
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": true,
+            "flowing": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.54,
+              0,
+              -0.35
+            ],
+            "max": [
+              0.54,
+              1.1424999999999998,
+              0.35
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "side-pad",
+              "vertices": [
+                [
+                  -0.505,
+                  0.9925,
+                  -0.28
+                ],
+                [
+                  -0.245,
+                  0.9925,
+                  -0.28
+                ],
+                [
+                  -0.245,
+                  0.9925,
+                  0.28
+                ],
+                [
+                  -0.505,
+                  0.9925,
+                  0.28
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": false,
+            "flowing": true
+          },
+          "steps": [
+            "flow"
+          ],
+          "bounds": {
+            "min": [
+              -0.54,
+              0,
+              -0.35
+            ],
+            "max": [
+              0.54,
+              0.9425,
+              0.35
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "side-pad",
+              "vertices": [
+                [
+                  -0.505,
+                  0.7925,
+                  -0.28
+                ],
+                [
+                  -0.245,
+                  0.7925,
+                  -0.28
+                ],
+                [
+                  -0.245,
+                  0.7925,
+                  0.28
+                ],
+                [
+                  -0.505,
+                  0.7925,
+                  0.28
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": true,
+            "flowing": true
+          },
+          "steps": [
+            "toggle",
+            "flow"
+          ],
+          "bounds": {
+            "min": [
+              -0.54,
+              0,
+              -0.35
+            ],
+            "max": [
+              0.54,
+              1.1424999999999998,
+              0.35
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "side-pad",
+              "vertices": [
+                [
+                  -0.505,
+                  0.9925,
+                  -0.28
+                ],
+                [
+                  -0.245,
+                  0.9925,
+                  -0.28
+                ],
+                [
+                  -0.245,
+                  0.9925,
+                  0.28
+                ],
+                [
+                  -0.505,
+                  0.9925,
+                  0.28
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "high",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.77,
+            0.97
+          ],
+          "units": "m",
+          "parts": [
+            "low-left-pad",
+            "high-left-pad"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Open front under the bowl, two rear lift towers and a moving bowl/tap with independent valve depiction. Side pad remains level at both heights. No plumbing, water temperature, accessibility standard, knee-clearance certification or human collision model.",
+      "thumbnail": "assets/bathing-basin/thumbnail.svg"
+    }
+  ]
+}

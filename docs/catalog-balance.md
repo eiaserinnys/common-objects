@@ -1,6 +1,26 @@
 # Catalog balance and next production priorities
 
-## Current review: indoor plant workroom, 2026-12-05 04:00 KST
+## Current review: assisted bathing, 2026-12-06 04:00 KST
+
+One cycle; UTC file date 2026-12-05. Clean fetched base `d17a041e2d4858f96c120202eb22b04ad39e8722`, no open PRs and one worktree. Reconciled all 339 prior identities/dimensions/states/room hints and inspected 36 set overviews plus original room. [Brief](bathing-brief-2026-12-05.md), [343-row inventory](catalog-inventory-2026-12-05.md), [audit](bathing-catalog-audit.json), [production and QA](bathing-2026-12-05.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 324 | 112 | 61 | 151 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 343 | 114 | 64 | 165 |
+
+The accessibility audit found existing fixed shower seat, assistance rail, wheelchair, walking frame and hoist, which must not be duplicated. Four distinct configurations add side-entry bathing, rail-guided seat transfer, an adult-length height-adjustable changing deck, and an open-front adjustable basin. These go beyond the deep tub, infant changing cabinet, reclining treatment couch and enclosed vanity. Four L sources, eleven poses, ten reused instances from eight IDs, four bindings including a nested riser/soap dish. Six below ten to avoid extra generic accessories or near-identical support furniture. Small share 35.0% → 34.6%. Last ten actual petcare–bathing batches: **63 sources (1 S / 15 M / 47 L)**. Thirty-seven batches contribute 323 plus original lamp. H/O/C overlapping candidate counts 280/151/324 are not completed-room counts.
+
+**Next priorities:**
+
+1. Audit commercial cold storage and receiving/preparation roles against bakery, kitchen, shared-dining and retail sources. Select a missing process configuration only after checking existing refrigeration and work surfaces; avoid another generic cupboard.
+2. Existing spatial access depictions do not demonstrate human transfers, accessibility compliance or safe loading. Keep these limits explicit and prioritize semantic improvements when justified.
+3. Preserve room hints and regeneration, nested moving supports, upstream smoke and independent publication scope. Do not turn the daily batch into a new game or deployment project.
+
+
+## Historical review: indoor plant workroom, 2026-12-05 04:00 KST
 
 One cycle; UTC file date 2026-12-04. Fetched base `19c683ad110c6b6cf4db2bc53c9b3436b45c339e`; upstream browser smoke #6 preserved. Reviewed all 333 preceding registrations and 35 batch overviews. [Brief](greenhouse-brief-2026-12-04.md), [339-row inventory](catalog-inventory-2026-12-04.md), [audit](greenhouse-catalog-audit.json), [production and QA](greenhouse-2026-12-04.md).
 

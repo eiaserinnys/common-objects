@@ -1,0 +1,90 @@
+{
+  "checks": [
+    "1 fill refusal preserves scene",
+    "1 toggle refusal preserves scene",
+    "5 toggle refusal preserves scene",
+    "real input blur followed by tap-flow click commits placement and action once; button survives refresh",
+    "object-1: all 3 reachable poses in four camera directions",
+    "object-2: all 2 reachable poses in four camera directions",
+    "object-3: all 2 reachable poses in four camera directions",
+    "object-4: all 4 reachable poses in four camera directions",
+    "28 mixed instances: independent states and detached copies restore exactly",
+    "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+    "four raised rotated supports restore; occupied riser mat refuses removal; soap dish detaches and grounds; empty mat removes; riser follows platform while dish stays; copied bath independently drains and opens; second restore exact",
+    "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+  ],
+  "individualFourAngleCaptures": 44,
+  "pixelChanges": [
+    {
+      "id": "bathing-bath",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        24147,
+        15495,
+        41,
+        3143
+      ]
+    },
+    {
+      "id": "bathing-bath",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        24147,
+        15495,
+        41,
+        3143
+      ]
+    },
+    {
+      "id": "bathing-transfer",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        43307,
+        19648,
+        35552,
+        14839
+      ]
+    },
+    {
+      "id": "bathing-platform",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        27054,
+        17713,
+        23753,
+        16655
+      ]
+    },
+    {
+      "id": "bathing-basin",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        36626,
+        24600,
+        26882,
+        20922
+      ]
+    },
+    {
+      "id": "bathing-basin",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        731,
+        345,
+        268,
+        225
+      ]
+    },
+    {
+      "id": "bathing-basin",
+      "pose": 3,
+      "changedPixelsByCamera": [
+        36552,
+        24760,
+        26803,
+        21020
+      ]
+    }
+  ],
+  "errors": []
+}

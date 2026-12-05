@@ -339,6 +339,10 @@
     "greenhouse-light/asset.json",
     "greenhouse-irrigator/asset.json",
     "greenhouse-mixer/asset.json",
-    "greenhouse-plant/asset.json"
+    "greenhouse-plant/asset.json",
+    "bathing-bath/asset.json",
+    "bathing-transfer/asset.json",
+    "bathing-platform/asset.json",
+    "bathing-basin/asset.json"
   ]
 }

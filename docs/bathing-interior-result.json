@@ -1,0 +1,33 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    {
+      "room": "bathroom",
+      "visible": [
+        "bathing-bath",
+        "bathing-transfer",
+        "bathing-platform",
+        "bathing-basin"
+      ]
+    },
+    {
+      "room": "bedroom",
+      "visible": [
+        "bathing-platform"
+      ]
+    },
+    {
+      "room": "kitchen",
+      "visible": []
+    },
+    "bathing add-list creates selected unit-scale basin"
+  ],
+  "assetIds": [
+    "bathing-bath",
+    "bathing-transfer",
+    "bathing-platform",
+    "bathing-basin"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}
