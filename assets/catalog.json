@@ -343,6 +343,10 @@
     "bathing-bath/asset.json",
     "bathing-transfer/asset.json",
     "bathing-platform/asset.json",
-    "bathing-basin/asset.json"
+    "bathing-basin/asset.json",
+    "coldprep-cabinet/asset.json",
+    "coldprep-counter/asset.json",
+    "coldprep-sealer/asset.json",
+    "coldprep-ice/asset.json"
   ]
 }

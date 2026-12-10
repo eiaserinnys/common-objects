@@ -1,0 +1,434 @@
+{
+  "cycle": "2026-12-11 04:00 KST",
+  "base": "82dfb726d67780a124821b62f9269002a495412b",
+  "accepted": 4,
+  "targetShortfall": 6,
+  "reason": "Four distinct cold-preparation configurations; existing receiving scale, tray rack, stool and tools reused, no filler.",
+  "independent": 328,
+  "registrations": 347,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 0,
+    "large": 4
+  },
+  "sceneInstances": 14,
+  "reusedSourceIds": 8,
+  "reusedInstances": 10,
+  "supportRelations": 4,
+  "reachablePoses": 13,
+  "tests": {
+    "fullPassed": 312,
+    "fullFailed": 0,
+    "coldprepTestsIncluded": 9,
+    "catalogRegistrations": 347,
+    "build": "passed",
+    "interiorBuild": "passed",
+    "builtInputBytesMatch": 11,
+    "priorSourcesUnchanged": 343
+  },
+  "browser": {
+    "checks": [
+      "1 rear refusal preserves scene",
+      "1 toggle refusal preserves scene",
+      "3 seal refusal preserves scene",
+      "3 toggle refusal preserves scene",
+      "4 deliver refusal preserves scene",
+      "4 toggle refusal preserves scene",
+      "5 toggle refusal preserves scene",
+      "real input blur followed by ingredient-cover click commits placement and action once; button survives refresh",
+      "object-1: all 3 reachable poses in four camera directions",
+      "object-2: all 4 reachable poses in four camera directions",
+      "object-3: all 3 reachable poses in four camera directions",
+      "object-4: all 3 reachable poses in four camera directions",
+      "28 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "four rotated counter supports restore; occupied rack mat refuses removal; jug detaches and grounds; empty mat removes; rack follows counter while jug stays; copied chamber independently releases and opens; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 52,
+    "pixelChanges": [
+      {
+        "id": "coldprep-cabinet",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          15384,
+          18881,
+          4436,
+          8783
+        ]
+      },
+      {
+        "id": "coldprep-cabinet",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          207,
+          17573,
+          8810,
+          21771
+        ]
+      },
+      {
+        "id": "coldprep-counter",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          29497,
+          19213,
+          15660,
+          15278
+        ]
+      },
+      {
+        "id": "coldprep-counter",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          15620,
+          9022,
+          3718,
+          1601
+        ]
+      },
+      {
+        "id": "coldprep-counter",
+        "pose": 3,
+        "changedPixelsByCamera": [
+          45117,
+          28235,
+          19378,
+          16879
+        ]
+      },
+      {
+        "id": "coldprep-sealer",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          18857,
+          8218,
+          4800,
+          2893
+        ]
+      },
+      {
+        "id": "coldprep-sealer",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          19254,
+          8353,
+          4800,
+          2893
+        ]
+      },
+      {
+        "id": "coldprep-ice",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          12242,
+          10717,
+          5893,
+          7231
+        ]
+      },
+      {
+        "id": "coldprep-ice",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          902,
+          377,
+          37,
+          446
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 14,
+    "cameraDistance": 14,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "interiorRoomFilters": {
+    "route": "/preview/interior.html",
+    "checks": [
+      {
+        "room": "kitchen",
+        "visible": [
+          "coldprep-cabinet",
+          "coldprep-counter",
+          "coldprep-sealer",
+          "coldprep-ice"
+        ]
+      },
+      {
+        "room": "shop",
+        "visible": [
+          "coldprep-cabinet",
+          "coldprep-sealer"
+        ]
+      },
+      {
+        "room": "cafe",
+        "visible": [
+          "coldprep-counter",
+          "coldprep-ice"
+        ]
+      },
+      {
+        "room": "bedroom",
+        "visible": []
+      },
+      "coldprep add-list creates selected unit-scale counter"
+    ],
+    "assetIds": [
+      "coldprep-cabinet",
+      "coldprep-counter",
+      "coldprep-sealer",
+      "coldprep-ice"
+    ],
+    "errors": [],
+    "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+  },
+  "regeneration": {
+    "isolatedRegeneration": true,
+    "preservedExistingRooms": [
+      "workshop"
+    ],
+    "sourceAssetsUnmodified": true
+  },
+  "distinctPoseVisualEvidence": {
+    "distinctPosePairs": [
+      {
+        "asset": "coldprep-cabinet",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-cabinet",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-cabinet",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-counter",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-counter",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-counter",
+        "poses": [
+          0,
+          3
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-counter",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-counter",
+        "poses": [
+          1,
+          3
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-counter",
+        "poses": [
+          2,
+          3
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-sealer",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-sealer",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-sealer",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "asset": "coldprep-ice",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-ice",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "coldprep-ice",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+  },
+  "upstreamSmoke": {
+    "checks": 2,
+    "captures": 1,
+    "mode": "smoke",
+    "browser": "installed system Chromium; SwiftShader headless",
+    "upstreamScriptUnmodified": true
+  },
+  "upstreamSmokeSha256": "2a138da732521d84f538de3e14bfa07c6e915b1220c847801bb374bdc6cd3aa0",
+  "sha256": {
+    "assets/coldprep-cabinet/asset.json": "5ec0b6f868599494778bd38c3c07880e9afe9305436034aa5aa6bee1b831814c",
+    "assets/coldprep-cabinet/thumbnail.svg": "a196c8dcc37ed356e121afa55fb179ae1799e8e80ecc9cf71e42faff1914dd66",
+    "assets/coldprep-counter/asset.json": "5c0d3c4c54e34a2796cc99ba5e5be3e0adbe12857b788edbda040c85af92b87d",
+    "assets/coldprep-counter/thumbnail.svg": "cb274ff318581d47879b1cb1dbd9b7d6a7361b85c072d2e690eef049cebc3b43",
+    "assets/coldprep-sealer/asset.json": "e28d59399da16fe00999681b8f37713643e92935f555ed231c506a24a07552ea",
+    "assets/coldprep-sealer/thumbnail.svg": "d2560435d6f253ac6037b6d54be103e93ac28fe62eb5f483ec9e0bb13bca4080",
+    "assets/coldprep-ice/asset.json": "50c70cc85e33d6c530c1376682a5405c0a0519b80f479751f95f20c2d001c3b8",
+    "assets/coldprep-ice/thumbnail.svg": "39abfbdf24b68ca63ed1509cb78b1ffc461ba31df96b29b9f82e3711c8f2bb6f",
+    "assets/coldprep-interior/assembly.json": "6a61f090e469ec3f3f233001a08ffaf2a42bf81b3641a7937ecf61b862275c4d",
+    "preview/coldprep.html": "10ac16da3e217f22201e5a96ff4720547bcd5cca0498c52c88bb14de84e2048a",
+    "preview/metric-batch.js": "d35e07842c8e45d4e579d1a14a354b7615fde3be3d724f26a123c783d62a57e4",
+    "scripts/batches/coldprep-2026-12-10.mjs": "cffd2d223edff13f2e2b1e101bfb8f35056b9d30255716a924fa78ce4b1e22c5",
+    "scripts/coldprep-scene.mjs": "7158b4d9a3fc5c06b0e9be9ce092faed667339f0f7886d65a4061f93a2b334bf",
+    "tests/coldprep.test.js": "32a0f2558ff01e4c4dc4a6fcb701205e29db13cd58013ada7bd753d07b24d310",
+    "scripts/coldprep-browser-check.py": "70fa87c3688096040085377f81da33cd4d5ebca35f4acd69ee770ca13455381c",
+    "scripts/coldprep-interior-check.py": "eda98d0cf6a12764e15069ae871f03d6b6ad06a3f3a37b7b81c1c6574a838b21",
+    "scripts/coldprep-room-check.py": "9873ee9516fef07db854726b01c49e8b307596769783099139fef35bae588a06",
+    "scripts/coldprep-regeneration-check.py": "36969c5fb840189dcedc4b26ec4eef4e35dddff7333b067e060d1857cf11a995",
+    "scripts/coldprep-smoke-check.py": "2845fc86db2bcce9aaf848c096a9cdf03a710a71ee4cfca92faa85583984f06e",
+    "scripts/coldprep-visual-check.py": "283da539b40534c079a784d6a5d1debe5439d67105cd276bc52513d4f40e2ca1"
+  }
+}

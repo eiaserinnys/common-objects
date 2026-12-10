@@ -1,0 +1,809 @@
+{
+  "batch": "coldprep-2026-12-10",
+  "count": 4,
+  "poses": 13,
+  "objects": [
+    {
+      "id": "coldprep-cabinet",
+      "version": 1,
+      "dimensions": [
+        0.8825,
+        1.95,
+        2.37
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "coldprep-cabinet",
+        "parts": 26,
+        "min": [
+          -0.45749999999999996,
+          0,
+          -1.185
+        ],
+        "max": [
+          0.42500000000000004,
+          1.9500000000000002,
+          1.185
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "kitchen",
+          "shop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "frontOpen": false,
+            "rearOpen": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.42500000000000004,
+              0,
+              -0.5025
+            ],
+            "max": [
+              0.42500000000000004,
+              1.9500000000000002,
+              0.5025
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "middle-shelf",
+              "vertices": [
+                [
+                  -0.34,
+                  1.0625,
+                  -0.32
+                ],
+                [
+                  0.34,
+                  1.0625,
+                  -0.32
+                ],
+                [
+                  0.34,
+                  1.0625,
+                  0.32
+                ],
+                [
+                  -0.34,
+                  1.0625,
+                  0.32
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "frontOpen": true,
+            "rearOpen": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.45749999999999996,
+              0,
+              -0.5025
+            ],
+            "max": [
+              0.42500000000000004,
+              1.9500000000000002,
+              1.185
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "middle-shelf",
+              "vertices": [
+                [
+                  -0.34,
+                  1.0625,
+                  -0.32
+                ],
+                [
+                  0.34,
+                  1.0625,
+                  -0.32
+                ],
+                [
+                  0.34,
+                  1.0625,
+                  0.32
+                ],
+                [
+                  -0.34,
+                  1.0625,
+                  0.32
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "frontOpen": false,
+            "rearOpen": true
+          },
+          "steps": [
+            "rear"
+          ],
+          "bounds": {
+            "min": [
+              -0.45749999999999996,
+              0,
+              -1.185
+            ],
+            "max": [
+              0.42500000000000004,
+              1.9500000000000002,
+              0.5025
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "middle-shelf",
+              "vertices": [
+                [
+                  -0.34,
+                  1.0625,
+                  -0.32
+                ],
+                [
+                  0.34,
+                  1.0625,
+                  -0.32
+                ],
+                [
+                  0.34,
+                  1.0625,
+                  0.32
+                ],
+                [
+                  -0.34,
+                  1.0625,
+                  0.32
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "frontOpen",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0,
+            -1.5707963267948966
+          ],
+          "units": "rad",
+          "parts": [
+            "front-closed-hinge",
+            "front-open-hinge"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Opposed retained doors provide front/rear access to the same three shelves. One-side-at-a-time workflow is a declared illustrative rule. No cooling, temperature control, seal performance, sanitation or certified interlock.",
+      "thumbnail": "assets/coldprep-cabinet/thumbnail.svg"
+    },
+    {
+      "id": "coldprep-counter",
+      "version": 1,
+      "dimensions": [
+        1.5,
+        1.332637241,
+        1.2325
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "coldprep-counter",
+        "parts": 34,
+        "min": [
+          -0.75,
+          0,
+          -0.4
+        ],
+        "max": [
+          0.75,
+          1.332637240534048,
+          0.8325
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "kitchen",
+          "cafe"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "extended": false,
+            "open": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.75,
+              1.0125,
+              0.4
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "work-strip",
+              "vertices": [
+                [
+                  -0.69,
+                  0.9,
+                  0.06
+                ],
+                [
+                  0.69,
+                  0.9,
+                  0.06
+                ],
+                [
+                  0.69,
+                  0.9,
+                  0.36
+                ],
+                [
+                  -0.69,
+                  0.9,
+                  0.36
+                ]
+              ]
+            },
+            {
+              "id": "lower-deck",
+              "vertices": [
+                [
+                  -0.625,
+                  0.2,
+                  -0.28
+                ],
+                [
+                  0.625,
+                  0.2,
+                  -0.28
+                ],
+                [
+                  0.625,
+                  0.2,
+                  0.28
+                ],
+                [
+                  -0.625,
+                  0.2,
+                  0.28
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "extended": true,
+            "open": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.75,
+              1.0125,
+              0.8325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "work-strip",
+              "vertices": [
+                [
+                  -0.69,
+                  0.9,
+                  0.06
+                ],
+                [
+                  0.69,
+                  0.9,
+                  0.06
+                ],
+                [
+                  0.69,
+                  0.9,
+                  0.36
+                ],
+                [
+                  -0.69,
+                  0.9,
+                  0.36
+                ]
+              ]
+            },
+            {
+              "id": "lower-deck",
+              "vertices": [
+                [
+                  -0.625,
+                  0.2,
+                  -0.28
+                ],
+                [
+                  0.625,
+                  0.2,
+                  -0.28
+                ],
+                [
+                  0.625,
+                  0.2,
+                  0.28
+                ],
+                [
+                  -0.625,
+                  0.2,
+                  0.28
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "extended": false,
+            "open": true
+          },
+          "steps": [
+            "cover"
+          ],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.75,
+              1.332637240534048,
+              0.4
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "work-strip",
+              "vertices": [
+                [
+                  -0.69,
+                  0.9,
+                  0.06
+                ],
+                [
+                  0.69,
+                  0.9,
+                  0.06
+                ],
+                [
+                  0.69,
+                  0.9,
+                  0.36
+                ],
+                [
+                  -0.69,
+                  0.9,
+                  0.36
+                ]
+              ]
+            },
+            {
+              "id": "lower-deck",
+              "vertices": [
+                [
+                  -0.625,
+                  0.2,
+                  -0.28
+                ],
+                [
+                  0.625,
+                  0.2,
+                  -0.28
+                ],
+                [
+                  0.625,
+                  0.2,
+                  0.28
+                ],
+                [
+                  -0.625,
+                  0.2,
+                  0.28
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "extended": true,
+            "open": true
+          },
+          "steps": [
+            "toggle",
+            "cover"
+          ],
+          "bounds": {
+            "min": [
+              -0.75,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.75,
+              1.332637240534048,
+              0.8325
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "work-strip",
+              "vertices": [
+                [
+                  -0.69,
+                  0.9,
+                  0.06
+                ],
+                [
+                  0.69,
+                  0.9,
+                  0.06
+                ],
+                [
+                  0.69,
+                  0.9,
+                  0.36
+                ],
+                [
+                  -0.69,
+                  0.9,
+                  0.36
+                ]
+              ]
+            },
+            {
+              "id": "lower-deck",
+              "vertices": [
+                [
+                  -0.625,
+                  0.2,
+                  -0.28
+                ],
+                [
+                  0.625,
+                  0.2,
+                  -0.28
+                ],
+                [
+                  0.625,
+                  0.2,
+                  0.28
+                ],
+                [
+                  -0.625,
+                  0.2,
+                  0.28
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "extended",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            0,
+            0.45
+          ],
+          "units": "m",
+          "parts": [
+            "retracted-drawer-floor",
+            "extended-drawer-floor"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Retained refrigerated drawer translates .45 m; ingredient cover opens independently over two empty wells. Fixed front cutting strip and lower deck retain support. No cooling, food transport simulation, hygiene rating or temperature measurement.",
+      "thumbnail": "assets/coldprep-counter/thumbnail.svg"
+    },
+    {
+      "id": "coldprep-sealer",
+      "version": 1,
+      "dimensions": [
+        0.7,
+        1.63384304,
+        0.702299885
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "coldprep-sealer",
+        "parts": 27,
+        "min": [
+          -0.35000000000000003,
+          0,
+          -0.3272998854697149
+        ],
+        "max": [
+          0.35000000000000003,
+          1.6338430397582757,
+          0.375
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "kitchen",
+          "shop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "closed": false,
+            "sealed": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.35000000000000003,
+              0,
+              -0.3272998854697149
+            ],
+            "max": [
+              0.35000000000000003,
+              1.6338430397582757,
+              0.375
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "sealed": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.35000000000000003,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.35000000000000003,
+              1.115,
+              0.375
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "sealed": true
+          },
+          "steps": [
+            "toggle",
+            "seal"
+          ],
+          "bounds": {
+            "min": [
+              -0.35000000000000003,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.35000000000000003,
+              1.115,
+              0.375
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "sealed",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.98,
+            0.89
+          ],
+          "units": "m",
+          "parts": [
+            "idle-seal-bar",
+            "pressed-seal-bar"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Close retained lid before the chamber sample compresses and seal bar descends; release depiction before opening. Sample stays internal to this one source. No vacuum, heat, material bond, packaging integrity or food preservation simulation.",
+      "thumbnail": "assets/coldprep-sealer/thumbnail.svg"
+    },
+    {
+      "id": "coldprep-ice",
+      "version": 1,
+      "dimensions": [
+        0.7,
+        1.6,
+        0.975
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "coldprep-ice",
+        "parts": 35,
+        "min": [
+          -0.35,
+          0,
+          -0.325
+        ],
+        "max": [
+          0.35,
+          1.6,
+          0.65
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "kitchen",
+          "cafe"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "out": false,
+            "delivered": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.35,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.35,
+              1.6,
+              0.335
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "out": true,
+            "delivered": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.35,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.35,
+              1.6,
+              0.65
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "out": false,
+            "delivered": true
+          },
+          "steps": [
+            "deliver"
+          ],
+          "bounds": {
+            "min": [
+              -0.35,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.35,
+              1.6,
+              0.335
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "out",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            0,
+            0.35
+          ],
+          "units": "m",
+          "parts": [
+            "in-bin-floor",
+            "out-bin-floor"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Retained receiver slides .35 m out; delivery endpoint lowers lever and places eight illustrative ice pieces inside inserted receiver. Reset before extracting. No ice generation, gravity animation, melt, potable-water or food-safety certification.",
+      "thumbnail": "assets/coldprep-ice/thumbnail.svg"
+    }
+  ]
+}

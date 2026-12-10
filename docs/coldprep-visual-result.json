@@ -1,0 +1,200 @@
+{
+  "distinctPosePairs": [
+    {
+      "asset": "coldprep-cabinet",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-cabinet",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-cabinet",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-counter",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-counter",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-counter",
+      "poses": [
+        0,
+        3
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-counter",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-counter",
+      "poses": [
+        1,
+        3
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-counter",
+      "poses": [
+        2,
+        3
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-sealer",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-sealer",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-sealer",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "asset": "coldprep-ice",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-ice",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "coldprep-ice",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+}

@@ -1,0 +1,41 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    {
+      "room": "kitchen",
+      "visible": [
+        "coldprep-cabinet",
+        "coldprep-counter",
+        "coldprep-sealer",
+        "coldprep-ice"
+      ]
+    },
+    {
+      "room": "shop",
+      "visible": [
+        "coldprep-cabinet",
+        "coldprep-sealer"
+      ]
+    },
+    {
+      "room": "cafe",
+      "visible": [
+        "coldprep-counter",
+        "coldprep-ice"
+      ]
+    },
+    {
+      "room": "bedroom",
+      "visible": []
+    },
+    "coldprep add-list creates selected unit-scale counter"
+  ],
+  "assetIds": [
+    "coldprep-cabinet",
+    "coldprep-counter",
+    "coldprep-sealer",
+    "coldprep-ice"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}

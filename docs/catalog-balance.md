@@ -1,6 +1,26 @@
 # Catalog balance and next production priorities
 
-## Current review: assisted bathing, 2026-12-06 04:00 KST
+## Current review: commercial cold preparation, 2026-12-11 04:00 KST
+
+One cycle; UTC file date 2026-12-10. Fetched base `82dfb726d67780a124821b62f9269002a495412b`, clean tree, one worktree, no open PRs. Reconciled all 343 preceding identities, dimensions, room hints and states; reviewed 37 set overviews plus original room. [Brief](coldprep-brief-2026-12-10.md), [347-row inventory](catalog-inventory-2026-12-10.md), [audit](coldprep-catalog-audit.json), [production and QA](coldprep-2026-12-10.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 328 | 112 | 61 | 155 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 347 | 114 | 64 | 169 |
+
+Four L anchors add opposed-side stock access, a drawer/pan prep workspace, chamber packaging depiction and ice delivery into a retained receiver. Existing undercounter refrigerator, chest freezer, proofing/tray cabinet, shop display chiller, buffet hot wells and packing/receiving machinery were checked and not duplicated. Receiving scale, tray rack, stool and small kitchen tools are reused. Thirteen poses, fourteen placements, ten reused instances/eight source IDs and four bindings with a nested rack/jug. Six below ten to avoid another generic cart/shelf or temperature-only variant. Small share 34.6% → 34.1%. Last ten actual salon–coldprep batches: **57 sources (1 S / 12 M / 44 L)**. Thirty-eight batches contribute 327 plus original lamp. Overlapping H/O/C candidate counts 280/151/328; these are not room-completion counts.
+
+**Next priorities:**
+
+1. Audit office print/finishing and shared meeting/presentation workflows against workplace and reading-room assets. Prefer a distinct missing operation over another desk, shelf, printer shell or stationery accessory.
+2. Cold equipment remains a visual depiction. Cooling efficacy, vacuum/thermal sealing, ice generation and sanitation are not modeled or certified. Improve process semantics deliberately rather than adding temperature recolors.
+3. Preserve state/room-hint integrity, geometry-backed nested supports and the separate publication workflow. No unsolicited game or deployment expansion.
+
+
+## Historical review: assisted bathing, 2026-12-06 04:00 KST
 
 One cycle; UTC file date 2026-12-05. Clean fetched base `d17a041e2d4858f96c120202eb22b04ad39e8722`, no open PRs and one worktree. Reconciled all 339 prior identities/dimensions/states/room hints and inspected 36 set overviews plus original room. [Brief](bathing-brief-2026-12-05.md), [343-row inventory](catalog-inventory-2026-12-05.md), [audit](bathing-catalog-audit.json), [production and QA](bathing-2026-12-05.md).
 
