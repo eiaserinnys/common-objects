@@ -1,6 +1,25 @@
 # Catalog balance and next production priorities
 
-## Current review: commercial cold preparation, 2026-12-11 04:00 KST
+## Current review: office finishing and presentation, 2026-12-12 04:00 KST
+
+One cycle, UTC filename date 2026-12-11. Base `1067ec5b157cb584b30bf781a8eb7319cf2e8ff7`; clean tree, one worktree, no open PRs. Read all 347 preceding source identities, dimensions, states and room hints; reviewed 38 batch overviews and original room. [Brief](printroom-brief-2026-12-11.md), [351-row inventory](catalog-inventory-2026-12-11.md), [audit](printroom-catalog-audit.json), [production/QA](printroom-2026-12-11.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 332 | 112 | 61 | 159 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 351 | 114 | 64 | 173 |
+
+Four L anchors add guarded sheet folding, wide roll lamination, telescoping projection screen and an adjustable speaking lectern. Existing printer, paper cart, shredder, whiteboard, meeting table, scanner and tilted atlas stand were audited rather than duplicated. Fourteen placements include ten reused instances from eight sources; four bindings include a moving lectern → letter tray → ruler chain. Ten discrete poses. Six below ten to avoid redundant cabinets, carts and stationery. Small share 34.1% → 33.7%; overlapping H/O/C candidates 280/155/332. Last ten actual recreation–printroom batches total **55 sources (0 S / 11 M / 44 L)**. Thirty-nine batches contribute 331 plus original lamp. These are candidate roles, not counts of completed rooms.
+
+**Next priorities:**
+
+1. Audit household entry/cleaning transition and shoe-care/storage workflows against cloakroom, laundry, bathroom and existing utility assets. Prioritize distinct spatial functions over more generic cupboards or small tools.
+2. Office finishing now has illustrative endpoint operations, but no arbitrary document transformation, optics, heat, continuous transport or machine safety certification. A projector is still absent; only add it with meaningful supported presentation behavior, not a colored box.
+3. Preserve room-hint regeneration, moving nested supports and the separate publication workflow; no unsolicited game/deployment expansion.
+
+## Historical review: commercial cold preparation, 2026-12-11 04:00 KST
 
 One cycle; UTC file date 2026-12-10. Fetched base `82dfb726d67780a124821b62f9269002a495412b`, clean tree, one worktree, no open PRs. Reconciled all 343 preceding identities, dimensions, room hints and states; reviewed 37 set overviews plus original room. [Brief](coldprep-brief-2026-12-10.md), [347-row inventory](catalog-inventory-2026-12-10.md), [audit](coldprep-catalog-audit.json), [production and QA](coldprep-2026-12-10.md).
 

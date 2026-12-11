@@ -1,0 +1,109 @@
+{
+  "distinctPosePairs": [
+    {
+      "asset": "printroom-folder",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "printroom-folder",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "printroom-folder",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "printroom-lectern",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "printroom-laminator",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "printroom-laminator",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "printroom-laminator",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "printroom-screen",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+}

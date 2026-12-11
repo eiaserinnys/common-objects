@@ -1,0 +1,311 @@
+{
+  "cycle": "2026-12-12 04:00 KST",
+  "base": "1067ec5b157cb584b30bf781a8eb7319cf2e8ff7",
+  "accepted": 4,
+  "targetShortfall": 6,
+  "reason": "Four distinct office finishing/presentation configurations; existing printer, cart, shredder and stationery reused, no filler.",
+  "independent": 332,
+  "registrations": 351,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 0,
+    "large": 4
+  },
+  "sceneInstances": 14,
+  "reusedSourceIds": 8,
+  "reusedInstances": 10,
+  "supportRelations": 4,
+  "reachablePoses": 10,
+  "tests": {
+    "fullPassed": 321,
+    "fullFailed": 0,
+    "printroomTestsIncluded": 9,
+    "catalogRegistrations": 351,
+    "build": "passed",
+    "interiorBuild": "passed",
+    "builtInputBytesMatch": 11,
+    "priorSourcesUnchanged": 347
+  },
+  "browser": {
+    "checks": [
+      "1 fold refusal preserves scene",
+      "1 toggle refusal preserves scene",
+      "3 feed refusal preserves scene",
+      "3 toggle refusal preserves scene",
+      "5 toggle refusal preserves scene",
+      "real input blur followed by lectern-height click commits placement and action once; button survives refresh",
+      "object-1: all 3 reachable poses in four camera directions",
+      "object-2: all 2 reachable poses in four camera directions",
+      "object-3: all 3 reachable poses in four camera directions",
+      "object-4: all 2 reachable poses in four camera directions",
+      "28 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "four supports including moving lectern and nested paper tray restore; occupied paper removal refuses; ruler detaches and grounds; paper removes; tray follows lectern while ruler stays; copied laminator resets and releases independently; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 40,
+    "pixelChanges": [
+      {
+        "id": "printroom-folder",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          13668,
+          4882,
+          4130,
+          2423
+        ]
+      },
+      {
+        "id": "printroom-folder",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          16075,
+          6275,
+          4135,
+          2428
+        ]
+      },
+      {
+        "id": "printroom-lectern",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          23422,
+          9831,
+          14214,
+          14208
+        ]
+      },
+      {
+        "id": "printroom-laminator",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          6768,
+          547,
+          0,
+          418
+        ]
+      },
+      {
+        "id": "printroom-laminator",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          13493,
+          2200,
+          26,
+          423
+        ]
+      },
+      {
+        "id": "printroom-screen",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          46840,
+          16875,
+          36344,
+          15866
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 14,
+    "cameraDistance": 14,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "interiorRoomFilters": {
+    "route": "/preview/interior.html",
+    "checks": [
+      {
+        "room": "office",
+        "visible": [
+          "printroom-folder",
+          "printroom-lectern",
+          "printroom-laminator",
+          "printroom-screen"
+        ]
+      },
+      {
+        "room": "workshop",
+        "visible": [
+          "printroom-folder",
+          "printroom-laminator"
+        ]
+      },
+      {
+        "room": "study",
+        "visible": [
+          "printroom-lectern",
+          "printroom-screen"
+        ]
+      },
+      {
+        "room": "bedroom",
+        "visible": []
+      },
+      "printroom add-list creates selected unit-scale lectern"
+    ],
+    "assetIds": [
+      "printroom-folder",
+      "printroom-lectern",
+      "printroom-laminator",
+      "printroom-screen"
+    ],
+    "errors": [],
+    "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+  },
+  "regeneration": {
+    "isolatedRegeneration": true,
+    "preservedExistingRooms": [
+      "workshop"
+    ],
+    "sourceAssetsUnmodified": true
+  },
+  "distinctPoseVisualEvidence": {
+    "distinctPosePairs": [
+      {
+        "asset": "printroom-folder",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "printroom-folder",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "printroom-folder",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "printroom-lectern",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "printroom-laminator",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "printroom-laminator",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "printroom-laminator",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "printroom-screen",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+  },
+  "upstreamSmoke": {
+    "checks": 2,
+    "captures": 1,
+    "mode": "smoke",
+    "browser": "installed system Chromium; SwiftShader headless",
+    "upstreamScriptUnmodified": true
+  },
+  "upstreamSmokeSha256": "2a138da732521d84f538de3e14bfa07c6e915b1220c847801bb374bdc6cd3aa0",
+  "sha256": {
+    "assets/printroom-folder/asset.json": "f537ec1e080c4b62e1c30b4dcaa1c55830092ae1718d3a3f87810e0a0e64ccf6",
+    "assets/printroom-folder/thumbnail.svg": "c343629fbe7c9f70eaebf4c27a3f3d3f323daada5cd7ce26859f1656da604410",
+    "assets/printroom-lectern/asset.json": "2833ae50715eba66a8acc3af4293dcdb6244ae14746efcbd8edddbe7b2e33265",
+    "assets/printroom-lectern/thumbnail.svg": "3b4c5d377ccca5ae9619404c693a5d05edd173d1cb44c309d26edeaa0e4f126e",
+    "assets/printroom-laminator/asset.json": "f974b351a518359f9ab07b3623506981cf2a24d641e7bd59c1288872ae1bb4cc",
+    "assets/printroom-laminator/thumbnail.svg": "1311be4331dd9839715231e240f2faf7f0dce2549d10b59687f1794c943dbb54",
+    "assets/printroom-screen/asset.json": "a8b95bfb2159200d30c263bfb29246747401309deaf66a657cf709355eee104b",
+    "assets/printroom-screen/thumbnail.svg": "b95cb0397b28c314f6cfc37972a83dbdf3177cd2577539f91f5ca7dfca7bd55c",
+    "assets/printroom-interior/assembly.json": "7a6bc4f76d8f245d96c68ed39101d8e927a79a2fdf2bafe25e9208f33a6e9659",
+    "preview/printroom.html": "513f17d2eb606ad9e62f3d1c6c07af2d8a7e99305170b84ea561123b1c35fe8b",
+    "preview/metric-batch.js": "d35e07842c8e45d4e579d1a14a354b7615fde3be3d724f26a123c783d62a57e4",
+    "scripts/batches/printroom-2026-12-11.mjs": "5679998b2dbfa02db1dc0d9b2b9931cfdaa45d4fcd71010f822a0fb1313b6737",
+    "scripts/printroom-scene.mjs": "ca9308669ad3951774547be302d7ccebc71bbdc8ff88c3f2b870ac0854fe5b09",
+    "tests/printroom.test.js": "0423c44a177b103fb7e768ad46bcd53ebbe4921b77398f890f0c2ada2fe5fcfd",
+    "scripts/printroom-browser-check.py": "5113bbc7dd282c5eefc889d3f5d5b45e5afc036a9e44107704118ccc51b88d6c",
+    "scripts/printroom-interior-check.py": "5b8e27aa6d3a8d1799f38ea3fd63dbeb4df92fc6154a7ba246b2a1d5cbd49786",
+    "scripts/printroom-room-check.py": "5efda436413b6d4e31762cbbfdd054641086fdbe8771df88bf139f2711e3181a",
+    "scripts/printroom-regeneration-check.py": "f75cf7e572b8453c3b7bd9638b60f9d7e1a9f056ab9cfa2a25250691ce8dabb4",
+    "scripts/printroom-smoke-check.py": "d2d9f6533a04316b35107a4c0369d03ee7a17ebc1ad8936c35fdae0f46377a6d",
+    "scripts/printroom-visual-check.py": "c3e17c9222737f69a083c1b5598385431a801944ea324491aa15ef9247661b38"
+  }
+}

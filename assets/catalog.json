@@ -347,6 +347,10 @@
     "coldprep-cabinet/asset.json",
     "coldprep-counter/asset.json",
     "coldprep-sealer/asset.json",
-    "coldprep-ice/asset.json"
+    "coldprep-ice/asset.json",
+    "printroom-folder/asset.json",
+    "printroom-lectern/asset.json",
+    "printroom-laminator/asset.json",
+    "printroom-screen/asset.json"
   ]
 }

@@ -1,0 +1,559 @@
+{
+  "batch": "printroom-2026-12-11",
+  "count": 4,
+  "poses": 10,
+  "objects": [
+    {
+      "id": "printroom-folder",
+      "version": 1,
+      "dimensions": [
+        0.8,
+        1.59780119,
+        1.19
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "printroom-folder",
+        "parts": 23,
+        "min": [
+          -0.4,
+          0,
+          -0.56
+        ],
+        "max": [
+          0.4,
+          1.5978011899448512,
+          0.63
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "office",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "closed": false,
+            "folded": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.4,
+              0,
+              -0.56
+            ],
+            "max": [
+              0.4,
+              1.5978011899448512,
+              0.63
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "folded": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.4,
+              0,
+              -0.56
+            ],
+            "max": [
+              0.4,
+              1.2125,
+              0.63
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "folded": true
+          },
+          "steps": [
+            "toggle",
+            "fold"
+          ],
+          "bounds": {
+            "min": [
+              -0.4,
+              0,
+              -0.56
+            ],
+            "max": [
+              0.4,
+              1.2125,
+              0.63
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "closed",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            -1.1,
+            0
+          ],
+          "units": "rad",
+          "parts": [
+            "open-guard-hinge",
+            "closed-guard-hinge"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Close retained guard then fold the internal sample from flat infeed to doubled output on the tray. Fixed endpoints show media transformation; no real sheet transport, arbitrary content, motor, timing or safety certification.",
+      "thumbnail": "assets/printroom-folder/thumbnail.svg"
+    },
+    {
+      "id": "printroom-lectern",
+      "version": 1,
+      "dimensions": [
+        0.7,
+        1.195,
+        0.55
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "printroom-lectern",
+        "parts": 9,
+        "min": [
+          -0.35,
+          0,
+          -0.275
+        ],
+        "max": [
+          0.35,
+          1.1949999999999998,
+          0.275
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "office",
+          "study"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "high": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.35,
+              0,
+              -0.275
+            ],
+            "max": [
+              0.35,
+              0.9949999999999999,
+              0.275
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "notes-top",
+              "vertices": [
+                [
+                  -0.32,
+                  0.95,
+                  -0.21
+                ],
+                [
+                  0.32,
+                  0.95,
+                  -0.21
+                ],
+                [
+                  0.32,
+                  0.95,
+                  0.21
+                ],
+                [
+                  -0.32,
+                  0.95,
+                  0.21
+                ]
+              ]
+            },
+            {
+              "id": "lower-shelf",
+              "vertices": [
+                [
+                  -0.26,
+                  0.4125,
+                  -0.14
+                ],
+                [
+                  0.26,
+                  0.4125,
+                  -0.14
+                ],
+                [
+                  0.26,
+                  0.4125,
+                  0.2
+                ],
+                [
+                  -0.26,
+                  0.4125,
+                  0.2
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "high": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.35,
+              0,
+              -0.275
+            ],
+            "max": [
+              0.35,
+              1.1949999999999998,
+              0.275
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "notes-top",
+              "vertices": [
+                [
+                  -0.32,
+                  1.15,
+                  -0.21
+                ],
+                [
+                  0.32,
+                  1.15,
+                  -0.21
+                ],
+                [
+                  0.32,
+                  1.15,
+                  0.21
+                ],
+                [
+                  -0.32,
+                  1.15,
+                  0.21
+                ]
+              ]
+            },
+            {
+              "id": "lower-shelf",
+              "vertices": [
+                [
+                  -0.26,
+                  0.4125,
+                  -0.14
+                ],
+                [
+                  0.26,
+                  0.4125,
+                  -0.14
+                ],
+                [
+                  0.26,
+                  0.4125,
+                  0.2
+                ],
+                [
+                  -0.26,
+                  0.4125,
+                  0.2
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "high",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.95,
+            1.15
+          ],
+          "units": "m",
+          "parts": [
+            "low-notes-top",
+            "high-notes-top"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Notes top translates .20 m with attached objects; lower shelf stays fixed. Horizontal manuscript deck with front lip, distinct from tilted atlas support. No lift physics, load or ergonomic certification.",
+      "thumbnail": "assets/printroom-lectern/thumbnail.svg"
+    },
+    {
+      "id": "printroom-laminator",
+      "version": 1,
+      "dimensions": [
+        0.9525,
+        1.19,
+        0.86
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "printroom-laminator",
+        "parts": 23,
+        "min": [
+          -0.475,
+          0,
+          -0.41000000000000003
+        ],
+        "max": [
+          0.47750000000000004,
+          1.1900000000000002,
+          0.44999999999999996
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "office",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "pressed": false,
+            "passed": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.475,
+              0,
+              -0.41000000000000003
+            ],
+            "max": [
+              0.47750000000000004,
+              1.1900000000000002,
+              0.44999999999999996
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "pressed": true,
+            "passed": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.475,
+              0,
+              -0.41000000000000003
+            ],
+            "max": [
+              0.47750000000000004,
+              1.1900000000000002,
+              0.44999999999999996
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "pressed": true,
+            "passed": true
+          },
+          "steps": [
+            "toggle",
+            "feed"
+          ],
+          "bounds": {
+            "min": [
+              -0.475,
+              0,
+              -0.41000000000000003
+            ],
+            "max": [
+              0.47750000000000004,
+              1.1900000000000002,
+              0.44999999999999996
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "passed",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            -0.28,
+            0.29
+          ],
+          "units": "m",
+          "parts": [
+            "in-sheet",
+            "out-sheet"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Lower pressure roller before advancing the sample from infeed to exit with wider film margins. Reset sample before raising pressure. No heating, adhesion, thermal safety, continuous feed or arbitrary external media processing.",
+      "thumbnail": "assets/printroom-laminator/thumbnail.svg"
+    },
+    {
+      "id": "printroom-screen",
+      "version": 1,
+      "dimensions": [
+        1.85,
+        2.035,
+        0.55
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "printroom-screen",
+        "parts": 14,
+        "min": [
+          -0.925,
+          0,
+          -0.275
+        ],
+        "max": [
+          0.925,
+          2.035,
+          0.275
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "office",
+          "study"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "raised": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.925,
+              0,
+              -0.275
+            ],
+            "max": [
+              0.925,
+              0.7849999999999999,
+              0.275
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "raised": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.925,
+              0,
+              -0.275
+            ],
+            "max": [
+              0.925,
+              2.035,
+              0.275
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "raised",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.75,
+            2
+          ],
+          "units": "m",
+          "parts": [
+            "lowered-top-bar",
+            "raised-top-bar"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Screen extends from .75 to 2.0 m on a retained telescoping rear mast. Retracted endpoint keeps a short exposed panel. No projector, image content, light simulation, fabric physics or certified stability.",
+      "thumbnail": "assets/printroom-screen/thumbnail.svg"
+    }
+  ]
+}

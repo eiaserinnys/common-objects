@@ -1,0 +1,82 @@
+{
+  "checks": [
+    "1 fold refusal preserves scene",
+    "1 toggle refusal preserves scene",
+    "3 feed refusal preserves scene",
+    "3 toggle refusal preserves scene",
+    "5 toggle refusal preserves scene",
+    "real input blur followed by lectern-height click commits placement and action once; button survives refresh",
+    "object-1: all 3 reachable poses in four camera directions",
+    "object-2: all 2 reachable poses in four camera directions",
+    "object-3: all 3 reachable poses in four camera directions",
+    "object-4: all 2 reachable poses in four camera directions",
+    "28 mixed instances: independent states and detached copies restore exactly",
+    "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+    "four supports including moving lectern and nested paper tray restore; occupied paper removal refuses; ruler detaches and grounds; paper removes; tray follows lectern while ruler stays; copied laminator resets and releases independently; second restore exact",
+    "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+  ],
+  "individualFourAngleCaptures": 40,
+  "pixelChanges": [
+    {
+      "id": "printroom-folder",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        13668,
+        4882,
+        4130,
+        2423
+      ]
+    },
+    {
+      "id": "printroom-folder",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        16075,
+        6275,
+        4135,
+        2428
+      ]
+    },
+    {
+      "id": "printroom-lectern",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        23422,
+        9831,
+        14214,
+        14208
+      ]
+    },
+    {
+      "id": "printroom-laminator",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        6768,
+        547,
+        0,
+        418
+      ]
+    },
+    {
+      "id": "printroom-laminator",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        13493,
+        2200,
+        26,
+        423
+      ]
+    },
+    {
+      "id": "printroom-screen",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        46840,
+        16875,
+        36344,
+        15866
+      ]
+    }
+  ],
+  "errors": []
+}

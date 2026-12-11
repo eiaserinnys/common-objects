@@ -1,0 +1,41 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    {
+      "room": "office",
+      "visible": [
+        "printroom-folder",
+        "printroom-lectern",
+        "printroom-laminator",
+        "printroom-screen"
+      ]
+    },
+    {
+      "room": "workshop",
+      "visible": [
+        "printroom-folder",
+        "printroom-laminator"
+      ]
+    },
+    {
+      "room": "study",
+      "visible": [
+        "printroom-lectern",
+        "printroom-screen"
+      ]
+    },
+    {
+      "room": "bedroom",
+      "visible": []
+    },
+    "printroom add-list creates selected unit-scale lectern"
+  ],
+  "assetIds": [
+    "printroom-folder",
+    "printroom-lectern",
+    "printroom-laminator",
+    "printroom-screen"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}
