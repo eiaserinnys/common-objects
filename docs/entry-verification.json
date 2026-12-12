@@ -1,0 +1,281 @@
+{
+  "cycle": "2026-12-13 04:00 KST",
+  "base": "bacc4ad244c4ab28c0cb358b9808d5c1fcc5eea2",
+  "accepted": 3,
+  "targetShortfall": 7,
+  "reason": "Three missing dirt/wet/boot-removal entry configurations; shoe storage, drying, bench and umbrella functions reused, no filler.",
+  "independent": 335,
+  "registrations": 354,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 0,
+    "large": 3
+  },
+  "sceneInstances": 14,
+  "reusedSourceIds": 9,
+  "reusedInstances": 11,
+  "supportRelations": 3,
+  "reachablePoses": 8,
+  "tests": {
+    "fullPassed": 330,
+    "fullFailed": 0,
+    "entryTestsIncluded": 9,
+    "catalogRegistrations": 354,
+    "build": "passed",
+    "interiorBuild": "passed",
+    "builtInputBytesMatch": 9,
+    "priorSourcesUnchanged": 351
+  },
+  "browser": {
+    "checks": [
+      "1 tray refusal preserves scene",
+      "1 toggle refusal preserves scene",
+      "2 fan refusal preserves scene",
+      "2 toggle refusal preserves scene",
+      "5 toggle refusal preserves scene",
+      "real input blur followed by cabinet-door click commits placement and action once; button survives refresh",
+      "object-1: all 3 reachable poses in four camera directions",
+      "object-2: all 3 reachable poses in four camera directions",
+      "object-3: all 2 reachable poses in four camera directions",
+      "28 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "three nested table supports restore; occupied riser mat refuses removal; soap dish detaches and grounds; empty mat removes; riser follows table while dish stays; copied drying cabinet stops and opens independently; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 32,
+    "pixelChanges": [
+      {
+        "id": "entry-grate",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          35660,
+          20707,
+          15496,
+          5345
+        ]
+      },
+      {
+        "id": "entry-grate",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          65879,
+          33102,
+          24620,
+          9754
+        ]
+      },
+      {
+        "id": "entry-locker",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          27156,
+          27632,
+          5752,
+          12179
+        ]
+      },
+      {
+        "id": "entry-locker",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          28110,
+          27969,
+          5752,
+          12179
+        ]
+      },
+      {
+        "id": "entry-bootjack",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          1743,
+          1156,
+          400,
+          481
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 14,
+    "cameraDistance": 14,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "interiorRoomFilters": {
+    "route": "/preview/interior.html",
+    "checks": [
+      {
+        "room": "lobby",
+        "visible": [
+          "entry-grate",
+          "entry-locker",
+          "entry-bootjack"
+        ]
+      },
+      {
+        "room": "laundry",
+        "visible": [
+          "entry-grate",
+          "entry-locker",
+          "entry-bootjack"
+        ]
+      },
+      {
+        "room": "study",
+        "visible": []
+      },
+      {
+        "room": "bedroom",
+        "visible": []
+      },
+      "entry add-list creates selected unit-scale locker"
+    ],
+    "assetIds": [
+      "entry-grate",
+      "entry-locker",
+      "entry-bootjack"
+    ],
+    "errors": [],
+    "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+  },
+  "regeneration": {
+    "isolatedRegeneration": true,
+    "preservedExistingRooms": [
+      "workshop"
+    ],
+    "sourceAssetsUnmodified": true
+  },
+  "distinctPoseVisualEvidence": {
+    "distinctPosePairs": [
+      {
+        "asset": "entry-grate",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "entry-grate",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "entry-grate",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "entry-locker",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "entry-locker",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "entry-locker",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "asset": "entry-bootjack",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+  },
+  "upstreamSmoke": {
+    "checks": 2,
+    "captures": 1,
+    "mode": "smoke",
+    "browser": "installed system Chromium; SwiftShader headless",
+    "upstreamScriptUnmodified": true
+  },
+  "upstreamSmokeSha256": "2a138da732521d84f538de3e14bfa07c6e915b1220c847801bb374bdc6cd3aa0",
+  "sha256": {
+    "assets/entry-grate/asset.json": "6239ce41b02bac2a83782f05f1268a1fa328af92e4cd9d49c06fe2d27a083892",
+    "assets/entry-grate/thumbnail.svg": "bc93d6633007c28c0d14ee30409bd5e76195b330eeb86399c112b19d1cab1f94",
+    "assets/entry-locker/asset.json": "9193a7833f444f7e7e1daf5920e35bb569c41d0ffb6c739fada60917e71ab790",
+    "assets/entry-locker/thumbnail.svg": "00914cbf11aa096b45b6b7e066378c65be50e434767f0dd0910cd995ddabef0d",
+    "assets/entry-bootjack/asset.json": "2e48eb2b090d06e35b50e81860cef1e176fe21c6453a0f1321911b5a9fd01eba",
+    "assets/entry-bootjack/thumbnail.svg": "00e091257297fe7b39805712252493ca74f5eca9595c7df8b6a44bf0ae099677",
+    "assets/entry-interior/assembly.json": "18fd6f4e177a89349e7504db63632bf0fdeea0857d55e0f45fc6a97ba83e0ef9",
+    "preview/entry.html": "4e1940ac2330c8f535064d637f5ad51935a10d94a8a795b821891c2e7e530018",
+    "preview/metric-batch.js": "d35e07842c8e45d4e579d1a14a354b7615fde3be3d724f26a123c783d62a57e4",
+    "scripts/batches/entry-2026-12-12.mjs": "f5257b0373998f6a975edd38aea08884c1d98863ca7565bd41ad3958e3ea553c",
+    "scripts/entry-scene.mjs": "642785d252967f0f8b6e5612d4a390b6d153d773e189ac1c6aa0e4d9fee31cd1",
+    "tests/entry.test.js": "bf0e1f859e04cc18a20df316d76a808724d37cb8f80398f529ffb2a9c4719c7f",
+    "scripts/entry-browser-check.py": "d0faaead0c66d788d18701590b88c7ebecad21debf72c809c97d718ac264e716",
+    "scripts/entry-interior-check.py": "a187c69112c0b52f9767242cff65a256ae0383dac0b7e5b7a9c34733d54da6f4",
+    "scripts/entry-room-check.py": "6c309bdf28a187dde6467977c95e73a546e4ed0a87b8df4583a734308fc79fbc",
+    "scripts/entry-regeneration-check.py": "a82fcd08e8fe7da6f8099eec41f0c7c3c5da315ab7f43a066c17f4f3d6223100",
+    "scripts/entry-smoke-check.py": "e5a164e03d4046fbac021cda1e29fd958913cb6ba7f6cc641eb59c9df52a0128",
+    "scripts/entry-visual-check.py": "a5b64e8051e4e9b479e5be667638638664c022c0daa8999865812698a472f71f"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "distinctPosePairs": [
+    {
+      "asset": "entry-grate",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "entry-grate",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "entry-grate",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "entry-locker",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "entry-locker",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "entry-locker",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "asset": "entry-bootjack",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+}

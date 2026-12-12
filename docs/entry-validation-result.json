@@ -1,0 +1,357 @@
+{
+  "batch": "entry-2026-12-12",
+  "count": 3,
+  "poses": 8,
+  "objects": [
+    {
+      "id": "entry-grate",
+      "version": 1,
+      "dimensions": [
+        1.2,
+        0.81229613,
+        1.335
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "entry-grate",
+        "parts": 63,
+        "min": [
+          -0.6,
+          0,
+          -0.4
+        ],
+        "max": [
+          0.6,
+          0.8122961299986271,
+          0.935
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "lobby",
+          "laundry"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "open": false,
+            "out": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.6,
+              0.1625,
+              0.4
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": true,
+            "out": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.6,
+              0.8122961299986271,
+              0.4
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": true,
+            "out": true
+          },
+          "steps": [
+            "toggle",
+            "tray"
+          ],
+          "bounds": {
+            "min": [
+              -0.6,
+              0,
+              -0.4
+            ],
+            "max": [
+              0.6,
+              0.8122961299986271,
+              0.935
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "open",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            -1.15
+          ],
+          "units": "rad",
+          "parts": [
+            "lowered-hinge",
+            "raised-hinge"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Static dirt-trapping slots above an illustrated sediment pan. Raise retained grate before sliding the pan .55 m for maintenance; insert pan before lowering. No active cleaning, tracked dirt, slip rating or certified walking/load surface.",
+      "thumbnail": "assets/entry-grate/thumbnail.svg"
+    },
+    {
+      "id": "entry-locker",
+      "version": 1,
+      "dimensions": [
+        0.91,
+        1.9,
+        1.4
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "entry-locker",
+        "parts": 27,
+        "min": [
+          -0.46,
+          0,
+          -0.3
+        ],
+        "max": [
+          0.45,
+          1.9000000000000001,
+          1.1
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "lobby",
+          "laundry"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "closed": false,
+            "running": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.46,
+              0,
+              -0.3
+            ],
+            "max": [
+              0.45,
+              1.9000000000000001,
+              1.1
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "running": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.45,
+              0,
+              -0.3
+            ],
+            "max": [
+              0.45,
+              1.9000000000000001,
+              0.3675
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "closed": true,
+            "running": true
+          },
+          "steps": [
+            "toggle",
+            "fan"
+          ],
+          "bounds": {
+            "min": [
+              -0.45,
+              0,
+              -0.3
+            ],
+            "max": [
+              0.45,
+              1.9000000000000001,
+              0.3675
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "closed",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            -1.5707963267948966,
+            0
+          ],
+          "units": "rad",
+          "parts": [
+            "open-hinge",
+            "closed-hinge"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Full-length hanging space and lower drip pan separate wet outerwear from clean clothing. Close retained door before indexing the visible ventilation rotor; stop before opening. No humidity or moisture removal, heat, elapsed drying, sanitation or electrical-safety certification.",
+      "thumbnail": "assets/entry-locker/thumbnail.svg"
+    },
+    {
+      "id": "entry-bootjack",
+      "version": 1,
+      "dimensions": [
+        0.6,
+        1.065,
+        0.64
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "entry-bootjack",
+        "parts": 17,
+        "min": [
+          -0.3,
+          0,
+          -0.32
+        ],
+        "max": [
+          0.3,
+          1.065,
+          0.32
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "lobby",
+          "laundry"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "wide": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.3,
+              0,
+              -0.32
+            ],
+            "max": [
+              0.3,
+              1.065,
+              0.32
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "wide": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.3,
+              0,
+              -0.32
+            ],
+            "max": [
+              0.3,
+              1.065,
+              0.32
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "wide",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0.08,
+            0.1
+          ],
+          "units": "m",
+          "parts": [
+            "narrow-fork-1",
+            "wide-fork-1"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Two retained fork arms translate symmetrically to change heel gap from .08 to .12 m. Front tread braces the opposite foot, rear rail offers a handhold. No avatar/boot extraction, biomechanical fit, fall prevention or certified load/stability.",
+      "thumbnail": "assets/entry-bootjack/thumbnail.svg"
+    }
+  ]
+}

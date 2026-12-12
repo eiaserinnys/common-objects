@@ -1,6 +1,25 @@
 # Catalog balance and next production priorities
 
-## Current review: office finishing and presentation, 2026-12-12 04:00 KST
+## Current review: dirt/wet entry transition, 2026-12-13 04:00 KST
+
+One cycle; UTC file date 2026-12-12. Base `bacc4ad244c4ab28c0cb358b9808d5c1fcc5eea2`, clean tree, one worktree, no open PRs. Reconciled 351 preceding identities, dimensions, state/room metadata; reviewed 39 set overviews and original room. [Brief](entry-brief-2026-12-12.md), [354-row inventory](catalog-inventory-2026-12-12.md), [audit](entry-catalog-audit.json), [QA](entry-2026-12-12.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 335 | 112 | 61 | 162 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 354 | 114 | 64 | 176 |
+
+Three L sources add dirt-catching floor maintenance access, segregated wet outerwear hanging/ventilation, and heel-fork boot removal. Existing tilt-out shoe storage, polisher, boot dryer, changing bench, umbrella rack, wash fixtures, laundry racks and dual waste bin were audited; these excluded additional similar furniture. Eleven reused instances from nine sources form fourteen placements with three support relations including table → riser → soap dish. Eight new-source poses. Seven below ten rather than duplicating cleaning accessories or generic furniture. Small share 33.7% → 33.4%; overlapping H/O/C candidates 283/155/335. Last ten actual family–entry batches total **52 sources (0 S / 11 M / 41 L)**. Forty batches contribute 334 plus original lamp. Candidate space tags do not assert completed or certified rooms.
+
+**Next priorities:**
+
+1. Audit domestic food-preservation/storage and utility maintenance workflows against pantry, cold prep, kitchen and building-service assets. Seek a missing operation/configuration, not a new generic fridge, shelf or sink.
+2. Improve retained mechanism semantics and calibration where useful. Entry assets do not model moisture removal, soil transfer, human fit or load safety; do not describe them as tested equipment or accessible installations.
+3. Keep room-hint regeneration, support integrity and separate publication scope; no unsolicited game/deployment expansion.
+
+## Historical review: office finishing and presentation, 2026-12-12 04:00 KST
 
 One cycle, UTC filename date 2026-12-11. Base `1067ec5b157cb584b30bf781a8eb7319cf2e8ff7`; clean tree, one worktree, no open PRs. Read all 347 preceding source identities, dimensions, states and room hints; reviewed 38 batch overviews and original room. [Brief](printroom-brief-2026-12-11.md), [351-row inventory](catalog-inventory-2026-12-11.md), [audit](printroom-catalog-audit.json), [production/QA](printroom-2026-12-11.md).
 

@@ -1,0 +1,37 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    {
+      "room": "lobby",
+      "visible": [
+        "entry-grate",
+        "entry-locker",
+        "entry-bootjack"
+      ]
+    },
+    {
+      "room": "laundry",
+      "visible": [
+        "entry-grate",
+        "entry-locker",
+        "entry-bootjack"
+      ]
+    },
+    {
+      "room": "study",
+      "visible": []
+    },
+    {
+      "room": "bedroom",
+      "visible": []
+    },
+    "entry add-list creates selected unit-scale locker"
+  ],
+  "assetIds": [
+    "entry-grate",
+    "entry-locker",
+    "entry-bootjack"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}

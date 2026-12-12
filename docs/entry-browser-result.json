@@ -1,0 +1,71 @@
+{
+  "checks": [
+    "1 tray refusal preserves scene",
+    "1 toggle refusal preserves scene",
+    "2 fan refusal preserves scene",
+    "2 toggle refusal preserves scene",
+    "5 toggle refusal preserves scene",
+    "real input blur followed by cabinet-door click commits placement and action once; button survives refresh",
+    "object-1: all 3 reachable poses in four camera directions",
+    "object-2: all 3 reachable poses in four camera directions",
+    "object-3: all 2 reachable poses in four camera directions",
+    "28 mixed instances: independent states and detached copies restore exactly",
+    "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+    "three nested table supports restore; occupied riser mat refuses removal; soap dish detaches and grounds; empty mat removes; riser follows table while dish stays; copied drying cabinet stops and opens independently; second restore exact",
+    "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+  ],
+  "individualFourAngleCaptures": 32,
+  "pixelChanges": [
+    {
+      "id": "entry-grate",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        35660,
+        20707,
+        15496,
+        5345
+      ]
+    },
+    {
+      "id": "entry-grate",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        65879,
+        33102,
+        24620,
+        9754
+      ]
+    },
+    {
+      "id": "entry-locker",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        27156,
+        27632,
+        5752,
+        12179
+      ]
+    },
+    {
+      "id": "entry-locker",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        28110,
+        27969,
+        5752,
+        12179
+      ]
+    },
+    {
+      "id": "entry-bootjack",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        1743,
+        1156,
+        400,
+        481
+      ]
+    }
+  ],
+  "errors": []
+}

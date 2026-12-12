@@ -351,6 +351,9 @@
     "printroom-folder/asset.json",
     "printroom-lectern/asset.json",
     "printroom-laminator/asset.json",
-    "printroom-screen/asset.json"
+    "printroom-screen/asset.json",
+    "entry-grate/asset.json",
+    "entry-locker/asset.json",
+    "entry-bootjack/asset.json"
   ]
 }
