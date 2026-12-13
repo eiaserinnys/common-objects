@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "instances": [
+    {
+      "id": "object-1",
+      "assetId": "preserve-dryer",
+      "assetVersion": 1,
+      "position": [
+        -0.45,
+        0.75,
+        -1
+      ],
+      "rotation": [
+        0,
+        1.570796326795,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "out": false,
+        "running": false
+      },
+      "attachment": {
+        "parentId": "object-4",
+        "surfaceId": "worktop",
+        "offset": [
+          -0.45,
+          0
+        ],
+        "yaw": 1.5707963267948966
+      }
+    },
+    {
+      "id": "object-2",
+      "assetId": "preserve-press",
+      "assetVersion": 1,
+      "position": [
+        -2.2,
+        0,
+        1.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": false,
+        "pressed": false
+      }
+    },
+    {
+      "id": "object-3",
+      "assetId": "preserve-bath",
+      "assetVersion": 1,
+      "position": [
+        2.2,
+        0.9,
+        -1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": false,
+        "raised": false
+      },
+      "attachment": {
+        "parentId": "object-8",
+        "surfaceId": "worktop",
+        "offset": [
+          0,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-4",
+      "assetId": "workplace-desk",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        -1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "high": false
+      }
+    },
+    {
+      "id": "object-5",
+      "assetId": "baking-cooling-rack",
+      "assetVersion": 1,
+      "position": [
+        0.5,
+        0.75,
+        -1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "matted": true
+      },
+      "attachment": {
+        "parentId": "object-4",
+        "surfaceId": "worktop",
+        "offset": [
+          0.5,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-6",
+      "assetId": "baking-measuring-jug",
+      "assetVersion": 1,
+      "position": [
+        0.5,
+        0.786,
+        -1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "filled": true
+      },
+      "attachment": {
+        "parentId": "object-5",
+        "surfaceId": "mat-top",
+        "offset": [
+          0,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-7",
+      "assetId": "kitchen-oil-cruet",
+      "assetVersion": 1,
+      "position": [
+        2.7,
+        0.9,
+        -1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "stoppered": true
+      },
+      "attachment": {
+        "parentId": "object-8",
+        "surfaceId": "worktop",
+        "offset": [
+          0.5,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-8",
+      "assetId": "utility-folding-table",
+      "assetVersion": 1,
+      "position": [
+        2.2,
+        0,
+        -1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-9",
+      "assetId": "bakery-tray-rack",
+      "assetVersion": 1,
+      "position": [
+        -2.2,
+        0,
+        -1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-10",
+      "assetId": "bakery-ingredient-bin",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": false
+      }
+    },
+    {
+      "id": "object-11",
+      "assetId": "repair-mechanic-stool",
+      "assetVersion": 1,
+      "position": [
+        2.2,
+        0,
+        1.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "high": false
+      }
+    },
+    {
+      "id": "object-12",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        -2.4,
+        0,
+        -2.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-13",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        -2.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-14",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        2.4,
+        0,
+        -2.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    }
+  ]
+}

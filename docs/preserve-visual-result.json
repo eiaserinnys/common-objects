@@ -1,0 +1,122 @@
+{
+  "distinctPosePairs": [
+    {
+      "asset": "preserve-dryer",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "preserve-dryer",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "asset": "preserve-dryer",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "preserve-press",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "preserve-press",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "preserve-press",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "preserve-bath",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "preserve-bath",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "preserve-bath",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+}

@@ -1,0 +1,41 @@
+{
+  "thumbnails": [
+    {
+      "id": "preserve-dryer",
+      "dimensions": [
+        480,
+        360
+      ],
+      "svgBytes": 170998,
+      "pngBytes": 15117,
+      "withinSkillBudget": false,
+      "consecutivePathMergeCandidateBytes": 95826,
+      "candidateStillOverBudget": true
+    },
+    {
+      "id": "preserve-press",
+      "dimensions": [
+        480,
+        360
+      ],
+      "svgBytes": 257440,
+      "pngBytes": 20500,
+      "withinSkillBudget": false,
+      "consecutivePathMergeCandidateBytes": 140116,
+      "candidateStillOverBudget": true
+    },
+    {
+      "id": "preserve-bath",
+      "dimensions": [
+        480,
+        360
+      ],
+      "svgBytes": 291123,
+      "pngBytes": 12883,
+      "withinSkillBudget": false,
+      "consecutivePathMergeCandidateBytes": 163203,
+      "candidateStillOverBudget": true
+    }
+  ],
+  "scope": "Actual matching-size browser exports. Existing polygon SVG projection contract retained; any over-budget thumbnail is disclosed, not passed. Consecutive same-style path merging is evaluated without changing canonical thumbnails."
+}

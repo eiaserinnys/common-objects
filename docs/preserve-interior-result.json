@@ -1,0 +1,37 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    {
+      "room": "kitchen",
+      "visible": [
+        "preserve-dryer",
+        "preserve-press",
+        "preserve-bath"
+      ]
+    },
+    {
+      "room": "workshop",
+      "visible": [
+        "preserve-dryer",
+        "preserve-press",
+        "preserve-bath"
+      ]
+    },
+    {
+      "room": "study",
+      "visible": []
+    },
+    {
+      "room": "bedroom",
+      "visible": []
+    },
+    "preserve add-list creates selected unit-scale press"
+  ],
+  "assetIds": [
+    "preserve-dryer",
+    "preserve-press",
+    "preserve-bath"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}

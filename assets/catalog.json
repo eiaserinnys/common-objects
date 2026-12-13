@@ -354,6 +354,9 @@
     "printroom-screen/asset.json",
     "entry-grate/asset.json",
     "entry-locker/asset.json",
-    "entry-bootjack/asset.json"
+    "entry-bootjack/asset.json",
+    "preserve-dryer/asset.json",
+    "preserve-press/asset.json",
+    "preserve-bath/asset.json"
   ]
 }

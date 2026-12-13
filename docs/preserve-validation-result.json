@@ -1,0 +1,434 @@
+{
+  "batch": "preserve-2026-12-13",
+  "count": 3,
+  "poses": 9,
+  "objects": [
+    {
+      "id": "preserve-dryer",
+      "version": 1,
+      "dimensions": [
+        0.5,
+        0.46,
+        0.805
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "preserve-dryer",
+        "parts": 37,
+        "min": [
+          -0.25,
+          0,
+          -0.25
+        ],
+        "max": [
+          0.25,
+          0.46,
+          0.5549999999999999
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "kitchen",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "out": false,
+            "running": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.25,
+              0,
+              -0.25
+            ],
+            "max": [
+              0.25,
+              0.46,
+              0.2925
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "out": true,
+            "running": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.25,
+              0,
+              -0.25
+            ],
+            "max": [
+              0.25,
+              0.46,
+              0.5549999999999999
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "out": false,
+            "running": true
+          },
+          "steps": [
+            "fan"
+          ],
+          "bounds": {
+            "min": [
+              -0.25,
+              0,
+              -0.25
+            ],
+            "max": [
+              0.25,
+              0.46,
+              0.2925
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "out",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            0,
+            0.32
+          ],
+          "units": "m",
+          "parts": [
+            "inserted-tray",
+            "extended-tray"
+          ],
+          "mode": "discrete-endpoints"
+        },
+        {
+          "stateKey": "running",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            0,
+            0.7
+          ],
+          "units": "rad",
+          "parts": [
+            "idle-rotor",
+            "indexed-rotor"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Upper food tray extends .32 m on retained slides; return before indexing ventilation rotor. Stop endpoint before extraction. Lower trays remain visible. No actual drying, temperature, elapsed time, sanitation or food preservation.",
+      "thumbnail": "assets/preserve-dryer/thumbnail.svg"
+    },
+    {
+      "id": "preserve-press",
+      "version": 1,
+      "dimensions": [
+        0.65,
+        1.3375,
+        0.8975
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "preserve-press",
+        "parts": 49,
+        "min": [
+          -0.325,
+          0,
+          -0.325
+        ],
+        "max": [
+          0.325,
+          1.3375000000000001,
+          0.5724999999999999
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "kitchen",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "open": false,
+            "pressed": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.325,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.325,
+              1.3375000000000001,
+              0.325
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": true,
+            "pressed": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.325,
+              0,
+              -0.3
+            ],
+            "max": [
+              0.325,
+              1.3375000000000001,
+              0.5724999999999999
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": false,
+            "pressed": true
+          },
+          "steps": [
+            "press"
+          ],
+          "bounds": {
+            "min": [
+              -0.325,
+              0,
+              -0.325
+            ],
+            "max": [
+              0.325,
+              1.3375000000000001,
+              0.325
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "pressed",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.76,
+            0.4
+          ],
+          "units": "m",
+          "parts": [
+            "up-platen",
+            "down-platen"
+          ],
+          "mode": "discrete-endpoints"
+        },
+        {
+          "stateKey": "open",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            0,
+            0.35
+          ],
+          "units": "m",
+          "parts": [
+            "in-basket-floor",
+            "out-basket-floor"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Basket slides .35 m for access only with ram raised. Press endpoint lowers platen and compresses internal pulp sample while crank indexes; release before access. No liquid yield, continuous screw thread, force, food handling or safety certification.",
+      "thumbnail": "assets/preserve-press/thumbnail.svg"
+    },
+    {
+      "id": "preserve-bath",
+      "version": 1,
+      "dimensions": [
+        0.7,
+        0.868706179,
+        0.490481642
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "preserve-bath",
+        "parts": 31,
+        "min": [
+          -0.35,
+          0,
+          -0.24548164227922886
+        ],
+        "max": [
+          0.35,
+          0.8687061785563261,
+          0.245
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "kitchen",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "open": false,
+            "raised": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.35,
+              0,
+              -0.245
+            ],
+            "max": [
+              0.35,
+              0.4525,
+              0.245
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": true,
+            "raised": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.35,
+              0,
+              -0.24548164227922886
+            ],
+            "max": [
+              0.35,
+              0.8687061785563261,
+              0.24
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": true,
+            "raised": true
+          },
+          "steps": [
+            "toggle",
+            "lift"
+          ],
+          "bounds": {
+            "min": [
+              -0.35,
+              0,
+              -0.24548164227922886
+            ],
+            "max": [
+              0.35,
+              0.8687061785563261,
+              0.24
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "raised",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            0.08,
+            0.36
+          ],
+          "units": "m",
+          "parts": [
+            "lowered-rack",
+            "lifted-rack"
+          ],
+          "mode": "discrete-endpoints"
+        },
+        {
+          "stateKey": "open",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            -1.35
+          ],
+          "units": "rad",
+          "parts": [
+            "closed-lid-hinge",
+            "open-lid-hinge"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Open retained lid before raising internal jar rack .28 m on fixed guides; lower before closing. Three jars remain on basket through both poses. No heat, boiling, pressure, liquid flow, processing times or safe preservation claim.",
+      "thumbnail": "assets/preserve-bath/thumbnail.svg"
+    }
+  ]
+}

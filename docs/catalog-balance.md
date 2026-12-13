@@ -1,6 +1,25 @@
 # Catalog balance and next production priorities
 
-## Current review: dirt/wet entry transition, 2026-12-13 04:00 KST
+## Current review: domestic preservation preparation, 2026-12-14 04:00 KST
+
+One cycle; UTC files 2026-12-13. Base `16207dfa2c0ed1427d654671bad3911fa59fdb5b`; clean tree, one worktree, no open PRs or same-date production. Reconciled all 354 earlier metadata records, reviewed 40 set overviews and original room. [Brief](preserve-brief-2026-12-13.md), [357-row inventory](catalog-inventory-2026-12-13.md), [audit](preserve-catalog-audit.json), [QA](preserve-2026-12-13.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 338 | 112 | 63 | 163 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 357 | 114 | 66 | 177 |
+
+Two M countertop appliances and one L floor press fill domestic tray access/ventilation, fruit pressing and guided jar-basket handling. Existing fridges/freezer, vacuum sealer, proofer, oven, food processor and generic sinks/tables were compared and not duplicated. Fourteen placements reuse eleven instances from nine sources. Five bindings include raised desk → cooling rack → jug and supported appliances; nine source poses. Seven below ten rather than duplicating appliances or counting internal samples. Small share 33.4% → 33.1%; H/O/C overlapping candidates 286/155/338. Last ten actual dining–preserve batches: **47 sources (0 S / 10 M / 37 L)**. Forty-one batches contribute 337 plus original lamp.
+
+**Next priorities:**
+
+1. Audit shared office equipment checkout/charging and domestic maintenance storage against lockers, carts, electrical panels and repair equipment. Choose a distinct access or service operation only where current sources cannot fill it.
+2. Preservation equipment remains illustrative: no measured moisture, heat, pressure, juice yield or safety. Prefer improved semantics/calibration over new temperature/color variants.
+3. Preserve room-hint regeneration, combined moving supports and publication boundaries. Canonical polygon SVG thumbnails exceed the optional design-skill PNG-byte ceiling; disclose measured sizes and pursue an independently reviewed renderer/export optimization rather than degrading these source geometries.
+
+## Historical review: dirt/wet entry transition, 2026-12-13 04:00 KST
 
 One cycle; UTC file date 2026-12-12. Base `bacc4ad244c4ab28c0cb358b9808d5c1fcc5eea2`, clean tree, one worktree, no open PRs. Reconciled 351 preceding identities, dimensions, state/room metadata; reviewed 39 set overviews and original room. [Brief](entry-brief-2026-12-12.md), [354-row inventory](catalog-inventory-2026-12-12.md), [audit](entry-catalog-audit.json), [QA](entry-2026-12-12.md).
 

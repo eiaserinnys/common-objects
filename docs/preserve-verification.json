@@ -1,0 +1,360 @@
+{
+  "cycle": "2026-12-14 04:00 KST",
+  "base": "16207dfa2c0ed1427d654671bad3911fa59fdb5b",
+  "accepted": 3,
+  "targetShortfall": 7,
+  "reason": "Three domestic preservation-preparation mechanisms; furniture, trays and supplies reused, no duplicate refrigeration or sinks.",
+  "independent": 338,
+  "registrations": 357,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 2,
+    "large": 1
+  },
+  "sceneInstances": 14,
+  "reusedSourceIds": 9,
+  "reusedInstances": 11,
+  "supportRelations": 5,
+  "reachablePoses": 9,
+  "tests": {
+    "fullPassed": 339,
+    "fullFailed": 0,
+    "preserveTestsIncluded": 9,
+    "catalogRegistrations": 357,
+    "build": "passed",
+    "interiorBuild": "passed",
+    "builtInputBytesMatch": 9,
+    "priorSourcesUnchanged": 354
+  },
+  "browser": {
+    "checks": [
+      "1 fan refusal preserves scene",
+      "1 toggle refusal preserves scene",
+      "2 press refusal preserves scene",
+      "2 toggle refusal preserves scene",
+      "3 lift refusal preserves scene",
+      "3 toggle refusal preserves scene",
+      "5 toggle refusal preserves scene",
+      "real input blur followed by press-basket click commits placement and action once; button survives refresh",
+      "object-1: all 3 reachable poses in four camera directions",
+      "object-2: all 3 reachable poses in four camera directions",
+      "object-3: all 3 reachable poses in four camera directions",
+      "28 mixed instances: independent states and detached copies restore exactly",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "five supports and raised desk restore; occupied rack mat refuses removal; jug detaches and grounds; empty mat removes; rack follows desk while jug stays; copied press releases and opens independently; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 36,
+    "pixelChanges": [
+      {
+        "id": "preserve-dryer",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          13369,
+          100,
+          5020,
+          14853
+        ]
+      },
+      {
+        "id": "preserve-dryer",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          518,
+          0,
+          0,
+          1020
+        ]
+      },
+      {
+        "id": "preserve-press",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          14439,
+          14039,
+          6286,
+          11312
+        ]
+      },
+      {
+        "id": "preserve-press",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          6813,
+          2815,
+          3549,
+          2853
+        ]
+      },
+      {
+        "id": "preserve-bath",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          27771,
+          14874,
+          14382,
+          6522
+        ]
+      },
+      {
+        "id": "preserve-bath",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          30379,
+          19982,
+          16136,
+          11946
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 14,
+    "cameraDistance": 14,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "interiorRoomFilters": {
+    "route": "/preview/interior.html",
+    "checks": [
+      {
+        "room": "kitchen",
+        "visible": [
+          "preserve-dryer",
+          "preserve-press",
+          "preserve-bath"
+        ]
+      },
+      {
+        "room": "workshop",
+        "visible": [
+          "preserve-dryer",
+          "preserve-press",
+          "preserve-bath"
+        ]
+      },
+      {
+        "room": "study",
+        "visible": []
+      },
+      {
+        "room": "bedroom",
+        "visible": []
+      },
+      "preserve add-list creates selected unit-scale press"
+    ],
+    "assetIds": [
+      "preserve-dryer",
+      "preserve-press",
+      "preserve-bath"
+    ],
+    "errors": [],
+    "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+  },
+  "regeneration": {
+    "isolatedRegeneration": true,
+    "preservedExistingRooms": [
+      "workshop"
+    ],
+    "sourceAssetsUnmodified": true
+  },
+  "distinctPoseVisualEvidence": {
+    "distinctPosePairs": [
+      {
+        "asset": "preserve-dryer",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "preserve-dryer",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "asset": "preserve-dryer",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "preserve-press",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "preserve-press",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "preserve-press",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "preserve-bath",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "preserve-bath",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "preserve-bath",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+  },
+  "thumbnailBudget": {
+    "thumbnails": [
+      {
+        "id": "preserve-dryer",
+        "dimensions": [
+          480,
+          360
+        ],
+        "svgBytes": 170998,
+        "pngBytes": 15117,
+        "withinSkillBudget": false,
+        "consecutivePathMergeCandidateBytes": 95826,
+        "candidateStillOverBudget": true
+      },
+      {
+        "id": "preserve-press",
+        "dimensions": [
+          480,
+          360
+        ],
+        "svgBytes": 257440,
+        "pngBytes": 20500,
+        "withinSkillBudget": false,
+        "consecutivePathMergeCandidateBytes": 140116,
+        "candidateStillOverBudget": true
+      },
+      {
+        "id": "preserve-bath",
+        "dimensions": [
+          480,
+          360
+        ],
+        "svgBytes": 291123,
+        "pngBytes": 12883,
+        "withinSkillBudget": false,
+        "consecutivePathMergeCandidateBytes": 163203,
+        "candidateStillOverBudget": true
+      }
+    ],
+    "scope": "Actual matching-size browser exports. Existing polygon SVG projection contract retained; any over-budget thumbnail is disclosed, not passed. Consecutive same-style path merging is evaluated without changing canonical thumbnails."
+  },
+  "upstreamSmoke": {
+    "checks": 2,
+    "captures": 1,
+    "mode": "smoke",
+    "browser": "installed system Chromium; SwiftShader headless",
+    "upstreamScriptUnmodified": true
+  },
+  "upstreamSmokeSha256": "2a138da732521d84f538de3e14bfa07c6e915b1220c847801bb374bdc6cd3aa0",
+  "sha256": {
+    "assets/preserve-dryer/asset.json": "5223bba9db420b16ed8903c5ac703474daad5a1bb392f0c95e0f7a55c8359433",
+    "assets/preserve-dryer/thumbnail.svg": "361d0b9bb03d6e363e9bd89c71ee2f8271c49652501070245297c0ebec0acc9d",
+    "assets/preserve-press/asset.json": "a95e4f78fd6082a3e959fa42ceba0289f3ce6829dc0351e2a6960a18c1996660",
+    "assets/preserve-press/thumbnail.svg": "107c8222380d94d2a2df523df1ddba9da3615bb4d35704c0691caef286e93776",
+    "assets/preserve-bath/asset.json": "d92441eade967ab64cd6207cda811509818753a60f4c8bb725a8370d24a3c5a8",
+    "assets/preserve-bath/thumbnail.svg": "35e607b726f3ec15bfa22f1afa64b6698e687d48b5ba743ddc1d32de660c9d53",
+    "assets/preserve-interior/assembly.json": "7087294cf94b1d9b4d056c9f2e8c7fdc8f89317f327ea72ddfe5d23b561c6f71",
+    "preview/preserve.html": "dc4b06dc7b6d4b69b79f01f2523d56addfdeab57a284e95f7bb5a7a9d28a1ae9",
+    "preview/metric-batch.js": "d35e07842c8e45d4e579d1a14a354b7615fde3be3d724f26a123c783d62a57e4",
+    "scripts/batches/preserve-2026-12-13.mjs": "6c5ad8fcd5f577b1d9f3fb5fdc849be0b224b0c907a7c16a02a14b652d1874b0",
+    "scripts/preserve-scene.mjs": "13df4e8943dc460d8491528758d7fda962778e2b3acaf686770f6b6d9a73dc45",
+    "tests/preserve.test.js": "2e9a657cb054856413042899a74c45ad862e1f82c58cea59a1bef86a294b6c5d",
+    "scripts/preserve-browser-check.py": "7942e7f3c2302a85f9d14dc620c447c04b57408112246ba050fb7d59c3b838da",
+    "scripts/preserve-interior-check.py": "b59adbc9f864d97fad5497d0ce3d9aadfe1c09dd025be6e9ec1ad8f9ac1f5c2a",
+    "scripts/preserve-room-check.py": "9ac435ca5775c63cfc773ba4f7558c7f5a4ff76b6410b8e60589dbd1eb169a55",
+    "scripts/preserve-regeneration-check.py": "639d50bb3664603a386ddf464527876e74a0f84fe1774ed7d3abcd06d9f61b78",
+    "scripts/preserve-smoke-check.py": "799a7c99f6c7e6c2008861e52f93615b98f85c9fa4dbe267a522f724efcf6174",
+    "scripts/preserve-visual-check.py": "a2234d990dffd6bc1c9e6644c095d6887172a81701db45bb5e6fe42edce96d40"
+  }
+}
