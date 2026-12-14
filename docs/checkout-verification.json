@@ -1,0 +1,403 @@
+{
+  "cycle": "2026-12-15 04:00 KST",
+  "base": "27dbc8e775ab49a7bed2b4c8836d2869a4124116",
+  "accepted": 4,
+  "targetShortfall": 6,
+  "reason": "Four equipment checkout mechanisms; existing furniture, carts and supplies reused, no duplicate lockers or kiosks.",
+  "independent": 342,
+  "registrations": 361,
+  "newSizeBins": {
+    "small": 1,
+    "medium": 1,
+    "large": 2
+  },
+  "sceneInstances": 14,
+  "reusedSourceIds": 8,
+  "reusedInstances": 10,
+  "supportRelations": 4,
+  "reachablePoses": 11,
+  "tests": {
+    "fullPassed": 348,
+    "fullFailed": 0,
+    "checkoutTestsIncluded": 9,
+    "catalogRegistrations": 361,
+    "build": "passed",
+    "interiorBuild": "passed",
+    "builtInputBytesMatch": 11,
+    "priorSourcesUnchanged": 357
+  },
+  "browser": {
+    "checks": [
+      "1 power refusal preserves scene",
+      "1 toggle refusal preserves scene",
+      "3 power refusal preserves scene",
+      "3 toggle refusal preserves scene",
+      "4 toggle refusal preserves scene",
+      "4 latch refusal preserves scene",
+      "5 toggle refusal preserves scene",
+      "real input blur followed by cabinet-door click commits placement and action once; button survives refresh",
+      "object-1: all 3 reachable poses in four camera directions",
+      "object-2: all 2 reachable poses in four camera directions",
+      "object-3: all 3 reachable poses in four camera directions",
+      "object-4: all 3 reachable poses in four camera directions",
+      "28 mixed instances: independent states and detached copies restore exactly",
+      "restored open case carries closed laptop; occupied case closure and laptop opening overflow reject atomically",
+      "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+      "four supports including raised desk and nested paper tray restore; occupied paper removal refuses; ruler detaches and grounds; paper removes; tray follows desk while ruler stays; copied charging cabinet powers off and opens independently; second restore exact",
+      "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+    ],
+    "individualFourAngleCaptures": 44,
+    "pixelChanges": [
+      {
+        "id": "checkout-cabinet",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          60218,
+          47114,
+          6569,
+          14970
+        ]
+      },
+      {
+        "id": "checkout-cabinet",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          60630,
+          47198,
+          6569,
+          14970
+        ]
+      },
+      {
+        "id": "checkout-reel",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          2682,
+          1286,
+          1319,
+          2621
+        ]
+      },
+      {
+        "id": "checkout-laptop",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          81448,
+          47342,
+          57350,
+          19945
+        ]
+      },
+      {
+        "id": "checkout-laptop",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          81448,
+          47342,
+          57350,
+          19945
+        ]
+      },
+      {
+        "id": "checkout-case",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          1832,
+          1556,
+          0,
+          50
+        ]
+      },
+      {
+        "id": "checkout-case",
+        "pose": 2,
+        "changedPixelsByCamera": [
+          61454,
+          33118,
+          37078,
+          17590
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 14,
+    "cameraDistance": 14,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "interiorRoomFilters": {
+    "route": "/preview/interior.html",
+    "checks": [
+      {
+        "room": "office",
+        "visible": [
+          "checkout-cabinet",
+          "checkout-reel",
+          "checkout-laptop",
+          "checkout-case"
+        ]
+      },
+      {
+        "room": "workshop",
+        "visible": [
+          "checkout-cabinet",
+          "checkout-reel",
+          "checkout-case"
+        ]
+      },
+      {
+        "room": "study",
+        "visible": [
+          "checkout-laptop"
+        ]
+      },
+      {
+        "room": "bedroom",
+        "visible": []
+      },
+      "checkout add-list creates selected unit-scale cabinet"
+    ],
+    "assetIds": [
+      "checkout-cabinet",
+      "checkout-reel",
+      "checkout-laptop",
+      "checkout-case"
+    ],
+    "errors": [],
+    "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+  },
+  "regeneration": {
+    "isolatedRegeneration": true,
+    "preservedExistingRooms": [
+      "workshop"
+    ],
+    "sourceAssetsUnmodified": true
+  },
+  "distinctPoseVisualEvidence": {
+    "distinctPosePairs": [
+      {
+        "asset": "checkout-cabinet",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "checkout-cabinet",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "checkout-cabinet",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "asset": "checkout-reel",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "checkout-laptop",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "checkout-laptop",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "checkout-laptop",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "checkout-case",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "asset": "checkout-case",
+        "poses": [
+          0,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "checkout-case",
+        "poses": [
+          1,
+          2
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+  },
+  "thumbnailBudget": {
+    "thumbnails": [
+      {
+        "id": "checkout-cabinet",
+        "dimensions": [
+          480,
+          360
+        ],
+        "svgBytes": 105639,
+        "pngBytes": 20153,
+        "withinSkillBudget": false,
+        "consecutivePathMergeCandidateBytes": 55407,
+        "candidateStillOverBudget": true
+      },
+      {
+        "id": "checkout-reel",
+        "dimensions": [
+          480,
+          360
+        ],
+        "svgBytes": 180362,
+        "pngBytes": 13928,
+        "withinSkillBudget": false,
+        "consecutivePathMergeCandidateBytes": 101656,
+        "candidateStillOverBudget": true
+      },
+      {
+        "id": "checkout-laptop",
+        "dimensions": [
+          480,
+          360
+        ],
+        "svgBytes": 35857,
+        "pngBytes": 10120,
+        "withinSkillBudget": false,
+        "consecutivePathMergeCandidateBytes": 22049,
+        "candidateStillOverBudget": true
+      },
+      {
+        "id": "checkout-case",
+        "dimensions": [
+          480,
+          360
+        ],
+        "svgBytes": 54423,
+        "pngBytes": 14463,
+        "withinSkillBudget": false,
+        "consecutivePathMergeCandidateBytes": 29489,
+        "candidateStillOverBudget": true
+      }
+    ],
+    "scope": "Actual matching-size browser exports. Existing polygon SVG projection contract retained; any over-budget thumbnail is disclosed, not passed. Consecutive same-style path merging is evaluated without changing canonical thumbnails."
+  },
+  "upstreamSmoke": {
+    "checks": 2,
+    "captures": 1,
+    "mode": "smoke",
+    "browser": "installed system Chromium; SwiftShader headless",
+    "upstreamScriptUnmodified": true
+  },
+  "upstreamSmokeSha256": "2a138da732521d84f538de3e14bfa07c6e915b1220c847801bb374bdc6cd3aa0",
+  "sha256": {
+    "assets/checkout-cabinet/asset.json": "e78ed1982e07c7fdd621f443f880f565bc3ae80f59f2f767504872e4d68120a1",
+    "assets/checkout-cabinet/thumbnail.svg": "df09ad5949db9b9f406a22e5e14f660e8bbd8d0831a07210063e6b372b86a282",
+    "assets/checkout-reel/asset.json": "b2c4a7af11506ca8a4a3c15759b52246c12ff1979928b3de2f96ee71ceef115d",
+    "assets/checkout-reel/thumbnail.svg": "b2e0f3ab73e69236bfc0a83f542c5c196addf90168300ff9bff89b228c29038a",
+    "assets/checkout-laptop/asset.json": "ac2c247ac1559b285c46a4b335af744987dca7e6dd0c010bc1ef9563856f4f1c",
+    "assets/checkout-laptop/thumbnail.svg": "395bac475bf584c5dbd77bb13db78e4bf2482f5b8fd1036226ce7b9af2964691",
+    "assets/checkout-case/asset.json": "98126a1ea92f8b33ed807a05cae684cef5f18dbf301379c7fa64521ff76fc6a7",
+    "assets/checkout-case/thumbnail.svg": "ca8b5722ab016618bd1c749ea5ab54aa3ce1ad825c2da54fad0e9683365399dd",
+    "assets/checkout-interior/assembly.json": "2060edebe75dbd3e0d6de092488e1ff9cbe207fce5c206a777fcd63eb061600c",
+    "preview/checkout.html": "6748ba56fdfb97c9aa7204f8e62f4f090fbc82748c5648157e79625c949a16df",
+    "preview/metric-batch.js": "d35e07842c8e45d4e579d1a14a354b7615fde3be3d724f26a123c783d62a57e4",
+    "scripts/batches/checkout-2026-12-14.mjs": "6b6fa809469f8d86ab2bddcee410f457f00e439a61e3e8a968b157a4444b3a9b",
+    "scripts/checkout-scene.mjs": "ad7cc24350678b5c225ff745d84bfc109a1d8c6d66e64180713cff69a075d339",
+    "tests/checkout.test.js": "ad244d0ba5c87c3c5b0418f845302105630dac3e95db85217a4d1c821f622e2c",
+    "scripts/checkout-browser-check.py": "1aa5e19428e019abf531ef5832fb523979939082fa0749601941f064a3574bec",
+    "scripts/checkout-interior-check.py": "b4797c112943318c8f5711f3b65b168edd61235359bdac8d1adcf6a258d5d3a1",
+    "scripts/checkout-room-check.py": "e2bf583a1881a28b2b2088449e4bb2fc94d0f6eb8861e2abfe80890c4383aa00",
+    "scripts/checkout-regeneration-check.py": "7d26072f13905bdaf10ad9ffd832ef86f20c604f669fe86ebc4d52e1a43c008f",
+    "scripts/checkout-smoke-check.py": "942b73fbf56851ceafb18a992e85c2bfa5293bebcd074c188a85b1da7aa046ec",
+    "scripts/checkout-visual-check.py": "9105b46ac79da4639556d6abc768c5b11cbfa27b63cebea46df5d5dc6e2792cb"
+  }
+}

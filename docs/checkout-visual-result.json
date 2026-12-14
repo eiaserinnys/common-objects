@@ -1,0 +1,135 @@
+{
+  "distinctPosePairs": [
+    {
+      "asset": "checkout-cabinet",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "checkout-cabinet",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "checkout-cabinet",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "asset": "checkout-reel",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "checkout-laptop",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "checkout-laptop",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "checkout-laptop",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "checkout-case",
+      "poses": [
+        0,
+        1
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "asset": "checkout-case",
+      "poses": [
+        0,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "asset": "checkout-case",
+      "poses": [
+        1,
+        2
+      ],
+      "differentAtAngles": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+}

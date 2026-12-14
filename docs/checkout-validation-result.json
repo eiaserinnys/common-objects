@@ -1,0 +1,586 @@
+{
+  "batch": "checkout-2026-12-14",
+  "count": 4,
+  "poses": 11,
+  "objects": [
+    {
+      "id": "checkout-cabinet",
+      "version": 1,
+      "dimensions": [
+        0.91,
+        1.3,
+        1.4
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "checkout-cabinet",
+        "parts": 28,
+        "min": [
+          -0.46,
+          0,
+          -0.3
+        ],
+        "max": [
+          0.45,
+          1.2999999999999998,
+          1.1
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "office",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "closed": false,
+            "powered": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.46,
+              0,
+              -0.3
+            ],
+            "max": [
+              0.45,
+              1.2999999999999998,
+              1.1
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "device-bay",
+              "vertices": [
+                [
+                  -0.36,
+                  0.2,
+                  -0.22
+                ],
+                [
+                  0.36,
+                  0.2,
+                  -0.22
+                ],
+                [
+                  0.36,
+                  0.2,
+                  0.22
+                ],
+                [
+                  -0.36,
+                  0.2,
+                  0.22
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "closed": true,
+            "powered": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.45,
+              0,
+              -0.3
+            ],
+            "max": [
+              0.45,
+              1.2999999999999998,
+              0.36
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "device-bay",
+              "vertices": [
+                [
+                  -0.36,
+                  0.2,
+                  -0.22
+                ],
+                [
+                  0.36,
+                  0.2,
+                  -0.22
+                ],
+                [
+                  0.36,
+                  0.2,
+                  0.22
+                ],
+                [
+                  -0.36,
+                  0.2,
+                  0.22
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "state": {
+            "closed": true,
+            "powered": true
+          },
+          "steps": [
+            "toggle",
+            "power"
+          ],
+          "bounds": {
+            "min": [
+              -0.45,
+              0,
+              -0.3
+            ],
+            "max": [
+              0.45,
+              1.2999999999999998,
+              0.36
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "device-bay",
+              "vertices": [
+                [
+                  -0.36,
+                  0.2,
+                  -0.22
+                ],
+                [
+                  0.36,
+                  0.2,
+                  -0.22
+                ],
+                [
+                  0.36,
+                  0.2,
+                  0.22
+                ],
+                [
+                  -0.36,
+                  0.2,
+                  0.22
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "closed",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "values": [
+            -1.5707963267948966,
+            0
+          ],
+          "units": "rad",
+          "parts": [
+            "open-hinge",
+            "closed-hinge"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Access door closes before the bus-status endpoint activates; stop before opening. Device shelf stays available for an independent laptop. Four upper charging leads are fixed depictions. No electricity, battery charge, authentication, fire/thermal or load certification.",
+      "thumbnail": "assets/checkout-cabinet/thumbnail.svg"
+    },
+    {
+      "id": "checkout-reel",
+      "version": 1,
+      "dimensions": [
+        0.675,
+        1.083,
+        1.415
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "checkout-reel",
+        "parts": 20,
+        "min": [
+          -0.3,
+          0,
+          -0.275
+        ],
+        "max": [
+          0.375,
+          1.083,
+          1.14
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "office",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "paid": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.3,
+              0,
+              -0.275
+            ],
+            "max": [
+              0.375,
+              1.083,
+              0.6400000000000001
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "paid": true
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.3,
+              0,
+              -0.275
+            ],
+            "max": [
+              0.375,
+              1.083,
+              1.14
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "paid",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "values": [
+            0.595,
+            1.095
+          ],
+          "units": "m",
+          "parts": [
+            "wound-connector",
+            "paid-connector"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Retained drum and indexed crank accompany a longer or shorter visible lead with connector. Fixed endpoints do not conserve modeled cable volume or simulate winding tension, conductivity, current or safe cable loading.",
+      "thumbnail": "assets/checkout-reel/thumbnail.svg"
+    },
+    {
+      "id": "checkout-laptop",
+      "version": 1,
+      "dimensions": [
+        0.36,
+        0.279194505,
+        0.277666014
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "checkout-laptop",
+        "parts": 14,
+        "min": [
+          -0.18,
+          0,
+          -0.15266601351195688
+        ],
+        "max": [
+          0.18,
+          0.27919450505196786,
+          0.125
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "office",
+          "study"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "open": false,
+            "on": false
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.18,
+              0,
+              -0.1275
+            ],
+            "max": [
+              0.18,
+              0.041,
+              0.125
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": true,
+            "on": false
+          },
+          "steps": [
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.18,
+              0,
+              -0.15266601351195688
+            ],
+            "max": [
+              0.18,
+              0.27919450505196786,
+              0.125
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": true,
+            "on": true
+          },
+          "steps": [
+            "toggle",
+            "power"
+          ],
+          "bounds": {
+            "min": [
+              -0.18,
+              0,
+              -0.15266601351195688
+            ],
+            "max": [
+              0.18,
+              0.27919450505196786,
+              0.125
+            ]
+          },
+          "supportSurfaces": []
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "open",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            -1.68
+          ],
+          "units": "rad",
+          "parts": [
+            "closed-hinge",
+            "open-hinge"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Retained screen hinges open; power endpoint changes screen area only while open. Shut down before closing. Independent device can occupy cabinet or open case support. No software, data, network, battery or charge coupling.",
+      "thumbnail": "assets/checkout-laptop/thumbnail.svg"
+    },
+    {
+      "id": "checkout-case",
+      "version": 1,
+      "dimensions": [
+        0.6,
+        0.602797489,
+        0.459229645
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "measurement": "estimated",
+      "geometry": {
+        "id": "checkout-case",
+        "parts": 19,
+        "min": [
+          -0.3,
+          0,
+          -0.20725850174327282
+        ],
+        "max": [
+          0.3,
+          0.602797488903562,
+          0.2519711431702997
+        ]
+      },
+      "interior": {
+        "rooms": [
+          "office",
+          "workshop"
+        ],
+        "role": "free"
+      },
+      "states": [
+        {
+          "state": {
+            "open": false,
+            "latched": true
+          },
+          "steps": [],
+          "bounds": {
+            "min": [
+              -0.3,
+              0,
+              -0.2
+            ],
+            "max": [
+              0.3,
+              0.245,
+              0.2475
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": false,
+            "latched": false
+          },
+          "steps": [
+            "latch"
+          ],
+          "bounds": {
+            "min": [
+              -0.3,
+              0,
+              -0.2
+            ],
+            "max": [
+              0.3,
+              0.24,
+              0.2519711431702997
+            ]
+          },
+          "supportSurfaces": []
+        },
+        {
+          "state": {
+            "open": true,
+            "latched": false
+          },
+          "steps": [
+            "latch",
+            "toggle"
+          ],
+          "bounds": {
+            "min": [
+              -0.3,
+              0,
+              -0.20725850174327282
+            ],
+            "max": [
+              0.3,
+              0.602797488903562,
+              0.2519711431702997
+            ]
+          },
+          "supportSurfaces": [
+            {
+              "id": "foam-deck",
+              "vertices": [
+                [
+                  -0.215,
+                  0.065,
+                  -0.14
+                ],
+                [
+                  0.215,
+                  0.065,
+                  -0.14
+                ],
+                [
+                  0.215,
+                  0.065,
+                  0.14
+                ],
+                [
+                  -0.215,
+                  0.065,
+                  0.14
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "motionRanges": [
+        {
+          "stateKey": "open",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "values": [
+            0,
+            -1.4
+          ],
+          "units": "rad",
+          "parts": [
+            "closed-hinge",
+            "open-hinge"
+          ],
+          "mode": "discrete-endpoints"
+        }
+      ],
+      "interactionNote": "Release both retained latches before opening the hinged foam-lined lid; close before latching. External support is available only when open, so closing an occupied bound deck rejects. No impact/waterproof rating, lock security or closed-case transport attachment.",
+      "thumbnail": "assets/checkout-case/thumbnail.svg"
+    }
+  ]
+}

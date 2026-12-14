@@ -357,6 +357,10 @@
     "entry-bootjack/asset.json",
     "preserve-dryer/asset.json",
     "preserve-press/asset.json",
-    "preserve-bath/asset.json"
+    "preserve-bath/asset.json",
+    "checkout-cabinet/asset.json",
+    "checkout-reel/asset.json",
+    "checkout-laptop/asset.json",
+    "checkout-case/asset.json"
   ]
 }

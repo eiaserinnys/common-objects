@@ -1,0 +1,41 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    {
+      "room": "office",
+      "visible": [
+        "checkout-cabinet",
+        "checkout-reel",
+        "checkout-laptop",
+        "checkout-case"
+      ]
+    },
+    {
+      "room": "workshop",
+      "visible": [
+        "checkout-cabinet",
+        "checkout-reel",
+        "checkout-case"
+      ]
+    },
+    {
+      "room": "study",
+      "visible": [
+        "checkout-laptop"
+      ]
+    },
+    {
+      "room": "bedroom",
+      "visible": []
+    },
+    "checkout add-list creates selected unit-scale cabinet"
+  ],
+  "assetIds": [
+    "checkout-cabinet",
+    "checkout-reel",
+    "checkout-laptop",
+    "checkout-case"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}

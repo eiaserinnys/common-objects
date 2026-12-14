@@ -1,0 +1,95 @@
+{
+  "checks": [
+    "1 power refusal preserves scene",
+    "1 toggle refusal preserves scene",
+    "3 power refusal preserves scene",
+    "3 toggle refusal preserves scene",
+    "4 toggle refusal preserves scene",
+    "4 latch refusal preserves scene",
+    "5 toggle refusal preserves scene",
+    "real input blur followed by cabinet-door click commits placement and action once; button survives refresh",
+    "object-1: all 3 reachable poses in four camera directions",
+    "object-2: all 2 reachable poses in four camera directions",
+    "object-3: all 3 reachable poses in four camera directions",
+    "object-4: all 3 reachable poses in four camera directions",
+    "28 mixed instances: independent states and detached copies restore exactly",
+    "restored open case carries closed laptop; occupied case closure and laptop opening overflow reject atomically",
+    "invalid support-overflow saved arrangement rejects through Restore with prior scene intact",
+    "four supports including raised desk and nested paper tray restore; occupied paper removal refuses; ruler detaches and grounds; paper removes; tray follows desk while ruler stays; copied charging cabinet powers off and opens independently; second restore exact",
+    "390px viewport: no overflow; selection, focus, orbit, zoom and key action"
+  ],
+  "individualFourAngleCaptures": 44,
+  "pixelChanges": [
+    {
+      "id": "checkout-cabinet",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        60218,
+        47114,
+        6569,
+        14970
+      ]
+    },
+    {
+      "id": "checkout-cabinet",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        60630,
+        47198,
+        6569,
+        14970
+      ]
+    },
+    {
+      "id": "checkout-reel",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        2682,
+        1286,
+        1319,
+        2621
+      ]
+    },
+    {
+      "id": "checkout-laptop",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        81448,
+        47342,
+        57350,
+        19945
+      ]
+    },
+    {
+      "id": "checkout-laptop",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        81448,
+        47342,
+        57350,
+        19945
+      ]
+    },
+    {
+      "id": "checkout-case",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        1832,
+        1556,
+        0,
+        50
+      ]
+    },
+    {
+      "id": "checkout-case",
+      "pose": 2,
+      "changedPixelsByCamera": [
+        61454,
+        33118,
+        37078,
+        17590
+      ]
+    }
+  ],
+  "errors": []
+}

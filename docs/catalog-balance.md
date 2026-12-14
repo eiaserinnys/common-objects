@@ -1,6 +1,25 @@
 # Catalog balance and next production priorities
 
-## Current review: domestic preservation preparation, 2026-12-14 04:00 KST
+## Current review: shared equipment checkout/service, 2026-12-15 04:00 KST
+
+One cycle; UTC files 2026-12-14. Base `27dbc8e775ab49a7bed2b4c8836d2869a4124116`; clean tree, one worktree, no open PRs or same-date production. Audited all 357 preceding metadata records and 41 set overviews. [Brief](checkout-brief-2026-12-14.md), [361-row inventory](catalog-inventory-2026-12-14.md), [audit](checkout-catalog-audit.json), [QA](checkout-2026-12-14.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent metric sources | 342 | 113 | 64 | 165 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 361 | 115 | 67 | 179 |
+
+Two L, one M and one S fill device charging access, cable winding, an independently placeable folding loan laptop and fitted-case handling. Existing lockers, terminal, badge kiosk, carts, electrical panel, cable ladder, repair tools and suitcase remain useful but do not supply these operations. Domestic maintenance storage is already served by repair/utility storage and carts; another generic cabinet was not selected. Fourteen placements reuse ten instances from eight sources with four bindings. Eleven source poses; six below ten to avoid duplicate bins, carts and kiosks. The single small laptop enables the cabinet/case workflow. Small share remains 33.0%; H/O/C overlapping candidates 289/159/342. Last ten actual reading–checkout batches: **46 sources (1 S / 8 M / 37 L)**. Forty-two batches contribute 341 plus original lamp. Space candidates are not room completion or safety claims.
+
+**Next priorities:**
+
+1. Audit household sleeping and guest-room conversion against existing bedroom, family-care, folding screens and storage. Seek a missing transformation or sleeping arrangement; do not add bed/chair color or size variants.
+2. Existing equipment checkout is illustrative. Improve device/support transfer and explicit safe closed-container semantics before adding near-duplicate charging furniture; no automatic inventory, charging or access authorization is implemented.
+3. Preserve room-hint regeneration and combined support QA. The supplementary SVG/PNG byte ceiling remains unmet for all four thumbnails; report it separately from repository functional acceptance and avoid unrequested renderer changes or deployment.
+
+## Historical review: domestic preservation preparation, 2026-12-14 04:00 KST
 
 One cycle; UTC files 2026-12-13. Base `16207dfa2c0ed1427d654671bad3911fa59fdb5b`; clean tree, one worktree, no open PRs or same-date production. Reconciled all 354 earlier metadata records, reviewed 40 set overviews and original room. [Brief](preserve-brief-2026-12-13.md), [357-row inventory](catalog-inventory-2026-12-13.md), [audit](preserve-catalog-audit.json), [QA](preserve-2026-12-13.md).
 

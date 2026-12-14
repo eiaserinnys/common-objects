@@ -1,0 +1,53 @@
+{
+  "thumbnails": [
+    {
+      "id": "checkout-cabinet",
+      "dimensions": [
+        480,
+        360
+      ],
+      "svgBytes": 105639,
+      "pngBytes": 20153,
+      "withinSkillBudget": false,
+      "consecutivePathMergeCandidateBytes": 55407,
+      "candidateStillOverBudget": true
+    },
+    {
+      "id": "checkout-reel",
+      "dimensions": [
+        480,
+        360
+      ],
+      "svgBytes": 180362,
+      "pngBytes": 13928,
+      "withinSkillBudget": false,
+      "consecutivePathMergeCandidateBytes": 101656,
+      "candidateStillOverBudget": true
+    },
+    {
+      "id": "checkout-laptop",
+      "dimensions": [
+        480,
+        360
+      ],
+      "svgBytes": 35857,
+      "pngBytes": 10120,
+      "withinSkillBudget": false,
+      "consecutivePathMergeCandidateBytes": 22049,
+      "candidateStillOverBudget": true
+    },
+    {
+      "id": "checkout-case",
+      "dimensions": [
+        480,
+        360
+      ],
+      "svgBytes": 54423,
+      "pngBytes": 14463,
+      "withinSkillBudget": false,
+      "consecutivePathMergeCandidateBytes": 29489,
+      "candidateStillOverBudget": true
+    }
+  ],
+  "scope": "Actual matching-size browser exports. Existing polygon SVG projection contract retained; any over-budget thumbnail is disclosed, not passed. Consecutive same-style path merging is evaluated without changing canonical thumbnails."
+}
