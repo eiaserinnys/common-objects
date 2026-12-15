@@ -1,0 +1,29 @@
+{
+  "thumbnails": [
+    {
+      "id": "guest-bed",
+      "dimensions": [
+        480,
+        360
+      ],
+      "svgBytes": 51189,
+      "pngBytes": 11961,
+      "withinSkillBudget": false,
+      "consecutivePathMergeCandidateBytes": 29041,
+      "candidateStillOverBudget": true
+    },
+    {
+      "id": "guest-secretary",
+      "dimensions": [
+        480,
+        360
+      ],
+      "svgBytes": 74372,
+      "pngBytes": 16144,
+      "withinSkillBudget": false,
+      "consecutivePathMergeCandidateBytes": 42148,
+      "candidateStillOverBudget": true
+    }
+  ],
+  "scope": "Actual matching-size browser exports. Existing polygon SVG projection contract retained; any over-budget thumbnail is disclosed, not passed. Consecutive same-style path merging is evaluated without changing canonical thumbnails."
+}

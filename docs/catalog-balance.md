@@ -1,6 +1,25 @@
 # Catalog balance and next production priorities
 
-## Current review: shared equipment checkout/service, 2026-12-15 04:00 KST
+## Current review: guest-room conversion, 2026-12-16 04:00 KST
+
+One cycle; UTC files 2026-12-15. Base `cdeef373e2b3f0ece87b8d860197acc9b603ed17`; clean tree, one worktree, no open PRs or existing same-date batch. Read all 361 previous identities, dimensions, state/room hints; reviewed 42 prior batch previews/contact sheets and original room. [Brief](guest-brief-2026-12-15.md), [363-row inventory](catalog-inventory-2026-12-15.md), [audit](guest-catalog-audit.json), [QA](guest-2026-12-15.md).
+
+| Scope | Count | Small | Medium | Large |
+| --- | ---: | ---: | ---: | ---: |
+| Independent sources | 344 | 113 | 64 | 167 |
+| Original compound groups | 18 | 2 | 3 | 13 |
+| Original whole room | 1 | 0 | 0 | 1 |
+| Registrations | 363 | 115 | 67 | 181 |
+
+Two large mechanisms add compact sleeping/work conversion absent from fixed bed, sofa and drawer desks. Whole retained bed folds into cabinet; secretary writing leaf folds upward after detaching supported contents. Existing nightstand, chair, suitcase, fan, mirror, chest, lamp, letter tray, ruler and three walls supply twelve placements from ten sources. Four new poses, three bindings, fourteen total placements. Eight below ten: additional sleeping furniture, luggage racks and storage would duplicate existing roles. No count for internal mattresses, bed legs or reused furniture. Small share 32.8%; H/O/C overlapping candidates 291/160/344. Last ten actual packing–guest batches total **42 sources (1 S / 6 M / 35 L)**. Forty-three batches contribute 343 plus original lamp.
+
+**Next priorities:**
+
+1. Audit small-shop goods measurement and checkout preparation against existing retail checkout, packaging, bakery and kitchen machinery; add only absent everyday operations, not another counter or cabinet.
+2. Conversion furniture still lacks measured installation, load/anti-tip verification and continuous collision clearance. Improve those semantics before offering new bed sizes or superficial folding variants.
+3. Preserve room hints, support-state rejection and publication boundaries. Report supplementary SVG byte-budget shortfalls separately from core repository checks.
+
+## Historical review: shared equipment checkout/service, 2026-12-15 04:00 KST
 
 One cycle; UTC files 2026-12-14. Base `27dbc8e775ab49a7bed2b4c8836d2869a4124116`; clean tree, one worktree, no open PRs or same-date production. Audited all 357 preceding metadata records and 41 set overviews. [Brief](checkout-brief-2026-12-14.md), [361-row inventory](catalog-inventory-2026-12-14.md), [audit](checkout-catalog-audit.json), [QA](checkout-2026-12-14.md).
 

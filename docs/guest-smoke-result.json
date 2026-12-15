@@ -1,0 +1,7 @@
+{
+  "checks": 2,
+  "captures": 1,
+  "mode": "smoke",
+  "browser": "installed system Chromium; SwiftShader headless",
+  "upstreamScriptUnmodified": true
+}

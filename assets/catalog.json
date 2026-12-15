@@ -361,6 +361,8 @@
     "checkout-cabinet/asset.json",
     "checkout-reel/asset.json",
     "checkout-laptop/asset.json",
-    "checkout-case/asset.json"
+    "checkout-case/asset.json",
+    "guest-bed/asset.json",
+    "guest-secretary/asset.json"
   ]
 }

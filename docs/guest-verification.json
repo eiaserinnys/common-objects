@@ -1,0 +1,207 @@
+{
+  "cycle": "2026-12-16 04:00 KST",
+  "base": "cdeef373e2b3f0ece87b8d860197acc9b603ed17",
+  "accepted": 2,
+  "targetShortfall": 8,
+  "reason": "Two retained room-conversion mechanisms; existing bedroom furniture and supplies reused.",
+  "independent": 344,
+  "registrations": 363,
+  "newSizeBins": {
+    "small": 0,
+    "medium": 0,
+    "large": 2
+  },
+  "sceneInstances": 14,
+  "reusedSourceIds": 10,
+  "reusedInstances": 12,
+  "supportRelations": 3,
+  "reachablePoses": 4,
+  "tests": {
+    "fullPassed": 356,
+    "fullFailed": 0,
+    "guestTestsIncluded": 8,
+    "catalogRegistrations": 363,
+    "build": "passed",
+    "interiorBuild": "passed",
+    "builtInputBytesMatch": 7,
+    "priorSourcesUnchanged": 361
+  },
+  "browser": {
+    "checks": [
+      "2 occupied support removal refuses atomically",
+      "3 occupied support removal refuses atomically",
+      "1 all states four directions",
+      "2 all states four directions",
+      "28 independent mixed copies restore exactly",
+      "deployed bed, moved rotated desk and three nested bindings restore exactly",
+      "corrupt support overflow rejected without changing prior scene",
+      "detached tray carries ruler to floor; desk closes; upper lamp stays; exact second restore",
+      "390px selection focus orbit zoom action without overflow"
+    ],
+    "individualFourAngleCaptures": 16,
+    "pixelChanges": [
+      {
+        "id": "guest-bed",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          45268,
+          17763,
+          7273,
+          8165
+        ]
+      },
+      {
+        "id": "guest-secretary",
+        "pose": 1,
+        "changedPixelsByCamera": [
+          40526,
+          13924,
+          621,
+          4774
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "room": {
+    "views": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "instances": 14,
+    "cameraDistance": 14,
+    "cameraOnlyPreservesScene": true,
+    "browserErrors": [],
+    "note": "Opaque wall occlusion expected from outside; rear wall only defines cutaway, not complete building envelope."
+  },
+  "interiorRoomFilters": {
+    "route": "/preview/interior.html",
+    "checks": [
+      {
+        "room": "office",
+        "visible": [
+          "guest-secretary"
+        ]
+      },
+      {
+        "room": "kitchen",
+        "visible": []
+      },
+      {
+        "room": "study",
+        "visible": [
+          "guest-secretary"
+        ]
+      },
+      {
+        "room": "bedroom",
+        "visible": [
+          "guest-bed",
+          "guest-secretary"
+        ]
+      },
+      "guest add-list creates selected unit-scale bed"
+    ],
+    "assetIds": [
+      "guest-bed",
+      "guest-secretary"
+    ],
+    "errors": [],
+    "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+  },
+  "regeneration": {
+    "isolatedRegeneration": true,
+    "preservedExistingRooms": [
+      "workshop"
+    ],
+    "sourceAssetsUnmodified": true
+  },
+  "distinctPoseVisualEvidence": {
+    "distinctPosePairs": [
+      {
+        "asset": "guest-bed",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "asset": "guest-secretary",
+        "poses": [
+          0,
+          1
+        ],
+        "differentAtAngles": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "scope": "Pixel evidence complements manual contact-sheet/room/mobile review; no material or safety certification."
+  },
+  "thumbnailBudget": {
+    "thumbnails": [
+      {
+        "id": "guest-bed",
+        "dimensions": [
+          480,
+          360
+        ],
+        "svgBytes": 51189,
+        "pngBytes": 11961,
+        "withinSkillBudget": false,
+        "consecutivePathMergeCandidateBytes": 29041,
+        "candidateStillOverBudget": true
+      },
+      {
+        "id": "guest-secretary",
+        "dimensions": [
+          480,
+          360
+        ],
+        "svgBytes": 74372,
+        "pngBytes": 16144,
+        "withinSkillBudget": false,
+        "consecutivePathMergeCandidateBytes": 42148,
+        "candidateStillOverBudget": true
+      }
+    ],
+    "scope": "Actual matching-size browser exports. Existing polygon SVG projection contract retained; any over-budget thumbnail is disclosed, not passed. Consecutive same-style path merging is evaluated without changing canonical thumbnails."
+  },
+  "upstreamSmoke": {
+    "checks": 2,
+    "captures": 1,
+    "mode": "smoke",
+    "browser": "installed system Chromium; SwiftShader headless",
+    "upstreamScriptUnmodified": true
+  },
+  "upstreamSmokeSha256": "2a138da732521d84f538de3e14bfa07c6e915b1220c847801bb374bdc6cd3aa0",
+  "sha256": {
+    "assets/guest-bed/asset.json": "70cd90918a5e7413711eee56255240a5a813593247009aec50470c4fb9634410",
+    "assets/guest-bed/thumbnail.svg": "b77d52b7661d4462d066589d17b350aa2828d03fbcaf6771254f5bd00412a950",
+    "assets/guest-secretary/asset.json": "7ef9305274dba1db807d27d4a541d386c6bc5074ba893cdbe4dce05bb9f7ec19",
+    "assets/guest-secretary/thumbnail.svg": "7d04a0c601639a3b1fcc414830b6d5c7e75007a0d29e938da295e04ad77c0ff8",
+    "assets/guest-interior/assembly.json": "c6b22b604743c666df086500e913997952db8ebaf286469c7015287ce1c05278",
+    "preview/guest.html": "74719f0d52d37dc6e139de74ae8ec5bebcea517fba1d56ee87911afc2b182806",
+    "preview/metric-batch.js": "d35e07842c8e45d4e579d1a14a354b7615fde3be3d724f26a123c783d62a57e4",
+    "scripts/batches/guest-2026-12-15.mjs": "442b24e78dfd4b405f0dc88e4335d20d09a4918baeea92c2962d892df5198e49",
+    "scripts/guest-scene.mjs": "79ff062bbae86ca8755f890e0af04594f0d4f1f69b96e02acb25e860df477c1e",
+    "tests/guest.test.js": "fd6f34babcf78f6af4759fd14d6d03cf05423b035d66ac70ac96e7e49ea8bdb5",
+    "scripts/guest-browser-check.py": "1c344a6adfcbf918f99b532bba719973a6159de8eea75e838b24227989d62b22",
+    "scripts/guest-interior-check.py": "1958c201638136834c019a90c4af0f3cdd06be46f6b784fb49ab03cdd7f256eb",
+    "scripts/guest-room-check.py": "5ccb3c14b6d1424d1c6c19c63fc13138925925a6a378c30ce2d1458adc704217",
+    "scripts/guest-regeneration-check.py": "82a4d24978638c706fd65e8519ca73ac275f8b46f1fc420350dafd2fe609b55c",
+    "scripts/guest-smoke-check.py": "e782655f858156c6c3af0976b6a3f1bfbe3f53c39f9ace617dd61c30e7117be6",
+    "scripts/guest-visual-check.py": "b271dd78124915f97b956443aede386369c9c827905e8bccf9af4135396306d3"
+  }
+}

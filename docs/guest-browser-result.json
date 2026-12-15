@@ -1,0 +1,37 @@
+{
+  "checks": [
+    "2 occupied support removal refuses atomically",
+    "3 occupied support removal refuses atomically",
+    "1 all states four directions",
+    "2 all states four directions",
+    "28 independent mixed copies restore exactly",
+    "deployed bed, moved rotated desk and three nested bindings restore exactly",
+    "corrupt support overflow rejected without changing prior scene",
+    "detached tray carries ruler to floor; desk closes; upper lamp stays; exact second restore",
+    "390px selection focus orbit zoom action without overflow"
+  ],
+  "individualFourAngleCaptures": 16,
+  "pixelChanges": [
+    {
+      "id": "guest-bed",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        45268,
+        17763,
+        7273,
+        8165
+      ]
+    },
+    {
+      "id": "guest-secretary",
+      "pose": 1,
+      "changedPixelsByCamera": [
+        40526,
+        13924,
+        621,
+        4774
+      ]
+    }
+  ],
+  "errors": []
+}

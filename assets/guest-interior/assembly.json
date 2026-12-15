@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "instances": [
+    {
+      "id": "object-1",
+      "assetId": "guest-bed",
+      "assetVersion": 1,
+      "position": [
+        -2,
+        0,
+        -1.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "deployed": false
+      }
+    },
+    {
+      "id": "object-2",
+      "assetId": "guest-secretary",
+      "assetVersion": 1,
+      "position": [
+        1,
+        0,
+        -1.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": true
+      }
+    },
+    {
+      "id": "object-3",
+      "assetId": "stationery-letter-tray",
+      "assetVersion": 1,
+      "position": [
+        1,
+        0.77,
+        -0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "loaded": true
+      },
+      "attachment": {
+        "parentId": "object-2",
+        "surfaceId": "writing-leaf",
+        "offset": [
+          0,
+          0.5
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-4",
+      "assetId": "stationery-ruler",
+      "assetVersion": 1,
+      "position": [
+        1,
+        0.788,
+        -0.8
+      ],
+      "rotation": [
+        0,
+        1.570796326795,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "sleeved": false
+      },
+      "attachment": {
+        "parentId": "object-3",
+        "surfaceId": "paper-top",
+        "offset": [
+          0,
+          0
+        ],
+        "yaw": 1.5707963267948966
+      }
+    },
+    {
+      "id": "object-5",
+      "assetId": "desk-lamp",
+      "assetVersion": 2,
+      "position": [
+        1,
+        1.34,
+        -1.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "on": false
+      },
+      "attachment": {
+        "parentId": "object-2",
+        "surfaceId": "cabinet-top",
+        "offset": [
+          0,
+          0
+        ],
+        "yaw": 0
+      }
+    },
+    {
+      "id": "object-6",
+      "assetId": "bedroom-nightstand",
+      "assetVersion": 1,
+      "position": [
+        -0.8,
+        0,
+        0.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": false
+      }
+    },
+    {
+      "id": "object-7",
+      "assetId": "workplace-task-chair",
+      "assetVersion": 1,
+      "position": [
+        1,
+        0,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "raised": false
+      }
+    },
+    {
+      "id": "object-8",
+      "assetId": "bedroom-suitcase",
+      "assetVersion": 1,
+      "position": [
+        2.3,
+        0,
+        1.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": false,
+        "extended": false
+      }
+    },
+    {
+      "id": "object-9",
+      "assetId": "bedroom-fan",
+      "assetVersion": 1,
+      "position": [
+        -2,
+        0,
+        1.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "on": false,
+        "turned": false
+      }
+    },
+    {
+      "id": "object-10",
+      "assetId": "bedroom-mirror",
+      "assetVersion": 1,
+      "position": [
+        2.3,
+        0,
+        -1.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "tilted": false
+      }
+    },
+    {
+      "id": "object-11",
+      "assetId": "bedroom-chest",
+      "assetVersion": 1,
+      "position": [
+        2.3,
+        0,
+        0.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {
+        "open": false
+      }
+    },
+    {
+      "id": "object-12",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        -2.4,
+        0,
+        -2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-13",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        0,
+        0,
+        -2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    },
+    {
+      "id": "object-14",
+      "assetId": "architecture-wall",
+      "assetVersion": 1,
+      "position": [
+        2.4,
+        0,
+        -2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "state": {}
+    }
+  ]
+}

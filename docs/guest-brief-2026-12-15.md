@@ -1,0 +1,5 @@
+# Guest-room conversion — 2026-12-16 04:00 KST
+
+One cycle, UTC files 2026-12-15. Base cdeef373e2b3f0ece87b8d860197acc9b603ed17. Clean tree and no open PR. Audit all 361 records and 42 prior set previews and original room; existing bed, sofa, desk, wardrobe, privacy screen, luggage rack and suitcase cover fixed sleeping/storage but not a retained bed stowing into a cabinet or a writing leaf closing off workspace. Select two large independent conversion mechanisms; reuse existing bedroom furniture and nested desktop supplies. No new small filler. Target shortfall eight if both pass.
+
+Author-estimated single bed .9×1.93 m mattress, cabinet approx 1.1×2.5×.5 m; secretary .9×1.34 m with .77 m writing surface. Metres/Y-up/contact origin, no scale fitting. Whole bed rotates on X axle; legs have endpoint poses. Writing leaf rotates on X axle; bound contents must be removed before closure. Inspect all endpoints and four directions, mixed scales, nested support and copy persistence. No human comfort, force, anti-tip/load certification or continuous clearance proof.

@@ -1,0 +1,35 @@
+{
+  "route": "/preview/interior.html",
+  "checks": [
+    {
+      "room": "office",
+      "visible": [
+        "guest-secretary"
+      ]
+    },
+    {
+      "room": "kitchen",
+      "visible": []
+    },
+    {
+      "room": "study",
+      "visible": [
+        "guest-secretary"
+      ]
+    },
+    {
+      "room": "bedroom",
+      "visible": [
+        "guest-bed",
+        "guest-secretary"
+      ]
+    },
+    "guest add-list creates selected unit-scale bed"
+  ],
+  "assetIds": [
+    "guest-bed",
+    "guest-secretary"
+  ],
+  "errors": [],
+  "scope": "Local built UI only. No publication or laboratory edits. Upstream interior canvas uses its existing WebGL renderer; batch preview remains SVG."
+}
