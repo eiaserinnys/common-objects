@@ -2,6 +2,15 @@
 
 Reusable props, furniture, fixtures, equipment and machines for everyday home, office and commercial interiors, with a Colorfigures SVG player. The default preview is the published **Lo-fi night room r2**, with its orbit camera, zoom up to 400%, Night/Light theme, lamp poses, turntable, room ambiance, drawer, see-through wiring and labels.
 
+## Tracks
+
+This repository has two tracks.
+
+- **Low-poly track**: everything outside `high-poly/` — `assets/` and `assets/catalog.json`, `preview/`, `renderer/`, `scripts/`, `sources/` and `docs/`. Existing asset ids, paths and files stay unchanged. The scheduled production cycle and the scheduled interior republish read only this track.
+- **High-poly track**: `high-poly/`, for high-resolution meshes of the same objects; see [high-poly/README.md](high-poly/README.md).
+
+Low-poly sources, catalog, previews, renderer and build scripts never read or refer to `high-poly/`. The only connection is one-way: a high-poly entry may point at a low-poly asset id.
+
 ## Collection scope and production planning
 
 Select new work from the whole collection's gaps in space, scale and function. Review the [production policy](docs/production-policy.md), [catalog balance](docs/catalog-balance.md) and [complete inventory](docs/catalog-inventory-2026-12-15.md). The guest-room conversion set brings the total to **344 independent metric sources (113 small, 64 medium, 167 large)** plus one original room and 18 compound groups: **363 registrations**. [Two new conversion mechanisms](docs/guest-2026-12-15.md) combine with twelve reused instances from ten sources in a fourteen-instance room, with four new-source poses and three support relations. Open [the guest-room SVG preview](preview/guest.html) locally. Room hints are verified in the existing interior add list. Estimated geometry and discrete poses are not GLB exports, installation guidance or load certification.
